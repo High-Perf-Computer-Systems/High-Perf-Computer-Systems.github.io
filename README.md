@@ -1,6 +1,6 @@
 # CSE 920: Selected Topics in High-Performance Computer Systems
 
-**Michigan State University | Department of Computer Science and Engineering**
+**Michigan State University \| Department of Computer Science and Engineering**
 
 **Instructors:** Sandeep Kulkarni and H. Metin Aktulga  
 **Format:** Graduate Research Seminar  
