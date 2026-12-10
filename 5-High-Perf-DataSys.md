@@ -23,7 +23,9 @@ The ten papers selected for student presentations in this section. Citation coun
 | 10 | [All-in-One Graph-Based Indexing for Hybrid Search on GPUs](https://arxiv.org/abs/2511.00855) | SIGMOD 2027 | 8 |  |
 
 **Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Billion-Scale Similarity Search with GPUs](https://arxiv.org/abs/1702.08734) [IEEE TBD 2019]; [Milvus: A Purpose-Built Vector Data Management System](https://doi.org/10.1145/3448016.3457550) [SIGMOD 2021]; [DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node](https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf) [NeurIPS 2019].
+
 <!-- BEGIN INDEX -->
+
 <a name="readme-index"></a>
 
 ## Quick Index
@@ -50,9 +52,11 @@ The ten papers selected for student presentations in this section. Citation coun
     - [Benchmarks](#benchmarks) (13)
     - [Workload Characterization](#workload-characterization) (5)
     - [Surveys](#surveys) (3)
+
 <!-- END INDEX -->
 
 <!-- BEGIN NEWS -->
+
 ## News
 
 <sub>🔥 new papers · ⭐ highlight · 💡 suggested read (flagged automatically) · 📄 now published · 🧭 structure · 🔧 sources/automation · 📈 trend</sub>
@@ -71,6 +75,7 @@ The ten papers selected for student presentations in this section. Citation coun
 - 2026-10: ⭐ MICRO 2026 has a cluster of in-flash / in-storage vector search, **NiF**, **WiFlash** and **D-NOVA**, plus **AMG** (AMX–GPU billion-scale IVF). Compute keeps moving deeper into the storage stack.
 - 2026-10: ⭐ **RT-HiSS** [SC 2026]. Exact high-dimensional similarity search on GPU ray-tracing cores, a new use of fixed-function hardware for vector search.
 - 2026-10: 🔧 Monthly automatic updates via GitHub Actions, drawing on DBLP, official accepted-paper pages and arXiv.
+
 <!-- END NEWS -->
 
 ## How this list is organized
@@ -120,6 +125,7 @@ or artifact, where one exists.
 ## Paper list
 
 <!-- BEGIN GENERATED -->
+
 **181** papers from 2025 on.
 
 | Venue | 2025 | 2026 | 2027 | Total |
@@ -640,4 +646,6 @@ _Surveys and tutorials._
 - <a name="p-filtered-vector-search-state-of-the-art-and-research-challen"></a>**Filtered Vector Search: State-of-the-art and Research Challenges**<br>Helena Caminal, Yannis Chronis, Yannis Papakonstantinou, Fatma Özcan, Anastasia Ailamaki [[paper]](https://www.vldb.org/pvldb/vol18/p5488-caminal.pdf) `filtered`<br><sub>Also in: Filtered ANNS Algorithms</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
+
 <!-- END GENERATED -->
+
