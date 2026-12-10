@@ -1,6 +1,6 @@
 # 6. Parallel Scientific Computing — Reading List
 
-A reading list for **Parallel Scientific Computing**, section 6 of [CSE 920: Selected Topics in High-Performance Computer Systems](README.md) at Michigan State University. It follows the layout of [ANNS-ReadingList](https://github.com/bass-research-group/ANNS-ReadingList).
+A reading list for **Parallel Scientific Computing**, section 6 of [CSE 920: Selected Topics in High-Performance Computer Systems](README.md) at Michigan State University. It follows the layout of [ANNS-ReadingList](https://github.com/bass-research-group/ANNS-ReadingList) and is updated monthly.
 
 ## ⭐ Suggested papers (top 10)
 
@@ -69,11 +69,10 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **From DBLP** (SPARQL endpoint and [csconf-papers](https://github.com/RealZST/csconf-papers)): SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, ISCA 2025–2026, MICRO 2025, HPCA 2025–2026, PPoPP 2025–2026, SC 2025, PLDI 2025–2026, SIGMOD 2025–2026, VLDB 2025–2026, MLSys 2025–2026.
-- **From official pages**: MICRO 2026 ([program](https://www.microarch.org/micro59/program/)), SIGMOD 2027 ([accepted papers](https://2027.sigmod.org/sigmod_papers.shtml)), VLDB 2027 ([PVLDB vol 20](https://www.vldb.org/pvldb/volumes/20/), issues published so far).
-- **Not available yet**: ASPLOS 2027, HPCA 2027, PPoPP 2027, MLSys 2027; SC 2026 is not in DBLP yet.
-- NeurIPS, ICML and ICLR were not scanned; papers from them appear only when hand-picked into the top 10.
-- Papers were selected and assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
+- NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
+- Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 

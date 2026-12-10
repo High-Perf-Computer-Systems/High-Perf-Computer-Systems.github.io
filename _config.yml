@@ -1,0 +1,7 @@
+# Keep the reading-list tooling out of the GitHub Pages site (theme and other settings stay at their defaults).
+exclude:
+  - data
+  - scripts
+  - tests
+  - config.yaml
+  - requirements.txt

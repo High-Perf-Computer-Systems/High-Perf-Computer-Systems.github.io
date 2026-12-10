@@ -1,0 +1,608 @@
+# Best-paper and similar awards (hand-maintained). Matched to papers by title.
+
+- venue: NSDI 2026
+  award: Outstanding Paper
+  title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
+  source: https://www.usenix.org/conference/nsdi26/presentation/zhang-zhaochen
+- venue: NSDI 2026
+  award: Outstanding Paper
+  title: 'Attack of the Bubbles: Straggler-Resilient Pipeline Parallelism for Large Model Training'
+  source: https://www.usenix.org/conference/nsdi26/presentation/wu-tianyuan
+- venue: NSDI 2026
+  award: Outstanding Paper
+  title: 'HyperEdge: An Edge CDN Infrastructure for Cost Efficient Video Streaming'
+  source: https://www.usenix.org/conference/nsdi26/presentation/wei
+- venue: NSDI 2025
+  award: Outstanding Paper
+  title: 'NDD: A Decision Diagram for Network Verification'
+  source: https://www.usenix.org/conference/nsdi25/presentation/li-zechun
+- venue: OSDI 2025
+  award: Best Paper
+  title: 'Basilisk: Using Provenance Invariants to Automate Proofs of Undecidable Protocols'
+  source: https://www.usenix.org/conference/osdi25/presentation/zhang-tony
+- venue: OSDI 2025
+  award: Best Paper
+  title: 'Building Bridges: Safe Interactions with Foreign Languages through Omniglot'
+  source: https://www.usenix.org/conference/osdi25/presentation/schuermann
+- venue: OSDI 2026
+  award: Best Paper
+  title: 'Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training'
+  source: https://www.usenix.org/conference/osdi26/presentation/chen-luofan
+- venue: OSDI 2026
+  award: Best Paper
+  title: 'ValScope: Value-Semantics-Aware Metamorphic Testing for Detecting Logical Bugs in DBMSs'
+  source: https://www.usenix.org/conference/osdi26/presentation/lin-li
+- venue: OSDI 2026
+  award: Best Paper
+  title: Controlling Opaque-Component Effects with Semisolates and Try
+  source: https://www.usenix.org/conference/osdi26/presentation/lamprou
+- venue: ISCA 2025
+  award: Best Paper
+  title: Precise exceptions in relaxed architectures
+  source: https://www.sigarch.org/benefit/awards/acm-sigarch-ieee-cs-tcca-isca-best-paper-awardacm-sigarch-ieee-cs-tcca-isca-best-paper-award/
+- venue: ISCA 2025
+  award: Best Paper
+  title: 'H2-LLM: Hardware-Dataflow Co-Exploration for Heterogeneous Hybrid-Bonding-based Low-Batch LLM Inference'
+  source: https://www.sigarch.org/benefit/awards/acm-sigarch-ieee-cs-tcca-isca-best-paper-awardacm-sigarch-ieee-cs-tcca-isca-best-paper-award/
+- venue: ISCA 2025
+  award: Best Paper Honorable Mention
+  title: 'The XOR Cache: A Catalyst for Compression'
+  source: https://iscaconf.org/isca2025/
+- venue: ISCA 2025
+  award: Best Paper Honorable Mention
+  title: Rethinking Prefetching for Intermittent Computing
+  source: https://iscaconf.org/isca2025/
+- venue: ISCA 2026
+  award: Best Paper
+  title: 'Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale MoE LLM Inference'
+  source: https://iscaconf.org/isca2026/
+- venue: ISCA 2026
+  award: Best Paper
+  title: 'Cerberus: Cross-Layer ECC Co-Design for Robust and Efficient Memory Protection'
+  source: https://iscaconf.org/isca2026/
+- venue: MICRO 2025
+  award: Best Paper
+  title: 'LLM.265: Video Codecs are Secretly Tensor Codecs'
+  source: https://microarch.org/micro58/program/index.php
+- venue: MICRO 2025
+  award: Best Paper
+  title: Flexing RISC-V Instruction Subset Processors to Extreme Edge
+  source: https://microarch.org/micro58/program/index.php
+- venue: MICRO 2025
+  award: Best Paper Nominee
+  title: 'Drishti: Do Not Forget Slicing While Designing Last-Level Cache Replacement Policies for Many-Core Systems'
+  source: https://microarch.org/micro58/program/index.php
+- venue: MICRO 2025
+  award: Best Paper Nominee
+  title: DRAM Fault Classification through Large-Scale Field Monitoring for Robust Memory RAS Management
+  source: https://microarch.org/micro58/program/index.php
+- venue: MICRO 2025
+  award: Best Paper Nominee
+  title: 'Beyond Page Migration: Enhancing Tiered Memory Performance via Integrated Last-Level Cache Management and Page Migration'
+  source: https://microarch.org/micro58/program/index.php
+- venue: MICRO 2025
+  award: Best Paper Nominee
+  title: 'Delegato: Locality-Aware Atomic Memory Operations on Chiplets'
+  source: https://microarch.org/micro58/program/index.php
+- venue: HPCA 2025
+  award: Best Paper
+  title: 'DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency'
+  source: https://www.sigarch.org/hpca-2025-trip-report/
+- venue: HPCA 2025
+  award: Best Paper Honorable Mention
+  title: 'UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures'
+  source: https://www.sigarch.org/hpca-2025-trip-report/
+- venue: HPCA 2025
+  award: Best Paper Honorable Mention
+  title: 'CORDOBA: Carbon-Efficient Optimization Framework for Computing Systems'
+  source: https://www.sigarch.org/hpca-2025-trip-report/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'CXLfork: Fast Remote Fork over CXL Fabrics'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'Extended User Interrupts (xUI): Fast and Flexible Notification without Polling'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'H-Houdini: Scalable Invariant Learning'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'MetaSapiens: Real-Time Neural Rendering with Efficiency-Aware Pruning and Accelerated Foveated Rendering'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'Orion: A Fully Homomorphic Encryption Framework for Deep Learning'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2025
+  award: Best Paper
+  title: 'SmoothE: Differentiable E-Graph Extraction'
+  source: https://www.asplos-conference.org/asplos2025/awards/
+- venue: ASPLOS 2026
+  award: Best Paper
+  title: 'CounterPoint: Using Hardware Event Counters to Refute and Refine Microarchitectural Assumptions'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper
+  title: Finding Reusable Instructions via E-Graph Anti-Unification
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper
+  title: Lifetime-Aware Design of Item-Level Intelligence
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper
+  title: 'PF-LLM: Large Language Model Hinted Hardware Prefetching'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper
+  title: 'vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'RowArmor: Efficient and Comprehensive Protection Against DRAM Disturbance Attacks'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F₂'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'RTeAAL Sim: Using Tensor Algebra to Represent and Accelerate RTL Simulation'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'MSCCL++: Rethinking GPU Communication Abstractions for AI Inference'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'PACT: A Criticality-First Design for Tiered Memory'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'RedFuser: An Automatic Operator Fusion Framework for Cascaded Reductions on AI Accelerators'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: A Data-Driven Dynamic Execution Orchestration Architecture
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: Highly Automated Verification of Security Properties for Unmodified System Software
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'Graphiti: Formally Verified Out-of-Order Execution in Dataflow Circuits'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: ASPLOS 2026
+  award: Best Paper Honorable Mention
+  title: 'SuperOffload: Unleashing the Power of Large-Scale LLM Training on Superchips'
+  source: https://www.asplos-conference.org/asplos2026/awards/index.html
+- venue: PPoPP 2025
+  award: Distinguished Paper
+  title: 'BerryBees: Breadth First Search by Bit-Tensor-Cores'
+  source: https://ppopp25.sigplan.org/track/PPoPP-2025-Main-Conference-1
+- venue: PPoPP 2025
+  award: Distinguished Paper
+  title: 'Publish on Ping: A Better Way to Publish Reservations in Memory Reclamation for Concurrent Data Structures'
+  source: https://ppopp25.sigplan.org/track/PPoPP-2025-Main-Conference-1
+- venue: PPoPP 2025
+  award: Distinguished Paper
+  title: 'EVeREST: An Effective and Versatile Runtime Energy Saving Tool for GPUs'
+  source: https://ppopp25.sigplan.org/track/PPoPP-2025-Main-Conference-1
+- venue: PPoPP 2026
+  award: Best Paper
+  title: Binary Compatible Critical Section Delegation
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PPoPP 2026
+  award: Best Paper Nominee
+  title: 'Rethinking Thread Scheduling under Oversubscription: A User-Space Framework for Coordinating Multi-runtime and Multi-process Workloads'
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PPoPP 2026
+  award: Best Paper Nominee
+  title: 'UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees'
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PPoPP 2026
+  award: Best Paper Nominee
+  title: 'PRISM: An Efficient GPU-Based Lossy Compression Framework for Progressive Data Retrieval with Multi-Level Interpolation'
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PPoPP 2026
+  award: Best Paper Nominee
+  title: 'Trojan Horse: Aggregate-and-Batch for Scaling Up Sparse Direct Solvers on GPU Clusters'
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PPoPP 2026
+  award: Best Paper Nominee
+  title: 'CCL-D: A High-Precision Diagnostic System for Slow and Hang Anomalies in Large-Scale Model Training'
+  source: https://ppopp26.sigplan.org/track/PPoPP-2026-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: Destabilizing Iris
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: Tree Borrows
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: 'Principal Type Inference under a Prefix: A Fresh Look at Static Overloading'
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: Verifying General-Purpose RCU for Reclamation in Relaxed Memory Separation Logic
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: Practical Type Inference with Levels
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2025
+  award: Distinguished Paper
+  title: 'AWDIT: An Optimal Weak Database Isolation Tester'
+  source: https://pldi25.sigplan.org/track/pldi-2025-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Verification of Recursively Defined Quantum Circuits
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: 'Cobble: Compiling Block Encodings for Quantum Computational Linear Algebra'
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: 'MatchBox: A Semantic Foundation for Data Plane Portability'
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Modular GPU Programming with Typed Perspectives
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Towards Removing Undef Values from LLVM IR
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Synthesizing Backward Error Bounds, Backward
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Categorical Semantics of Probabilistic Symbolic Execution
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: 'VerusBelt: A Semantic Foundation for Verus’s Proof-Oriented Extensions to the Rust Type System'
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: 'Bonsai: Compiling Queries to Pruned Tree Traversals'
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: PLDI 2026
+  award: Distinguished Paper
+  title: Enumerating Ill-Typed Programs for Testing Type Analyzers
+  source: https://pldi26.sigplan.org/track/pldi-2026-papers
+- venue: HPCA 2026
+  award: Best Paper Nominee
+  title: 'Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models'
+  source: https://2026.hpca-conf.org/track/hpca-2026-main-conference
+- venue: HPCA 2026
+  award: Best Paper Nominee
+  title: 'LoCaLUT: Harnessing Capacity–Computation Tradeoffs for LUT-Based Inference in DRAM-PIM'
+  source: https://2026.hpca-conf.org/track/hpca-2026-main-conference
+- venue: HPCA 2026
+  award: Best Paper Nominee
+  title: RPU - A Reasoning Processing Unit
+  source: https://2026.hpca-conf.org/track/hpca-2026-main-conference
+- venue: HPCA 2026
+  award: Best Paper Nominee
+  title: 'PinDrop: Breaking the Silence on SDCs in a Large-Scale Fleet'
+  source: https://2026.hpca-conf.org/track/hpca-2026-main-conference
+- venue: SOSP 2025
+  award: Best Paper
+  title: 'Prove It to the Kernel: Precise Extension Analysis via Proof-Guided Abstraction Refinement'
+  source: https://sigops.org/s/conferences/sosp/2025/schedule.html
+- venue: SOSP 2025
+  award: Best Paper
+  title: How to Copy Memory? Coordinated Asynchronous Copy as a First-Class OS Service
+  source: https://sigops.org/s/conferences/sosp/2025/schedule.html
+- venue: SOSP 2025
+  award: Best Paper
+  title: 'CortenMM: Efficient Memory Management with Strong Correctness Guarantees'
+  source: https://sigops.org/s/conferences/sosp/2025/schedule.html
+- venue: SC 2025
+  award: Best Paper
+  title: 'ORBIT-2: Scaling Exascale Vision Foundation Models for Weather and Climate Downscaling'
+  source: https://sc25.supercomputing.org/?p=36409
+- venue: SC 2025
+  award: Best Student Paper
+  title: 'X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms'
+  source: https://sc25.supercomputing.org/?p=36409
+- venue: SC 2025
+  award: Best Paper Finalist
+  title: 'GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores'
+  source: https://coe.northeastern.edu/news/ece-research-on-energy-efficient-serverless-computing-recognized-at-sc25
+  unconfirmed: true
+- venue: SC 2025
+  award: Gordon Bell Prize
+  title: 'Real-time Bayesian inference at extreme scale: A digital twin for tsunami early warning applied to the Cascadia subduction zone'
+  source: https://sc25.supercomputing.org/?p=36409
+- venue: SC 2025
+  award: Gordon Bell Prize for Climate Modelling
+  title: Computing the Full Earth System at 1km Resolution
+  source: https://sc25.supercomputing.org/?p=36409
+- venue: SC 2025
+  award: Gordon Bell Finalist
+  title: Ab-initio Quantum Transport with the GW Approximation, 42,240 Atoms, and Sustained Exascale Performance
+  source: https://blogs.nvidia.com/blog/gordon-bell-finalists-2025
+- venue: SC 2025
+  award: Gordon Bell Finalist
+  title: 'Simulating many-engine spacecraft: Exceeding 1 quadrillion degrees of freedom via information geometric regularization'
+  source: https://blogs.nvidia.com/blog/gordon-bell-finalists-2025
+- venue: SC 2025
+  award: Gordon Bell Finalist
+  title: Advancing Quantum Many-Body GW Calculations on Exascale Supercomputing Platforms
+  source: https://cs.lbl.gov/?p=5785
+- venue: SC 2025
+  award: Gordon Bell Finalist
+  title: 'Cosmological Hydrodynamics at Exascale: A Trillion-Particle Leap in Capability'
+  source: https://www.ornl.gov/news/ornl-recognized-five-gordon-bell-prize-finalists-hpc-achievements
+  unconfirmed: true
+- venue: SC 2025
+  award: Gordon Bell Finalist (Special Prize)
+  title: 'ORBIT-2: Scaling Exascale Vision Foundation Models for Weather and Climate Downscaling'
+  source: https://www.ornl.gov/news/ornl-recognized-five-gordon-bell-prize-finalists-hpc-achievements
+- venue: SC 2025
+  award: Gordon Bell Climate Finalist
+  title: 'AERIS: Argonne Earth Systems Model for Reliable and Skillful Predictions'
+  source: https://alcf.anl.gov/news/aeris-earth-systems-model-pushes-ai-science-new-heights
+  unconfirmed: true
+- venue: SC 2026
+  award: Best Paper
+  title: Sensor Placement for Tsunami Early Warning via Large-Scale Bayesian Optimal Experimental Design
+  source: https://sc26.supercomputing.org/?p=475
+- venue: SC 2026
+  award: Best Student Paper
+  title: Do We Need Tensor Cores for Stencil Computations?
+  source: https://sc26.supercomputing.org/?p=475
+- venue: SC 2026
+  award: Gordon Bell Prize
+  title: Closing the FeMo-Cofactor 'Quantum-Advantage' Gap with Exascale Supercomputers
+  source: https://sc26.supercomputing.org/?p=475
+- venue: SC 2026
+  award: Gordon Bell Prize for Climate Modelling
+  title: Global Attention with Linear Complexity for Exascale Generative Data Assimilation in Earth System Prediction
+  source: https://sc26.supercomputing.org/?p=475
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: 'Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: 'FSZ: Breaking the Prediction-Throughput Trade-off in GPU Lossy Compression'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: 'From Alert Fatigue to Root Cause: Causal Failure Cascade Discovery in HPC System'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: 'DySpin: A Plug-and-Play Library Advancing Dynamic Sparse Long-Context Inference'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: 'SwarmLoRA: Batched Computation across Isolated Functions for Serverless LoRA Inference'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SC 2026
+  award: Best Student Paper Finalist
+  title: 'DOLPHIN: Scalable Disk–RAM–GPU Pipelined Training for Massive Temporal GNNs'
+  source: https://sc26.supercomputing.org/?p=39937
+- venue: SIGMOD 2025
+  award: Best Paper
+  title: 'LpBound: Pessimistic Cardinality Estimation Using Lp-Norms of Degree Sequences'
+  source: https://2025.sigmodconf.hosting.acm.org/sigmod_awards.shtml
+- venue: SIGMOD 2025
+  award: Best Paper
+  title: 'Low-Latency Transaction Scheduling via Userspace Interrupts: Why Wait or Yield When You Can Preempt?'
+  source: https://2025.sigmodconf.hosting.acm.org/sigmod_awards.shtml
+- venue: SIGMOD 2025
+  award: Best Paper Honorable Mention
+  title: 'CRDV: Conflict-free Replicated Data Views'
+  source: https://2025.sigmodconf.hosting.acm.org/sigmod_awards.shtml
+- venue: SIGMOD 2025
+  award: Best Paper Honorable Mention
+  title: 'DPconv: Super-Polynomially Faster Join Ordering'
+  source: https://2025.sigmodconf.hosting.acm.org/sigmod_awards.shtml
+- venue: SIGMOD 2025
+  award: Best Industry Paper
+  title: Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases
+  source: https://2025.sigmodconf.hosting.acm.org/sigmod_awards.shtml
+- venue: SIGMOD 2026
+  award: Best Paper
+  title: 'GPM: The Gaussian Pancake Mechanism for Planting Undetectable Backdoors in Differential Privacy'
+  source: https://2026.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2026
+  award: Best Paper Honorable Mention
+  title: 'F3: The Open-Source Data File Format for the Future'
+  source: https://2026.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2026
+  award: Best Paper Honorable Mention
+  title: Integrating Vector Databases across Embedding Models
+  source: https://2026.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2026
+  award: Best Paper Honorable Mention
+  title: 'Sublime: Sublinear Error & Space for Unbounded Skewed Streams'
+  source: https://2026.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2026
+  award: Best Industry Paper
+  title: 'CoddSpeed: Hardware Accelerated Query Processing in Microsoft Fabric'
+  source: https://2026.sigmod.org/sigmod_awards.shtml
+- venue: VLDB 2025
+  award: Best Research Paper
+  title: 'Diva: Dynamic Range Filter for Var-Length Keys and Queries'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best Research Paper
+  title: 'AnyBlox: A Framework for Self-Decoding Datasets'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best Research Paper Runner-Up
+  title: 'The Key to Effective UDF Optimization: Before Inlining, First Perform Outlining'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best Industry Paper
+  title: 'Ursa: A Lakehouse-Native Data Streaming Engine for Kafka'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best Industry Paper Runner-Up
+  title: 'Delta Sharing: An Open Protocol for Cross-Platform Data Sharing'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best EA&B Paper
+  title: The UDFBench Benchmark for General-purpose UDF Queries
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best EA&B Paper Runner-Up
+  title: 'The LDBC Financial Benchmark: Transaction Workload'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2025
+  award: Best Scalable Data Science Paper
+  title: 'Chameleon: a Heterogeneous and Disaggregated Accelerator System for Retrieval-Augmented Language Models'
+  source: https://vldb.org/2025/?conference-awards
+- venue: VLDB 2026
+  award: Best Research Paper
+  title: 'Garnet: A Next-Generation Cache-Store for Accelerating Applications and Services'
+  source: https://vldb.org/2026/conference-awards.html
+- venue: VLDB 2026
+  award: Best Research Paper Honorable Mention
+  title: 'Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization'
+  source: https://vldb.org/2026/conference-awards.html
+- venue: VLDB 2026
+  award: Best Research Paper Honorable Mention
+  title: How to Write to SSDs
+  source: https://vldb.org/2026/conference-awards.html
+- venue: VLDB 2026
+  award: Best Research Paper Honorable Mention
+  title: Demystifying and Improving Lazy Promotion in Cache Eviction
+  source: https://vldb.org/2026/conference-awards.html
+- venue: VLDB 2026
+  award: Best Industry Paper
+  title: 'OmniTable: A Unified Wide-Table System for Petabyte-Scale LLM Data Curation and Exploration'
+  source: https://vldb.org/2026/conference-awards.html
+- venue: VLDB 2026
+  award: Best Industry Paper Honorable Mention
+  title: 'FastCompose: Eliminating Compilation Cold Starts in Query Execution with Composition'
+  source: https://vldb.org/2026/conference-awards.html
+- venue: MLSys 2025
+  award: Outstanding Paper
+  title: 'FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper
+  title: The Hidden Bloat in Machine Learning Systems
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper Honorable Mention
+  title: 'Marconi: Prefix Caching for the Era of Hybrid LLMs'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper Honorable Mention
+  title: 'COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper Honorable Mention
+  title: 'Seesaw: High-throughput LLM Inference via Model Re-sharding'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper Honorable Mention
+  title: 'LAVA: Lifetime-Aware VM Allocation with Learned Distributions and Adaptation to Mispredictions'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2025
+  award: Outstanding Paper Honorable Mention
+  title: 'APOLLO: SGD-like Memory, AdamW-level Performance'
+  source: https://mlsys.org/virtual/2025/awards_detail
+- venue: MLSys 2026
+  award: Best Research Paper
+  title: 'LEANN: A Low-Storage Overhead Vector Index'
+  source: https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-LEANN.pdf
+- venue: MLSys 2026
+  award: Best Research Paper
+  title: 'BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding'
+  source: https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-BLASST.pdf
+- venue: MLSys 2026
+  award: Best Research Paper
+  title: 'StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation'
+  source: https://mlsys.org/media/mlsys-2026/best-papers/Best-Research-Paper-StreamDiffusionV2.pdf
+- venue: MLSys 2026
+  award: Best Industry Paper
+  title: 'ExecuTorch: A Unified PyTorch Solution to Run ML Models On-Device'
+  source: https://mlsys.org/media/mlsys-2026/best-papers/Best-Industry-Paper-ExecuTorch.pdf
+- venue: MLSys 2026
+  award: Best Industry Paper Honorable Mention
+  title: 'XProf: An Open, Scalable, and Extensible Profiling System for the Modern ML Stack'
+  source: https://ca.linkedin.com/in/huy-do
+  unconfirmed: true
+- venue: ISCA 2026
+  award: Best Paper Nominee
+  title: 'MLX: Multi-Layer Execution for Structured LLM Workload Acceleration on Spatial Architectures'
+  source: https://iscaconf.org/isca2026/program/
+- venue: ISCA 2026
+  award: Best Paper Nominee
+  title: 'CODO: An Automated Compiler for Comprehensive Dataflow Optimization'
+  source: https://iscaconf.org/isca2026/program/
+- venue: ISCA 2026
+  award: Best Paper Nominee
+  title: 'COSM: A Cooperative Scheduling Framework for Concurrent PIM and CPU Execution on Mobile Devices'
+  source: https://iscaconf.org/isca2026/program/
+- venue: SC 2026
+  award: Gordon Bell Finalist
+  title: Architecture-Agnostic Exascale Star-by-Star Simulation of Our Galaxy
+  source: https://www.alcf.anl.gov/news/galaxy-researchers-leveraging-alcf-and-olcf-systems-named-finalists-2026-gordon-bell-prize
+  unconfirmed: true
+- venue: SC 2026
+  award: Gordon Bell Finalist
+  title: Exascale Multiphysics Simulations for Liquid Metal Fusion Blankets
+  source: https://www.hpcwire.com/off-the-wire/exascale-fusion-simulation-team-named-finalist-for-2026-gordon-bell-prize/
+  unconfirmed: true
+- venue: PPoPP 2023
+  award: Best Paper
+  title: Provably Fast and Space-Efficient Parallel Biconnectivity
+  source: https://www.cs.ucr.edu/~yihans/
+- venue: SOSP 2026
+  award: Best Paper
+  title: It's the Kernel's Fault! Custom Page Fault Handling With bpf_fault
+  source: https://sigops.org/s/conferences/sosp/2026/
+- venue: SOSP 2026
+  award: Best Paper
+  title: Ahead-of-Time Analysis of Shell Program Effects
+  source: https://sigops.org/s/conferences/sosp/2026/
+- venue: SC 2026
+  award: Gordon Bell Finalist
+  title: 'Crossing the 12,000-Atom Barrier with Heterogeneous Quantum-Classical Supercomputing: Quantum Chemistry of Protein-Ligand Complexes'
+  source: https://sc26.conference-program.com/
+- venue: SC 2026
+  award: Gordon Bell Finalist
+  title: Exascale Distillation Workflows for Protein Structure Prediction on El Capitan
+  source: https://sc26.conference-program.com/
+- venue: SC 2026
+  award: Gordon Bell Finalist
+  title: 'Extreme-Scale Linear-Scaling Kohn-Sham DFT at 100 Million Atoms: Bridging Quantum Simulations and Experiments'
+  source: https://sc26.conference-program.com/
+- venue: SC 2026
+  award: Gordon Bell Climate Finalist
+  title: 4D Parallelism Unlocks Exascale Bayesian Neural Networks for High-Fidelity Atmospheric Modeling
+  source: https://sc26.conference-program.com/
+- venue: SC 2026
+  award: Gordon Bell Climate Finalist
+  title: 'SD3: The First Operationally-Proven, Fully Heterogeneous-Accelerated Global Kilometer-Scale Model with Inline Physics Architecture'
+  source: https://sc26.conference-program.com/
+- venue: SC 2026
+  award: Best Paper Finalist
+  title: Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs
+  source: https://sc26.conference-program.com/

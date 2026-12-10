@@ -84,7 +84,7 @@ By the end of the course, students should be able to:
 
 ## Paper Reading Lists
 
-Weeks 1–3 introduce the course topics. From week 4, students present papers from the reading lists below. Section 0 lists influential papers that are background for all sections. Sections 1–9 each have ten **suggested** papers for presentations and a longer reading list organized by sub-topic. The reading lists cover recent papers (2025–2027). Section 7 has many more papers, so it keeps only the 250 top-ranked ones by citations, awards and recency.
+Weeks 1–3 introduce the course topics. From week 4, students present papers from the reading lists below. Section 0 lists influential papers that are background for all sections. Sections 1–9 each have ten **suggested** papers for presentations and a longer reading list organized by sub-topic. The reading lists cover recent papers (2025–2027) and are updated monthly (see [MAINTAINING.md](MAINTAINING.md)). Section 7 has many more papers, so it keeps only the 250 top-ranked ones by citations, awards and recency.
 
 <!-- BEGIN SECTIONS -->
 

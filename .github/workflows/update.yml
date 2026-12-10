@@ -1,0 +1,71 @@
+name: Update reading lists
+
+on:
+  schedule:
+    # 05:23 UTC on the 2nd of each month, a day after csconf-papers refreshes its DBLP lists.
+    - cron: "23 5 2 * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/**", "config.yaml", "scripts/**"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: update-reading-lists
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Run offline tests
+        run: python -m pytest -q
+
+      # Find new papers, refresh Semantic Scholar counts and the section 5 mirror.
+      # Skipped on push events, which only re-render after a hand edit.
+      - name: Find new papers
+        id: fetch
+        if: github.event_name != 'push'
+        run: python scripts/update.py
+        continue-on-error: true
+        env:
+          # Optional repository secrets. With ANTHROPIC_API_KEY, Claude classifies new papers;
+          # without it, the title keywords in config.yaml do.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+
+      - name: Render pages
+        run: python scripts/build.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A -- data README.md [0-9]-*.md
+          git diff --staged --quiet || git commit -m "Update reading lists $(date -u +%Y-%m-%d)"
+          git push
+
+      - name: Open an issue if the run failed
+        if: failure() || steps.fetch.outcome == 'failure'
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const run = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Reading-list update failed on ${new Date().toISOString().slice(0, 10)}`,
+              body: `The monthly reading-list update failed (see the failed step in the run log). Nothing is lost if only fetching failed.\n\nRun log: ${run}\n\nUsually a transient DBLP or Semantic Scholar outage or rate limit: re-run the workflow.`,
+            });

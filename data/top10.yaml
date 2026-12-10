@@ -1,0 +1,537 @@
+# Hand-curated lists (not changed by scripts/update.py).
+# influential: section 0 of the README. sections: ten suggested papers per section, in display order.
+# short: name shown in the README table (defaults to the text before the colon).
+
+influential:
+- title: Wait-Free Synchronization
+  venue: TOPLAS 1991
+  link: https://doi.org/10.1145/114005.102808
+  gs: 2064
+- title: Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors
+  venue: TOCS 1991
+  link: https://doi.org/10.1145/103727.103729
+  gs: 1497
+  short: Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors (MCS lock)
+- title: Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms
+  venue: PODC 1996
+  link: https://doi.org/10.1145/248052.248106
+  gs: 969
+  short: Non-Blocking and Blocking Concurrent Queue Algorithms (Michael-Scott queue)
+- title: Scheduling Multithreaded Computations by Work Stealing
+  venue: JACM 1999
+  link: https://doi.org/10.1145/324133.324234
+  gs: 1977
+- title: The Implementation of the Cilk-5 Multithreaded Language
+  venue: PLDI 1998
+  link: https://doi.org/10.1145/277652.277725
+  gs: 1526
+- title: Dark Silicon and the End of Multicore Scaling
+  venue: ISCA 2011
+  link: https://doi.org/10.1145/2000064.2000108
+  gs: 2261
+- title: Benchmarking GPUs to Tune Dense Linear Algebra
+  venue: SC 2008
+  link: https://doi.org/10.1109/SC.2008.5214359
+  gs: 989
+- title: 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU'
+  venue: ISCA 2010
+  link: https://doi.org/10.1145/1815961.1816021
+  gs: 866
+  short: Debunking the 100X GPU vs. CPU Myth
+- title: 'PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs'
+  venue: OSDI 2012
+  link: https://www.usenix.org/conference/osdi12/technical-sessions/presentation/gonzalez
+  gs: 2056
+- title: 'Ligra: A Lightweight Graph Processing Framework for Shared Memory'
+  venue: PPoPP 2013
+  link: https://doi.org/10.1145/2442516.2442530
+  gs: 1077
+- title: A Lightweight Infrastructure for Graph Analytics
+  venue: SOSP 2013
+  link: https://doi.org/10.1145/2517349.2522739
+  gs: 624
+  short: A Lightweight Infrastructure for Graph Analytics (Galois)
+- title: Scalable GPU Graph Traversal
+  venue: PPoPP 2012
+  link: https://doi.org/10.1145/2145816.2145832
+  gs: 609
+- title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
+  venue: PPoPP 2016
+  link: https://doi.org/10.1145/2851141.2851145
+  short: Gunrock
+- title: Direction-Optimizing Breadth-First Search
+  venue: SC 2012
+  link: https://doi.org/10.1109/SC.2012.50
+- title: Billion-Scale Similarity Search with GPUs
+  venue: IEEE TBD 2019
+  link: https://arxiv.org/abs/1702.08734
+  gs: 6829
+  short: Billion-Scale Similarity Search with GPUs (Faiss)
+- title: 'Milvus: A Purpose-Built Vector Data Management System'
+  venue: SIGMOD 2021
+  link: https://doi.org/10.1145/3448016.3457550
+  gs: 736
+- title: 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node'
+  venue: NeurIPS 2019
+  link: https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf
+  gs: 556
+- title: Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors
+  venue: SC 2009
+  link: https://doi.org/10.1145/1654059.1654078
+  gs: 1012
+  short: SpMV on Throughput-Oriented Processors
+- title: Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms
+  venue: SC 2007
+  link: https://doi.org/10.1145/1362622.1362674
+  gs: 887
+  short: SpMV on Emerging Multicore Platforms
+- title: 'TVM: An Automated End-to-End Optimizing Compiler for Deep Learning'
+  venue: OSDI 2018
+  link: https://www.usenix.org/conference/osdi18/presentation/chen
+  gs: 2403
+- title: 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models'
+  venue: SC 2020
+  link: https://doi.org/10.1109/SC41405.2020.00024
+  gs: 2348
+- title: 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning'
+  venue: SC 2021
+  link: https://doi.org/10.1145/3458817.3476205
+  gs: 613
+- title: 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption'
+  venue: MICRO 2021
+  link: https://doi.org/10.1145/3466752.3480070
+  gs: 436
+sections:
+  1:
+  - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
+    venue: NSDI 2026
+    link: https://www.usenix.org/conference/nsdi26/presentation/zhang-zhaochen
+    award: Outstanding Paper
+    gs: 4
+  - title: 'COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts'
+    venue: MLSys 2025
+    link: https://openreview.net/forum?id=fGgQS5VW09
+    award: Outstanding Paper Honorable Mention
+    gs: 123
+  - title: 'MSCCL++: Rethinking GPU Communication Abstractions for AI Inference'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790188
+    award: Best Paper Honorable Mention
+    gs: 46
+  - title: 'Garnet: A Next-Generation Cache-Store for Accelerating Applications and Services'
+    venue: VLDB 2026
+    link: https://www.vldb.org/pvldb/vol19/p224-chandramouli.pdf
+    award: Best Research Paper
+    gs: 1
+  - title: 'Block-STM: Scaling Blockchain Execution by Turning Ordering Curse to a Performance Blessing'
+    venue: PPoPP 2023
+    link: https://doi.org/10.1145/3572848.3577524
+    gs: 153
+  - title: 'Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives'
+    venue: SC 2026
+    link: https://arxiv.org/abs/2607.16100
+    award: Best Paper Finalist
+    gs: 5
+  - title: 'CortenMM: Efficient Memory Management with Strong Correctness Guarantees'
+    venue: SOSP 2025
+    link: https://doi.org/10.1145/3731569.3764836
+    award: Best Paper
+    gs: 15
+  - title: 'Publish on Ping: A Better Way to Publish Reservations in Memory Reclamation for Concurrent Data Structures'
+    venue: PPoPP 2025
+    link: https://doi.org/10.1145/3710848.3710890
+    award: Distinguished Paper
+    gs: 2
+  - title: Binary Compatible Critical Section Delegation
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786439
+    award: Best Paper
+    gs: 1
+  - title: 'Attack of the Bubbles: Straggler-Resilient Pipeline Parallelism for Large Model Training'
+    venue: NSDI 2026
+    link: https://www.usenix.org/conference/nsdi26/presentation/wu-tianyuan
+    award: Outstanding Paper
+    gs: 9
+  2:
+  - title: 'PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel'
+    venue: VLDB 2023
+    link: https://doi.org/10.14778/3611540.3611569
+    gs: 1219
+  - title: 'CXLfork: Fast Remote Fork over CXL Fabrics'
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3676641.3715988
+    award: Best Paper
+    gs: 41
+  - title: 'Extended User Interrupts (xUI): Fast and Flexible Notification without Polling'
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3676641.3716028
+    award: Best Paper
+    gs: 23
+    short: Extended User Interrupts (xUI)
+  - title: 'Low-Latency Transaction Scheduling via Userspace Interrupts: Why Wait or Yield When You Can Preempt?'
+    venue: SIGMOD 2025
+    link: https://doi.org/10.1145/3725319
+    award: Best Paper
+    gs: 13
+    short: Low-Latency Transaction Scheduling via Userspace Interrupts
+  - title: 'Rethinking Thread Scheduling under Oversubscription: A User-Space Framework for Coordinating Multi-runtime and Multi-process Workloads'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786451
+    award: Best Paper Nominee
+    gs: 2
+    short: Rethinking Thread Scheduling under Oversubscription
+  - title: 'Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training'
+    venue: OSDI 2026
+    link: https://www.usenix.org/conference/osdi26/presentation/chen-luofan
+    award: Best Paper
+    gs: 3
+    short: Efficient Data Pipelines for LLM Pre-Training (Teaching the Old Dog New Tricks)
+  - title: 'GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores'
+    venue: SC 2025
+    link: https://doi.org/10.1145/3712285.3759861
+    award: Best Paper Finalist
+    gs: 2
+  - title: Provably Fast and Space-Efficient Parallel Biconnectivity
+    venue: PPoPP 2023
+    link: https://doi.org/10.1145/3572848.3577483
+    award: Best Paper
+    gs: 17
+    short: Parallel Biconnectivity (FAST-BCC)
+  - title: 'OpenCilk: A Modular and Extensible Software Infrastructure for Fast Task-Parallel Code'
+    venue: PPoPP 2023
+    link: https://doi.org/10.1145/3572848.3577509
+    gs: 55
+  - title: 'Parallel Integer Sort: Theory and Practice'
+    venue: PPoPP 2024
+    link: https://doi.org/10.1145/3627535.3638483
+    gs: 18
+    short: Parallel Integer Sort
+  3:
+  - title: 'Pond: CXL-Based Memory Pooling Systems for Cloud Platforms'
+    venue: ASPLOS 2023
+    link: https://doi.org/10.1145/3575693.3578835
+    gs: 778
+  - title: 'TPP: Transparent Page Placement for CXL-Enabled Tiered-Memory'
+    venue: ASPLOS 2023
+    link: https://doi.org/10.1145/3582016.3582063
+    gs: 590
+  - title: 'XSched: Preemptive Scheduling for Diverse XPUs'
+    venue: OSDI 2025
+    link: https://www.usenix.org/conference/osdi25/presentation/shen-weihang
+    gs: 42
+  - title: Demystifying CXL Memory with Genuine CXL-Ready Systems and Devices
+    venue: MICRO 2023
+    link: https://doi.org/10.1145/3613424.3614256
+    gs: 370
+  - title: 'Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization'
+    venue: VLDB 2026
+    link: https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf
+    award: Best Research Paper Honorable Mention
+    gs: 0
+    short: Scalable GPU Acceleration of Scalar Functions in Analytical Databases
+  - title: 'CoddSpeed: Hardware Accelerated Query Processing in Microsoft Fabric'
+    venue: SIGMOD 2026
+    link: https://doi.org/10.1145/3788853.3803077
+    award: Best Industry Paper
+    gs: 15
+  - title: 'PACT: A Criticality-First Design for Tiered Memory'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790198
+    award: Best Paper Honorable Mention
+    gs: 11
+  - title: It's the Kernel's Fault! Custom Page Fault Handling With bpf_fault
+    venue: SOSP 2026
+    link: https://doi.org/10.1145/3830418.3843896
+    award: Best Paper
+    gs: 0
+    short: Custom Page Fault Handling With bpf_fault
+  - title: How to Copy Memory? Coordinated Asynchronous Copy as a First-Class OS Service
+    venue: SOSP 2025
+    link: https://doi.org/10.1145/3731569.3764800
+    award: Best Paper
+    gs: 12
+    short: How to Copy Memory? (Coordinated Asynchronous Copy)
+  - title: 'CounterPoint: Using Hardware Event Counters to Refute and Refine Microarchitectural Assumptions'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790145
+    award: Best Paper
+    gs: 2
+  4:
+  - title: 'DOLPHIN: Scalable Disk–RAM–GPU Pipelined Training for Massive Temporal GNNs'
+    venue: SC 2026
+    link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a156/2lkuzlMVRII
+    award: Best Student Paper Finalist
+    gs: 0
+    short: DOLPHIN
+  - title: 'ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786461
+    gs: 0
+    short: ROME
+  - title: 'ThunderGNN: Unlocking Tensor Cores for Graph Neural Networks'
+    venue: VLDB 2026
+    link: https://www.vldb.org/pvldb/vol19/p2699-chen.pdf
+    gs: 0
+  - title: 'GraphRTX: Lighting the Way to Scalable Graph Analytics'
+    venue: SIGMOD 2026
+    link: https://doi.org/10.1145/3802070
+    gs: 0
+  - title: 'BerryBees: Breadth First Search by Bit-Tensor-Cores'
+    venue: PPoPP 2025
+    link: https://doi.org/10.1145/3710848.3710859
+    award: Distinguished Paper
+    gs: 20
+  - title: Accurate and Fast Approximate Graph Pattern Mining at Scale (ScaleGPM)
+    venue: VLDB 2025
+    link: https://arxiv.org/abs/2405.03488
+    gs: 14
+  - title: 'UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786431
+    award: Best Paper Nominee
+    gs: 2
+  - title: 'CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790142
+    gs: 1
+  - title: 'Pluto: High-Performance, Memory-Efficient Distributed Graph Analytics through Advanced Mirroring'
+    venue: OSDI 2026
+    link: https://www.usenix.org/conference/osdi26/presentation/wu-ying-wei
+    gs: 0
+  - title: Efficient GPU-Centric Evolving Graph Processing at Scale
+    venue: OSDI 2026
+    link: https://www.usenix.org/conference/osdi26/presentation/zhang-yunmo
+    gs: 0
+    short: GPU-Centric Evolving Graph Processing
+  5:
+  - title: 'LEANN: A Low-Storage Overhead Vector Index'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html
+    award: Best Research Paper
+    gs: 0
+  - title: 'RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search'
+    venue: SIGMOD 2024
+    link: https://doi.org/10.1145/3654970
+    gs: 321
+  - title: 'SPFresh: Incremental In-Place Update for Billion-Scale Vector Search'
+    venue: SOSP 2023
+    link: https://doi.org/10.1145/3600006.3613166
+    gs: 218
+  - title: 'VBASE: Unifying Online Vector Similarity Search and Relational Queries via Relaxed Monotonicity'
+    venue: OSDI 2023
+    link: https://www.usenix.org/conference/osdi23/presentation/zhang-qianxi
+    gs: 196
+  - title: 'ParlayANN: Scalable and Deterministic Parallel Graph-Based Approximate Nearest Neighbor Search Algorithms'
+    venue: PPoPP 2024
+    link: https://arxiv.org/pdf/2305.04359.pdf
+    gs: 137
+  - title: Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD
+    venue: OSDI 2025
+    link: https://www.usenix.org/conference/osdi25/presentation/guo
+    gs: 85
+    short: PipeANN (Best-First Search aligned with SSD)
+  - title: 'NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in On-SSD Graph-Based Vector Search'
+    venue: VLDB 2027
+    link: https://www.vldb.org/pvldb/vol20/p481-song.pdf
+    gs: 1
+  - title: 'SparsePath: Efficient Search and Updates for Distributed In-Memory Graph-Based ANNS'
+    venue: VLDB 2027
+    link: https://www.vldb.org/pvldb/vol20/p770-kim.pdf
+    gs: 0
+  - title: 'VADER: Filtered Vector Search with Declarative Recall'
+    venue: VLDB 2027
+    link: https://www.vldb.org/pvldb/vol20/p927-chatzakis.pdf
+    gs: 1
+  - title: All-in-One Graph-Based Indexing for Hybrid Search on GPUs
+    venue: SIGMOD 2027
+    link: https://arxiv.org/abs/2511.00855
+    gs: 8
+  6:
+  - title: Closing the FeMo-Cofactor 'Quantum-Advantage' Gap with Exascale Supercomputers
+    venue: SC 2026
+    link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a039/2lkuzegQw8M
+    award: Gordon Bell Prize
+    gs: 1
+    short: Closing the FeMo-Cofactor Quantum-Advantage Gap
+  - title: Global Attention with Linear Complexity for Exascale Generative Data Assimilation in Earth System Prediction
+    venue: SC 2026
+    link: https://arxiv.org/abs/2604.16590
+    award: Gordon Bell Prize for Climate Modelling
+    gs: 5
+    short: Exascale Generative Data Assimilation for Earth System Prediction
+  - title: Sensor Placement for Tsunami Early Warning via Large-Scale Bayesian Optimal Experimental Design
+    venue: SC 2026
+    link: https://arxiv.org/abs/2604.08812
+    award: Best Paper
+    gs: 3
+    short: Sensor Placement for Tsunami Early Warning
+  - title: Do We Need Tensor Cores for Stencil Computations?
+    venue: SC 2026
+    link: https://arxiv.org/abs/2603.00477
+    award: Best Student Paper
+    gs: 3
+  - title: 'Trojan Horse: Aggregate-and-Batch for Scaling Up Sparse Direct Solvers on GPU Clusters'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786442
+    award: Best Paper Nominee
+    short: Trojan Horse (Sparse Direct Solvers on GPU Clusters)
+  - title: Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs
+    venue: SC 2026
+    link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e
+    award: Best Paper Finalist
+    gs: 0
+    short: Format-Driven Pipeline Construction and Load Balancing for SpMM on GPUs
+  - title: 'FSZ: Breaking the Prediction-Throughput Trade-off in GPU Lossy Compression'
+    venue: SC 2026
+    link: https://arxiv.org/abs/2607.15413
+    award: Best Paper Finalist
+    gs: 0
+  - title: 'DTC-SpMM: Bridging the Gap in Accelerating General Sparse Matrix Multiplication with Tensor Cores'
+    venue: ASPLOS 2024
+    link: https://doi.org/10.1145/3620666.3651378
+    gs: 104
+  - title: Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs
+    venue: SC 2026
+    link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA
+    award: Best Paper Finalist
+    gs: 1
+    short: Shared Memory for NEP ML Potentials in Molecular Dynamics on GPUs
+  - title: 'ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores'
+    venue: PPoPP 2024
+    link: https://doi.org/10.1145/3627535.3638476
+    award: Best Paper
+    gs: 49
+  7:
+  - title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
+    venue: SOSP 2023
+    link: https://doi.org/10.1145/3600006.3613165
+    gs: 10972
+  - title: 'GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers'
+    venue: ICLR 2023
+    link: https://arxiv.org/abs/2210.17323
+    gs: 3806
+  - title: Efficient Streaming Language Models with Attention Sinks (StreamingLLM)
+    venue: ICLR 2024
+    link: https://arxiv.org/abs/2309.17453
+    gs: 3168
+  - title: 'AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration'
+    venue: MLSys 2024
+    link: https://arxiv.org/abs/2306.00978
+    gs: 2300
+  - title: 'Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale MoE LLM Inference'
+    venue: ISCA 2026
+    link: https://doi.org/10.1109/ISCA66397.2026.00021
+    award: Best Paper
+    gs: 9
+  - title: 'BLASST: Dynamic BLocked Attention Sparsity via Softmax Thresholding'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/c6ee784cbe46d854843e4c883a3321ef-Abstract-Conference.html
+    award: Best Research Paper
+    gs: 11
+  - title: 'StreamDiffusionV2: A Streaming System for Dynamic and Interactive Video Generation'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/698cfaf72a208aef2e78bcac55b74328-Abstract-Conference.html
+    award: Best Research Paper
+    gs: 16
+  - title: 'ExecuTorch: A Unified PyTorch Solution to Run ML Models On-Device'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html
+    award: Best Industry Paper
+    gs: 16
+  - title: 'DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency'
+    venue: HPCA 2025
+    link: https://doi.org/10.1109/HPCA61900.2025.00102
+    award: Best Paper
+    gs: 471
+  - title: 'FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving'
+    venue: MLSys 2025
+    link: https://openreview.net/forum?id=RXPofAsL8F
+    award: Outstanding Paper
+    gs: 513
+  8:
+  - title: 'Orion: A Fully Homomorphic Encryption Framework for Deep Learning'
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3676641.3716008
+    award: Best Paper
+    gs: 142
+  - title: 'WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores'
+    venue: HPCA 2025
+    link: https://doi.org/10.1109/HPCA61900.2025.00091
+    gs: 63
+  - title: 'Cheddar: A Swift Fully Homomorphic Encryption Library Designed for GPU Architectures'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3760250.3762223
+    gs: 45
+  - title: Accelerating Number Theoretic Transform with Multi-GPU Systems for Efficient Zero Knowledge Proof
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3669940.3707241
+    gs: 17
+    short: Multi-GPU NTT for ZKP
+  - title: 'Pipelonk: Accelerating End-to-End Zero-Knowledge Proof Generation on GPUs for PLONK-Based Protocols'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786448
+    gs: 5
+  - title: Evaluating Compiler Optimization Impacts on zkVM Performance
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790159
+    gs: 9
+    short: Compiler Optimization Impacts on zkVM Performance
+  - title: 'HyperDrive: Hierarchical Exploitation of Memory Efficiency for GPU-Based FHE Acceleration'
+    venue: ISCA 2026
+    link: https://doi.org/10.1109/ISCA66397.2026.00140
+    gs: 7
+  - title: A Framework for Developing and Optimizing FHE Programs on GPUs
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790120
+    gs: 4
+    short: A Framework for FHE Programs on GPUs
+  - title: 'LÆGIS: Pinpointing and Addressing Performance Overheads of GPU-Based Confidential Computing'
+    venue: ISCA 2026
+    link: https://doi.org/10.1109/ISCA66397.2026.00046
+    gs: 2
+  - title: Scalable Zero-knowledge Proof Made Easy
+    venue: HPCA 2027
+    link: https://chenxuhao.github.io/docs/hpca-2027.pdf
+  9:
+  - title: 'λ-Tune: Harnessing Large Language Models for Automated Database System Tuning'
+    venue: SIGMOD 2025
+    link: https://doi.org/10.1145/3709652
+    gs: 78
+  - title: 'LLM-R2: A Large Language Model Enhanced Rule-based Rewrite System for Boosting Query Efficiency'
+    venue: VLDB 2025
+    link: https://www.vldb.org/pvldb/vol18/p53-yuan.pdf
+    gs: 96
+  - title: 'KernelBench: Can LLMs Write Efficient GPU Kernels?'
+    venue: ICML 2025
+    link: https://arxiv.org/abs/2502.10517
+    gs: 386
+  - title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
+    venue: ICLR 2025
+    link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
+    gs: 1681
+  - title: 'PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction'
+    venue: ISCA 2026
+    link: https://doi.org/10.1109/ISCA66397.2026.00126
+    gs: 9
+  - title: 'PF-LLM: Large Language Model Hinted Hardware Prefetching'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790202
+    award: Best Paper
+    gs: 6
+  - title: 'AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html
+    gs: 40
+  - title: 'FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/37e44c4b5321605735be9761f9b758fc-Abstract-Conference.html
+    gs: 36
+  - title: 'SmoothE: Differentiable E-Graph Extraction'
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3669940.3707262
+    award: Best Paper
+    gs: 32
+  - title: 'KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta'
+    venue: ISCA 2026
+    link: https://doi.org/10.1109/ISCA66397.2026.00063
+    gs: 51

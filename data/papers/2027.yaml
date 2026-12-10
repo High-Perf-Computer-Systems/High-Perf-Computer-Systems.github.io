@@ -1,0 +1,199 @@
+# Papers for this year. `sections` maps section number -> sub-topic (a paper can be in several).
+# gs = Google Scholar citations (snapshot, Dec 2026); s2 = Semantic Scholar citations (refreshed monthly).
+# `auto: true` marks papers added by scripts/update.py whose section/sub-topic still needs a human check.
+
+- title: 'AGRL: An Agentic GraphRAG Framework with Reinforcement Learning for Database Configuration Debugging'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    9: Database Knob and Configuration Tuning
+  gs: 0
+  s2: 0
+
+- title: 'Amora: Communication-Efficient Private Approximate Nearest Neighbors Search'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    8: Private Information Retrieval and Encrypted Search
+
+- title: 'Break Iteration Barrier: Parallelize Priority-Based Graph Processing'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Parallel Graph Algorithms
+
+- title: 'E-LQO: A Comprehensive Energy Evaluation Framework for Learned Query Optimization: [Experiments & Analysis]'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    9: Learned Query Optimization and Rewriting
+  gs: 0
+  s2: 0
+
+- title: 'EASE: Resource-Aware Query Scheduling across Heterogeneous Cloud Compute Services'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    2: Cloud Resource Management and VM/Container Scheduling
+
+- title: 'EDGE-CSM: Edge-Driven Graph Engine for Continuous Subgraph Matching'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Graph Pattern Mining & Subgraph Matching
+
+- title: 'FastTGM: Efficient Seed-Rooted Temporal Motif Counting with Compressed States'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Graph Pattern Mining & Subgraph Matching
+
+- title: 'FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Graph Accelerators & PIM
+
+- title: 'FROST: Accelerating Temporal Graph Neural Network Training via a Unified Multi-GPU Framework'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Temporal GNNs, GNN Kernels & Inference
+
+- title: 'GJP: Fast and Efficient Join-Project Query Processing on GPUs Using Density-Aware Matrix Multiplication'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+
+- title: 'Holon: Materializing Reusable Agent Computations for Efficient LLM Agent Serving'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+
+- title: 'How Good Are Learned Cardinality Estimators, Really? A Comprehensive Experimental Study: [Experiments & Analysis]'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    9: Learned Query Optimization and Rewriting
+
+- title: Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Dynamic Trees & Dynamic Connectivity
+
+- title: 'InferQ: A Database-Oriented Benchmark for Quantum Circuits Simulation: [Experiments & Analysis]'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    6: Quantum Circuit Simulation and Hybrid Systems
+
+- title: 'NeutronSparse: Coordinating Heterogeneous Engines for Sparse Matrix Multiplication on NPUs'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    6: Sparse Kernels on CPUs and GPUs
+
+- title: 'PRDCC: PRedictive Deterministic Concurrency Control under High Contention'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    1: Transactions and Concurrency Control
+
+- title: 'SapphMap: A Differentially Oblivious Map for Enclaves'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    8: MPC, ORAM and Oblivious Analytics
+
+- title: Scaling Up Density Decomposition on Massive Graphs
+  venue: SIGMOD
+  year: 2027
+  sections:
+    4: Parallel Graph Algorithms
+
+- title: 'StaleFlow: Staleness-Aware Data Management for Mitigating Data Skewness in Fully Disaggregated RL Post-Training'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    7: RL Post-Training Systems
+  gs: 12
+  s2: 17
+
+- title: 'VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs'
+  venue: SIGMOD
+  year: 2027
+  sections:
+    8: Zero-Knowledge Proof Systems and Accelerators
+
+- title: 'EmbedPart: Embedding-Driven Graph Partitioning for Scalable Graph Neural Network Training'
+  venue: VLDB
+  year: 2027
+  sections:
+    4: Distributed & Large-Scale GNN Training
+  url: https://www.vldb.org/pvldb/vol20/p885-merkel.pdf
+
+- title: 'From Large to Small Graphs: A Data Management Perspective on Sampling in Graph Neural Network Training'
+  venue: VLDB
+  year: 2027
+  sections:
+    4: Distributed & Large-Scale GNN Training
+  url: https://www.vldb.org/pvldb/vol20/p566-vatter.pdf
+
+- title: 'HNSecW: A Logarithmic-Time MPC Protocol for Approximate Nearest Neighbor Search'
+  venue: VLDB
+  year: 2027
+  sections:
+    8: MPC, ORAM and Oblivious Analytics
+  url: https://www.vldb.org/pvldb/vol20/p284-dong.pdf
+
+- title: 'MTServe: Efficient Serving for Generative Recommendation Models with Hierarchical Caches'
+  venue: VLDB
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://www.vldb.org/pvldb/vol20/p761-cheng.pdf
+  gs: 3
+  s2: 2
+
+- title: 'ObliGraph: Graph Pattern Query Processing with Full and Differential Obliviousness'
+  venue: VLDB
+  year: 2027
+  sections:
+    8: MPC, ORAM and Oblivious Analytics
+  url: https://www.vldb.org/pvldb/vol20/p510-wang.pdf
+
+- title: 'Replace or Augment: Rethinking the Role of Learned Indexes in Relational Databases'
+  venue: VLDB
+  year: 2027
+  sections:
+    9: Learned Indexes and Learned Data Structures
+  url: https://www.vldb.org/pvldb/vol20/p1-chen.pdf
+  gs: 0
+  s2: 0
+
+- title: 'Unfair by design: eBPF-based scheduling of mixed database workloads'
+  venue: VLDB
+  year: 2027
+  sections:
+    2: Thread, Kernel and Preemptive Scheduling
+  url: https://www.vldb.org/pvldb/vol20/p649-scherzinger.pdf
+
+- title: Unleashing the Full Potential of Heterogeneous CPU-GPU Resources for Efficient and Scalable Subgraph Matching
+  venue: VLDB
+  year: 2027
+  sections:
+    4: Graph Pattern Mining & Subgraph Matching
+  url: https://www.vldb.org/pvldb/vol20/p256-zhang.pdf
+
+- title: 'WAter: A Workload-Adaptive Knob Tuning System based on Workload Compression'
+  venue: VLDB
+  year: 2027
+  sections:
+    9: Database Knob and Configuration Tuning
+  url: https://www.vldb.org/pvldb/vol20/p338-tang.pdf
+  gs: 0
+  s2: 0

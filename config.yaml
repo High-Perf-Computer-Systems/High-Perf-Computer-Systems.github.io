@@ -1,0 +1,836 @@
+# Configuration for the CSE 920 reading lists. scripts/update.py and scripts/build.py read this file.
+#
+# venues: where to find accepted papers (same scheme as ANNS-ReadingList's config.yaml).
+#   csconf: name in https://github.com/RealZST/csconf-papers (DBLP-derived, refreshed monthly)
+#   dblp: DBLP TOC keys for the SPARQL endpoint; "{year-2007}" etc. are offsets, "{vol}" expands to 1..4
+#   dblp_issue: a journal volume restricted to one issue (PLDI papers appear in PACMPL issue "PLDI")
+#   official: accepted-paper / program pages read before DBLP indexes an edition ("{yy}" = 2-digit year)
+# sections: per-section scope, sub-topics, and title keywords for new papers.
+#   keywords.strong: a new title matching any of these is added to the section automatically (marked auto)
+#   keywords.weak:   a new title matching only these is listed in data/candidates.md for review
+#   classify: sub-topic rules tried in order; the first matching regex wins (the last rule is a catch-all)
+
+start_year: 2025
+skip_titles: [^reproducibility report, ^front matter, ^(keynote|invited talk|panel|tutorial|workshop)\b, '^(demo|poster|abstract)\s*:', ^demonstrat(ing|ion)\b, ^a demonstration of]
+scholar_snapshot: 2026-12
+instructor_rules: ['Section 3 is algorithm, system-software and compiler optimization FOR hardware (memory hierarchy, GPUs, TPUs/NPUs, DPUs, FPGAs, PIM, storage, profiling). New hardware architectures and
+    accelerator designs do not belong in section 3.', 'Section 7 is systems FOR machine learning (serving, training, ML compilers and kernels, quantization, ML accelerators).', 'Section 9 is AI/ML FOR systems
+    and performance optimization. Systems-for-AI papers (ML serving, non-AI ML compilers, training systems) belong in section 7, not 9.', 'Vector search and approximate nearest neighbor search belong to
+    section 5, which is maintained elsewhere: do not place them in other sections, except privacy-preserving vector search in section 8.', 'Pure formal verification, PL theory, security attacks and side
+    channels without a performance contribution belong to no section, except concurrency correctness and memory models in section 1.']
+s2_to_scholar_ratio: 1.24
+venues_text: SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys
+venue_order:
+- SOSP
+- OSDI
+- NSDI
+- ASPLOS
+- SIGMOD
+- VLDB
+- MLSys
+- ISCA
+- MICRO
+- HPCA
+- SC
+- PPoPP
+- PLDI
+venues:
+  SOSP:
+    csconf: SOSP
+    dblp: ['conf/sosp/sosp{year}']
+  OSDI:
+    csconf: OSDI
+    dblp: ['conf/osdi/osdi{year}']
+  NSDI:
+    csconf: NSDI
+    dblp: ['conf/nsdi/nsdi{year}']
+  ASPLOS:
+    csconf: ASPLOS
+    dblp: ['conf/asplos/asplos{year}-{vol}']
+  SIGMOD:
+    csconf: SIGMOD
+    official: ['https://{year}.sigmod.org/sigmod_papers.shtml']
+  VLDB:
+    csconf: VLDB
+    dblp: ['journals/pvldb/pvldb{year-2007}']
+    dblp_extra:
+    - key: journals/pvldb/pvldb{year-2008}
+      issues: [13]
+    official: ['https://www.vldb.org/pvldb/volumes/{year-2007}/']
+    rolling: true
+  MLSys:
+    csconf: MLSys
+    dblp: ['conf/mlsys/mlsys{year}']
+  ISCA:
+    dblp: ['conf/isca/isca{year}']
+  MICRO:
+    dblp: ['conf/micro/micro{year}']
+    official: ['https://www.microarch.org/micro{year-1967}/program/']
+  HPCA:
+    dblp: ['conf/hpca/hpca{year}']
+  SC:
+    dblp: ['conf/sc/sc{year}']
+    official: ['https://sc{yy}.conference-program.com/']
+  PPoPP:
+    dblp: ['conf/ppopp/ppopp{year}']
+  PLDI:
+    dblp_issue:
+      key: journals/pacmpl/pacmpl{year-2016}
+      issue: PLDI
+mirror:
+  section: 5
+  name: High-Performance Data Systems
+  file: 5-High-Perf-DataSys.md
+  readme: https://raw.githubusercontent.com/bass-research-group/ANNS-ReadingList/main/README.md
+  repo: https://github.com/bass-research-group/ANNS-ReadingList
+ranking:
+  cap: 250
+  award_win: 6
+  award_other: 4
+  top10_bonus: 100
+  recency:
+    2027: 5
+    2026: 4
+    2025: 3
+    2024: 2
+    2023: 1
+sections:
+  1:
+    name: Synchronization and Communication
+    file: 1-Sync-Comm-ReadingList.md
+    scope: 'Locks, atomics, lock-free and concurrent data structures, memory reclamation, transactions and concurrency control, consensus and replication, and concurrency correctness; plus communication:
+      collective communication, communication–computation overlap in distributed training, RDMA and datacenter transports, SmartNICs, in-network computing and interconnects.'
+    keywords:
+      strong:
+      - \block(s|ing)?\b
+      - lock-free
+      - wait-free
+      - non-blocking
+      - \batomic
+      - \bmutex
+      - memory reclamation
+      - \bRCU\b
+      - transaction
+      - concurrency control
+      - \bMVCC\b
+      - serializab
+      - \bconsensus
+      - \bPaxos
+      - \bRaft\b
+      - \bBFT\b
+      - Byzantine
+      - state machine replication
+      - linearizab
+      - data race
+      - memory model
+      - collective communication
+      - all-?reduce
+      - all-to-all
+      - \bNCCL\b
+      - \bRDMA\b
+      - congestion control
+      - SmartNIC
+      - in-network
+      - programmable switch
+      - \bRPC\b
+      weak: [synchroniz, concurren, replicat, communication, network, interconnect, \bMPI\b, transport]
+    subtopics:
+    - name: Locks, Atomics and Delegation
+      group: Synchronization and Concurrency
+      description: Locks, reader-writer locks, delegation, atomic instructions and cache-coherence/RDMA-atomic synchronization support
+    - name: Lock-Free Structures and Memory Reclamation
+      group: Synchronization and Concurrency
+      description: Lock-free/concurrent indexes and data structures, safe memory reclamation, scalable concurrent memory management
+    - name: Transactions and Concurrency Control
+      group: Synchronization and Concurrency
+      description: Software/hardware transactional memory, MVCC, 2PL/OCC, deterministic and distributed transactions under contention
+    - name: Consensus, Replication and Linearizability
+      group: Synchronization and Concurrency
+      description: Paxos/Raft/BFT/DAG consensus, state-machine replication, linearizable reads, in-network or trusted-hardware agreement
+    - name: Concurrency Correctness and Testing
+      group: Synchronization and Concurrency
+      description: Linearizability/atomicity monitoring, data-race detection and fixing, memory models, concurrency and isolation bug testing
+    - name: Collective Communication Libraries and Algorithms
+      group: Communication and Networking
+      description: All-reduce/all-to-all/NCCL-MPI-style libraries, topology-aware schedule synthesis, compression and tuning of collectives, GPU-initiated communication
+    - name: Distributed Training Communication, Overlap and Stragglers
+      group: Communication and Networking
+      description: Communication-computation overlap, MoE/expert-parallel communication, training fault diagnosis, checkpointing over network, straggler-resilient parallel training
+    - name: RDMA, Datacenter Transport and RPC
+      group: Communication and Networking
+      description: RDMA stacks and transports, congestion control for datacenter and AI clusters, GPU networking, RPC and serialization performance
+    - name: SmartNICs, In-Network Computing and Interconnect Fabrics
+      group: Communication and Networking
+      description: SmartNIC offload, programmable-switch in-network computing, NoC/chiplet/CXL/wafer-scale and scale-up interconnects
+    classify:
+    - subtopic: Concurrency Correctness and Testing
+      rules: [data race, memory model, verif, '\bbugs?\b', testing, fuzz, checker, correctness, linearizability (check|monitor)]
+    - subtopic: Collective Communication Libraries and Algorithms
+      rules: [collective, 'all-?reduce', all-to-all, \bNCCL, \bMPI\b, broadcast]
+    - subtopic: Distributed Training Communication, Overlap and Stragglers
+      rules: [overlap, gradient, 'expert[- ]parallel', \bMoE\b, straggler, training]
+    - subtopic: SmartNICs, In-Network Computing and Interconnect Fabrics
+      rules: [SmartNIC, in-network, switch, \bP4\b, interconnect, fabric, NVLink, topolog, optical, \bDPU]
+    - subtopic: RDMA, Datacenter Transport and RPC
+      rules: [\bRDMA\b, transport, congestion, \bRPC\b, \bTCP\b, RoCE, network stack, packet]
+    - subtopic: Consensus, Replication and Linearizability
+      rules: [consensus, Paxos, \bRaft\b, \bBFT\b, Byzantine, replicat, state machine, linearizab, ledger, blockchain]
+    - subtopic: Transactions and Concurrency Control
+      rules: [transaction, MVCC, concurrency control, serializab, isolation, \bOCC\b, \b2PL\b]
+    - subtopic: Locks, Atomics and Delegation
+      rules: ['\block(s|ing)?\b(?!-free)', mutex, atomic, delegation, reader-writer, futex]
+    - subtopic: Lock-Free Structures and Memory Reclamation
+      rules: [lock-free, wait-free, non-blocking, reclamation, \bRCU\b, concurrent]
+  2:
+    name: Parallel Algorithms and Runtime Systems
+    file: 2-Parallel-Algo-Runtime-ReadingList.md
+    scope: Parallel algorithms and data structures, work stealing and task runtimes, scheduling and load balancing (threads, kernels, clusters, GPUs), serverless runtimes, and parallelism strategies, elasticity
+      and straggler handling for distributed training.
+    keywords:
+      strong:
+      - work[- ]steal
+      - task[- ](parallel|based|runtime)
+      - \bserverless
+      - \bFaaS\b
+      - cold[- ]start
+      - load[- ]balanc
+      - pipeline parallel
+      - (sequence|context|tensor|hybrid) parallel
+      - parallelization (plan|strateg)
+      - parallelism (plan|strateg)
+      - straggler
+      - \belastic
+      - preempt
+      - oversubscri
+      - cluster schedul
+      - GPU cluster
+      - (job|thread|kernel|GPU|task) schedul
+      - parallel (algorithm|sort|hash|data structure|tree|batch)
+      - batch-dynamic
+      - deterministic (parallel|execution|runtime)
+      weak: [schedul, \bparallel, runtime, resource (allocation|management), workflow, autoscal]
+    subtopics:
+    - name: Pipeline, Sequence and Context Parallelism
+      group: Distributed Training Parallelism
+      description: Pipeline, sequence/context and tensor parallel schemes and schedules for training large models
+    - name: Hybrid Parallelism Planning and Device Placement
+      group: Distributed Training Parallelism
+      description: Planning, search and placement of hybrid parallel strategies across devices and clusters
+    - name: Stragglers, Elasticity and Fault Tolerance in Training
+      group: Distributed Training Parallelism
+      description: Straggler detection, elastic/malleable training, checkpointing and failure diagnosis
+    - name: GPU and ML Cluster Scheduling
+      group: Cluster and Cloud Scheduling
+      description: Scheduling, sharing and multiplexing of GPUs and ML jobs in clusters
+    - name: Cloud Resource Management and VM/Container Scheduling
+      group: Cluster and Cloud Scheduling
+      description: VM, container and datacenter resource allocation, placement and load shifting
+    - name: Elastic Data-Processing Runtimes and Workflow Scheduling
+      group: Cluster and Cloud Scheduling
+      description: Elastic query/dataflow runtimes, DAG and workflow scheduling
+    - name: Thread, Kernel and Preemptive Scheduling
+      group: Cluster and Cloud Scheduling
+      description: OS and user-space thread scheduling, preemption and runtime coordination
+    - name: Cold Starts and Function Runtimes
+      group: Serverless Runtimes
+      description: Cold-start reduction, snapshots/fork and lightweight function sandboxes
+    - name: Serverless Resource Management and Workflows
+      group: Serverless Runtimes
+      description: Resource-, cost- and carbon-aware serverless orchestration and workflows
+    - name: Serverless GPU, LLM and Stateful Computing
+      group: Serverless Runtimes
+      description: Serverless GPU sharing, LLM scaling and stateful serverless computing
+    - name: Work Stealing and Task-Based Runtimes
+      group: Parallel Algorithms and Task Runtimes
+      description: Work stealing, task-based runtimes and verified/responsive parallel schedulers
+    - name: Parallel Algorithms and Data Structures
+      group: Parallel Algorithms and Task Runtimes
+      description: 'Parallel algorithms and data structures: sorting, trees, matching, joins, parsing'
+    - name: Parallel Execution Models and Deterministic Runtimes
+      group: Parallel Algorithms and Task Runtimes
+      description: Deterministic and parallel execution models, parallelizing compilers, parallel smart contracts
+    classify:
+    - subtopic: Cold Starts and Function Runtimes
+      rules: ['cold[- ]start', \bfork\b, snapshot, (serverless|FaaS).*(runtime|startup|sandbox)]
+    - subtopic: Serverless GPU, LLM and Stateful Computing
+      rules: [(serverless|FaaS).*(GPU|LLM|model|stateful|inference), (GPU|LLM|model|stateful|inference).*(serverless|FaaS)]
+    - subtopic: Serverless Resource Management and Workflows
+      rules: [serverless, \bFaaS\b, function]
+    - subtopic: Pipeline, Sequence and Context Parallelism
+      rules: [pipeline parallel, (sequence|context) parallel, \bpipelin, bubble]
+    - subtopic: Stragglers, Elasticity and Fault Tolerance in Training
+      rules: [straggler, elastic, 'fault[- ]toleran', preemptible, failure]
+    - subtopic: Hybrid Parallelism Planning and Device Placement
+      rules: [parallel(ism|ization) (plan|strateg|search), device placement, (hybrid|tensor|3D|4D) parallel, heterogeneous (GPU|cluster|hardware)]
+    - subtopic: GPU and ML Cluster Scheduling
+      rules: [GPU cluster, (ML|DL|deep learning|training|LLM) (cluster|job), cluster schedul.*(GPU|ML|DL), GPU (schedul|shar|alloc)]
+    - subtopic: Thread, Kernel and Preemptive Scheduling
+      rules: [thread, preempt, interrupt, oversubscri, kernel schedul, \bcore (alloc|schedul)]
+    - subtopic: Cloud Resource Management and VM/Container Scheduling
+      rules: ['\bVMs?\b', virtual machine, container, cloud, resource (alloc|manag), datacenter, autoscal]
+    - subtopic: Elastic Data-Processing Runtimes and Workflow Scheduling
+      rules: [workflow, 'data[- ]processing', dataflow, stream, \bSpark\b, pipeline]
+    - subtopic: Work Stealing and Task-Based Runtimes
+      rules: ['work[- ]steal', task, \bfork-join, runtime]
+    - subtopic: Parallel Execution Models and Deterministic Runtimes
+      rules: [determinis, execution model, programming model, \bstreaming]
+    - subtopic: Parallel Algorithms and Data Structures
+      rules: [.]
+  3:
+    name: Hardware-Aware Performance Optimization
+    file: 3-HW-Aware-Perf-Opt-ReadingList.md
+    scope: 'Algorithm, system-software and compiler optimizations that exploit the hardware: the memory hierarchy (caches, prefetching, CXL / tiered / disaggregated memory, NUMA), GPUs, TPUs/NPUs, DPUs/SmartNICs,
+      FPGAs and other accelerators, processing-in/near-memory, and storage, plus profiling and performance modeling. New hardware architectures and accelerator designs are out of scope.'
+    keywords:
+      strong:
+      - \bCXL\b
+      - tiered memory
+      - memory tier
+      - \bNUMA\b
+      - far memory
+      - disaggregated memory
+      - memory disaggregation
+      - prefetch
+      - cache (replacement|eviction|management|partition)
+      - \bTLB\b
+      - page (table|walk|fault|migration|placement|cache)
+      - address translation
+      - unified (virtual )?memory
+      - \bUVM\b
+      - GPU (memory|sharing|kernel|multitasking|direct|storage)
+      - \bon GPUs?\b
+      - tensor cores?
+      - processing[- ]in[- ]memory
+      - \bPIM\b
+      - near[- ](memory|data)
+      - \bSSDs?\b
+      - \bI/O\b
+      - storage (stack|hierarchy|system)
+      - \bDPUs?\b
+      - \bFPGAs?\b
+      - \bNPUs?\b
+      - \bTPUs?\b
+      - \bXPUs?\b
+      - \bAMX\b
+      - \bSME\b
+      - profil(er|ing)
+      - performance (model|predict|analysis|counter)
+      - binary translat
+      - heterogeneous (memory|system|computing)
+      - memory allocat
+      - \bmmap\b
+      - huge ?page
+      weak: [\bcache, \bmemory\b, '\bGPUs?\b', accelerat, hardware, simulat, compiler, offload]
+      exclude: [\battack, 'side[- ]channel', \bfuzz, \bverif, \baccelerator (design|architecture)\b, '^[^:]*: an? [^:]*accelerator for']
+    subtopics:
+    - name: CXL, Tiered Memory and NUMA
+      group: Memory Hierarchy
+      description: Page placement and migration, allocation and data sharing on CXL / tiered memory and NUMA servers; CXL characterization
+    - name: Memory Disaggregation and Far Memory
+      group: Memory Hierarchy
+      description: Far-memory runtimes, paging, indexes, allocation and caching over RDMA/CXL disaggregated memory
+    - name: Caches, Prefetching and Address Translation
+      group: Memory Hierarchy
+      description: Software and OS-guided caching and prefetching, cache eviction algorithms, page-cache and page-fault customization, memory copy and translation support
+    - name: GPU Memory Management and Address Translation
+      group: GPUs
+      description: Unified virtual memory and oversubscription, multi-GPU/chiplet page management, GPU page walks and memory placement
+    - name: GPU Software Optimization, Sharing and Kernels
+      group: GPUs
+      description: GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data processing, GPU programming and compilers
+    - name: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+      group: Accelerators
+      description: Compilers, runtimes, scheduling, mapping, offloading and characterization for TPUs/NPUs, AI ASICs, matrix engines (AMX/SME), DPUs/SmartNICs/IPUs and FPGAs; accelerator hardware design
+        is out of scope
+    - name: Software for Processing-in-Memory and Near-Memory Computing
+      group: Near-Data Computing and Storage
+      description: PIM compilers, autotuning, allocators, scheduling and PIM-aware data structures and databases
+    - name: Storage Hierarchy and I/O Performance
+      group: Near-Data Computing and Storage
+      description: SSD write paths, CXL/memory-semantic SSDs, GPU-storage I/O stacks, tiered storage and pushdown
+    - name: Heterogeneous Systems and Compiler/Runtime Support
+      group: Cross-Stack Optimization
+      description: CPU-GPU heterogeneous execution, superchip offloading, binary translation and compiler/runtime support for hardware
+    - name: Profiling, Performance Modeling and Simulation
+      group: Cross-Stack Optimization
+      description: Profilers, tracing, analytical and ML performance models, simulators, power/energy characterization
+    classify:
+    - subtopic: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+      rules: ['\bDPUs?\b', '\bFPGAs?\b', '\bNPUs?\b', '\bTPUs?\b', '\bXPUs?\b', SmartNIC, \bIPU\b, \bAMX\b, \bSME\b, Ascend, \bAI (accelerator|ASIC), accelerator]
+    - subtopic: Software for Processing-in-Memory and Near-Memory Computing
+      rules: ['processing[- ]in[- ]memory', \bPIM\b, 'near[- ](memory|data)', in-memory comput, \bDIMM]
+    - subtopic: GPU Memory Management and Address Translation
+      rules: [(GPU|unified).*(memory|page|address|TLB|oversubscri), \bUVM\b, multi-GPU.*(memory|page)]
+    - subtopic: GPU Software Optimization, Sharing and Kernels
+      rules: ['\bGPUs?\b', CUDA, 'tensor cores?', warp]
+    - subtopic: CXL, Tiered Memory and NUMA
+      rules: [\bCXL\b, tier, \bNUMA\b, heterogeneous memory, persistent memory, page (migration|placement)]
+    - subtopic: Memory Disaggregation and Far Memory
+      rules: [far memory, disaggregat, remote memory, memory pool]
+    - subtopic: Storage Hierarchy and I/O Performance
+      rules: ['\bSSDs?\b', \bI/O\b, storage, flash, file system, \bNVMe]
+    - subtopic: Profiling, Performance Modeling and Simulation
+      rules: [profil, performance (model|predict|analysis), simulat, characteriz, benchmark, tracing, observab, counter]
+    - subtopic: Caches, Prefetching and Address Translation
+      rules: [cache, prefetch, \bTLB\b, page (table|walk|fault), address translation, memory (management|allocat|copy), 'huge ?page']
+    - subtopic: Heterogeneous Systems and Compiler/Runtime Support
+      rules: [.]
+  4:
+    name: High-Performance Graph Processing
+    file: 4-Graph-Processing-ReadingList.md
+    scope: Graph analytics frameworks, parallel / GPU / distributed graph algorithms, graph pattern mining and subgraph matching, dynamic and streaming graphs, graph databases and query processing, GNN
+      systems, and graph accelerators. Graph-based vector search is in [section 5](5-High-Perf-DataSys.md).
+    keywords:
+      strong:
+      - \bgraphs?\b
+      - \bGNNs?\b
+      - subgraph
+      - triangle
+      - \bk-?core
+      - \bclique
+      - shortest path
+      - \bBFS\b
+      - breadth[- ]first
+      - PageRank
+      - random walk
+      - connected component
+      - connectivity
+      - spanning tree
+      - motif
+      - community (detection|search)
+      - \bmatching in bipartite
+      - densest
+      - Steiner
+      - path quer
+      - \bRPQ
+      - truss
+      weak: [\bnetwork analy, \btree, \bmatching\b, relational]
+      exclude: [e-graph, 'computation(al)? graph', graph-based (ANN|approximate|vector|index), 'nearest[- ]neighbo', vector (search|database), '\bANNS?\b', graph compil, task graph, CUDA graph, scene graph,
+        dataflow graph]
+    subtopics:
+    - name: Parallel Graph Algorithms
+      group: Graph Algorithms & Mining
+      description: Parallel/GPU/multicore shortest paths, matching, connectivity and cohesive-subgraph computation at scale
+    - name: Graph Pattern Mining & Subgraph Matching
+      group: Graph Algorithms & Mining
+      description: Subgraph matching/counting, motif and pattern mining on CPUs, GPUs and clusters, exact and approximate
+    - name: Dynamic Trees & Dynamic Connectivity
+      group: Graph Algorithms & Mining
+      description: Parallel/concurrent tree and forest data structures, dynamic connectivity and spanning-tree maintenance
+    - name: Graph Processing Frameworks & Partitioning
+      group: Graph Systems
+      description: Distributed, out-of-core, GPU and heterogeneous graph analytics frameworks, formats, reordering and partitioning
+    - name: Dynamic, Temporal & Streaming Graph Systems
+      group: Graph Systems
+      description: Storage and processing for evolving, temporal and streaming graphs
+    - name: Graph Databases & Query Processing
+      group: Graph Systems
+      description: Graph DBMS engines, path queries and query optimization/concurrency with a performance focus
+    - name: Distributed & Large-Scale GNN Training
+      group: GNN Systems
+      description: Multi-GPU, distributed, out-of-core and sampling-based GNN training systems
+    - name: Temporal GNNs, GNN Kernels & Inference
+      group: GNN Systems
+      description: Temporal/dynamic GNN training, GNN sparse kernels and inference/serving systems
+    - name: Graph Accelerators & PIM
+      group: Architecture & Accelerators
+      description: FPGA/ASIC/PIM/near-memory accelerators and architectures for graph processing and mining
+    - name: GNN Accelerators
+      group: Architecture & Accelerators
+      description: Hardware accelerators for static, dynamic and transformer-style GNNs
+    classify:
+    - subtopic: GNN Accelerators
+      rules: ['\bGNNs?\b.*accelerat', 'accelerat.*\bGNNs?\b']
+    - subtopic: Graph Accelerators & PIM
+      rules: [accelerat, \bFPGA, \bPIM\b, 'processing[- ]in[- ]memory', 'near[- ]memory', hardware]
+    - subtopic: Temporal GNNs, GNN Kernels & Inference
+      rules: ['temporal (graph )?(neural|GNN|graph learning)', \bTGNN, GNN.*(inference|kernel|serving), (dynamic|temporal) GNN]
+    - subtopic: Distributed & Large-Scale GNN Training
+      rules: ['\bGNNs?\b', graph neural, 'graph (representation )?learning']
+    - subtopic: Dynamic Trees & Dynamic Connectivity
+      rules: [dynamic (tree|connectivity), '\btrees?\b', batch-dynamic, connectivity]
+    - subtopic: Graph Pattern Mining & Subgraph Matching
+      rules: [subgraph, pattern mining, motif, isomorphism, \bmatching\b, counting]
+    - subtopic: Graph Databases & Query Processing
+      rules: [quer, database, \bRPQ, Cypher, SPARQL, knowledge graph]
+    - subtopic: Dynamic, Temporal & Streaming Graph Systems
+      rules: [dynamic, streaming, temporal, evolving, incremental]
+    - subtopic: Graph Processing Frameworks & Partitioning
+      rules: [framework, partition, system, out-of-core, distributed, engine, analytics]
+    - subtopic: Parallel Graph Algorithms
+      rules: [.]
+  6:
+    name: Parallel Scientific Computing
+    file: 6-Sci-Computing-ReadingList.md
+    scope: Sparse and dense linear algebra, solvers and mixed precision, stencils and FFT, large-scale scientific simulation, quantum computing systems, and scientific data compression.
+    keywords:
+      strong:
+      - \bsparse (matrix|tensor|linear|direct|solver|kernel)
+      - \bSpMV\b
+      - \bSpMM\b
+      - \bSpGEMM\b
+      - \bGEMM\b
+      - linear algebra
+      - \bsolvers?\b
+      - mixed[- ]precision
+      - \bstencil
+      - \bFFT\b
+      - Fourier
+      - \bquantum
+      - qubit
+      - error correction
+      - lossy compression
+      - \berror-bounded
+      - scientific (data|computing|simulation|application)
+      - molecular dynamics
+      - \bclimate
+      - \bweather
+      - earth system
+      - exascale
+      - Gordon Bell
+      - \bab initio
+      - \bDFT\b
+      - turbulen
+      - fluid
+      - \bCFD\b
+      - seismic
+      - cosmolog
+      - plasma
+      - tsunami
+      - \bfinite[- ]element
+      - multigrid
+      - eigen
+      - (?-i:\bLU\b)
+      - Cholesky
+      - (?-i:\bQR\b)
+      weak: [\bHPC\b, supercomput, simulation, numerical, precision, \bsparse, compression]
+    subtopics:
+    - name: Sparse Kernels on CPUs and GPUs
+      group: Sparse and Dense Linear Algebra
+      description: SpMV, SpMM, SpGEMM, sparse tensor contraction and sparse solvers kernels and formats on general-purpose hardware
+    - name: Sparse Accelerators and Architectures
+      group: Sparse and Dense Linear Algebra
+      description: Dedicated accelerators, sparse tensor cores, dataflows, tiling and cache designs for sparse algebra
+    - name: Dense Linear Algebra, Solvers and Mixed Precision
+      group: Sparse and Dense Linear Algebra
+      description: GEMM, eigen/SVD, multigrid and preconditioners, Krylov methods, low/extended/mixed-precision numerics
+    - name: Stencils and FFT
+      group: Stencils, FFT and Scientific Simulation
+      description: Stencil and FFT computation on tensor cores, matrix units and wafer-scale or vector hardware
+    - name: Large-Scale Scientific Simulation
+      group: Stencils, FFT and Scientific Simulation
+      description: Molecular dynamics, climate, cosmology, materials, quantum chemistry and Gordon Bell-style exascale applications
+    - name: Quantum Compilers and Programming
+      group: Quantum Computing Systems
+      description: Circuit optimization, qubit mapping/routing, Hamiltonian simulation compilation, quantum program abstractions and OS support
+    - name: Quantum Circuit Simulation and Hybrid Systems
+      group: Quantum Computing Systems
+      description: Classical simulation of quantum circuits, tensor-network and hybrid quantum-classical execution, benchmarking and orchestration
+    - name: Fault-Tolerant Quantum Architectures
+      group: Quantum Computing Systems
+      description: Architectures, layout and scheduling for fault-tolerant, QCCD, photonic and distributed quantum machines
+    - name: Quantum Error Correction Decoding and Calibration
+      group: Quantum Computing Systems
+      description: Real-time QEC decoders, predecoders, qLDPC decoding, syndrome processing and calibration
+    - name: Scientific Data Compression
+      group: Scientific Data Compression
+      description: Error-bounded lossy and lossless floating-point compression for scientific data on CPUs and GPUs
+    classify:
+    - subtopic: Quantum Error Correction Decoding and Calibration
+      rules: [error correction, decod, calibrat, \bQEC\b, surface code]
+    - subtopic: Fault-Tolerant Quantum Architectures
+      rules: [fault-toleran.*quantum, quantum (architecture|computer design|microarchitecture), qubit (architecture|layout|routing)]
+    - subtopic: Quantum Circuit Simulation and Hybrid Systems
+      rules: [quantum.*(simulat|hybrid|variational|cloud|orchestrat), (simulat|hybrid|variational).*quantum, \bVQA\b, state vector]
+    - subtopic: Quantum Compilers and Programming
+      rules: [quantum, qubit, circuit]
+    - subtopic: Scientific Data Compression
+      rules: [compress, \berror-bounded]
+    - subtopic: Sparse Accelerators and Architectures
+      rules: [sparse.*accelerat, accelerat.*sparse, sparse.*(architecture|hardware)]
+    - subtopic: Sparse Kernels on CPUs and GPUs
+      rules: [\bsparse, \bSpMV, \bSpMM, \bSpGEMM]
+    - subtopic: Stencils and FFT
+      rules: [stencil, \bFFT\b, Fourier]
+    - subtopic: Dense Linear Algebra, Solvers and Mixed Precision
+      rules: [\bGEMM, dense, linear algebra, solver, precision, eigen, factoriz, '(?-i:\bLU\b)', Cholesky, '(?-i:\bQR\b)', multigrid, BLAS]
+    - subtopic: Large-Scale Scientific Simulation
+      rules: [.]
+  7:
+    name: Machine Learning Systems
+    file: 7-ML-Systems-ReadingList.md
+    scope: LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation
+      / multimodal / agentic workloads.
+    ranked: true
+    cap: 250
+    keywords:
+      strong:
+      - \bLLMs?\b
+      - large language model
+      - \btransformer
+      - \bMoE\b
+      - mixture[- ]of[- ]experts
+      - \bKV[- ]?cache
+      - \battention\b
+      - speculative decoding
+      - \binference serving
+      - model serving
+      - \bprefill
+      - \bdecod(e|ing)\b
+      - \bDNNs?\b
+      - deep learning
+      - neural network
+      - \bquantiz
+      - \bLoRA\b
+      - \bRLHF\b
+      - post-training
+      - reinforcement learning (training|for LLM)
+      - \bdiffusion model
+      - recommendation model
+      - \bDLRM
+      - training (system|framework|job|cluster)
+      - (LLM|model|DNN) training
+      - checkpoint
+      - \bML (system|compiler|accelerator|workload)
+      - machine learning (system|workload)
+      - \bAI (accelerator|chip|cluster|system|infrastructure)
+      - \bembedding table
+      - agentic
+      - \bGPT\b
+      - vision[- ]language
+      - multimodal
+      weak: [\bmodel\b, \blearning\b, \bAI\b, tensor, inference, training]
+      exclude: ['\bfor (LLM|code|kernel|query|database)s? (generation|optimization|tuning)', LLM-(based|guided|driven|assisted) (code|kernel|query|tuning|optimi), 'side[- ]channel', \battack]
+    subtopics:
+    - name: Serving, Scheduling & Disaggregation
+      group: LLM Inference Systems
+      description: LLM request scheduling, batching, prefill/decode disaggregation, multi-model/serverless/heterogeneous serving, SLO-aware serving engines
+    - name: KV Cache, Attention & Long-Context Inference
+      group: LLM Inference Systems
+      description: KV-cache management, offloading, prefix/context reuse, attention kernels and sparse/long-context inference
+    - name: MoE, Speculative Decoding & Resource-Constrained Inference
+      group: LLM Inference Systems
+      description: MoE inference, expert offloading, speculative decoding, CPU-GPU hybrid and on-device/edge LLM inference
+    - name: LLM, MoE & Multimodal Training Systems
+      group: Training & Post-Training Systems
+      description: 'Distributed training of LLMs, MoE and multimodal models: parallelism, communication overlap, memory offloading, long-context training'
+    - name: RL Post-Training Systems
+      group: Training & Post-Training Systems
+      description: 'Systems for RL post-training (RLHF/agentic RL): rollout scheduling, disaggregation, weight transfer, long-tail rollouts'
+    - name: Fault Tolerance, Checkpointing & Training Diagnosis
+      group: Training & Post-Training Systems
+      description: Checkpointing, failure/straggler/SDC detection and diagnosis, and reliability of large ML training clusters
+    - name: ML Compilers & GPU Kernels
+      group: Compilers, Kernels & Quantization
+      description: ML compilers, operator fusion, attention/GEMM kernel frameworks, compute-communication fused kernels
+    - name: Quantization, Sparsity & Model Compression
+      group: Compilers, Kernels & Quantization
+      description: Low-bit quantization, microscaling formats, sparsity, lossless compression of weights and KV for LLMs
+    - name: ML Accelerators, PIM & Wafer-Scale Architectures
+      group: Hardware & Workloads
+      description: ML accelerators, processing-in-memory/near-memory, 3D-DRAM, wafer-scale and chiplet architectures for LLM inference and training
+    - name: Performance Modeling, Simulation, Profiling & Energy for AI
+      group: Hardware & Workloads
+      description: GPU/LLM performance models, simulators, profilers, workload characterization, power and energy management for AI systems
+    - name: Recommendation, Diffusion, Multimodal & Agentic Workloads
+      group: Hardware & Workloads
+      description: Recommendation/embedding systems, diffusion and multimodal serving, RAG, agent and compound-AI workload serving
+    classify:
+    - subtopic: RL Post-Training Systems
+      rules: [\bRL\b, reinforcement learning, \bRLHF, post-training, rollout]
+    - subtopic: Fault Tolerance, Checkpointing & Training Diagnosis
+      rules: [checkpoint, fault, failure, resilien, diagnos, \bSDC, silent data]
+    - subtopic: Quantization, Sparsity & Model Compression
+      rules: [quantiz, \b\d-bit, low-bit, sparsit, pruning, compress, microscaling, \bFP8, \bFP4]
+    - subtopic: ML Accelerators, PIM & Wafer-Scale Architectures
+      rules: [accelerat, \bPIM\b, processing-in-memory, wafer, chiplet, \bNPU, \bASIC, hardware, architecture]
+    - subtopic: KV Cache, Attention & Long-Context Inference
+      rules: [\bKV, attention, 'long[- ]context', prefix, context (cach|length)]
+    - subtopic: MoE, Speculative Decoding & Resource-Constrained Inference
+      rules: [\bMoE\b, 'mixture[- ]of[- ]experts', expert, speculative, on-device, edge, mobile, offload, consumer]
+    - subtopic: Recommendation, Diffusion, Multimodal & Agentic Workloads
+      rules: [recommend, \bDLRM, diffusion, multimodal, multi-modal, vision, video, agent, \bRAG\b, retrieval-augmented, embedding]
+    - subtopic: ML Compilers & GPU Kernels
+      rules: [compil, kernel, fusion, operator, \bCUDA, \bGEMM, tensor program]
+    - subtopic: Performance Modeling, Simulation, Profiling & Energy for AI
+      rules: [simulat, profil, performance model, characteriz, energy, power, carbon, benchmark]
+    - subtopic: LLM, MoE & Multimodal Training Systems
+      rules: [training, pre-train, fine-tun]
+    - subtopic: Serving, Scheduling & Disaggregation
+      rules: [.]
+  8:
+    name: High-Performance Privacy-Preserving Computing
+    file: 8-Privacy-Computing-ReadingList.md
+    scope: Fully homomorphic encryption, zero-knowledge proofs, MPC, PIR, ORAM and oblivious computation, differential-privacy systems, confidential computing and TEEs, and cryptographic kernel acceleration
+      (NTT, MSM, PQC) — with a performance focus.
+    keywords:
+      strong:
+      - homomorphic
+      - \bFHE\b
+      - \bCKKS\b
+      - \bTFHE\b
+      - bootstrapping
+      - zero[- ]knowledge
+      - \bzk
+      - \bZKP
+      - \bSNARK
+      - \bSTARK
+      - \bMPC\b
+      - multi-?party computation
+      - secret shar
+      - garbled
+      - \bORAM\b
+      - oblivious
+      - private information retrieval
+      - \bPIR\b
+      - differential(ly)? priva
+      - secure aggregation
+      - confidential (computing|AI|VM|GPU)
+      - trusted execution
+      - \bTEEs?\b
+      - \benclave
+      - \bSGX\b
+      - \bTDX\b
+      - post-quantum
+      - \bPQC\b
+      - lattice
+      - \bNTT\b
+      - number theoretic
+      - \bMSM\b
+      - multi-scalar
+      - encrypted
+      - privacy-preserving
+      - private (inference|search|set)
+      weak: [\bprivacy, \bprivate\b, \bsecure, cryptograph, \bencrypt, verifiable]
+      exclude: [\battack, 'side[- ]channel', \bbackdoor]
+    subtopics:
+    - name: FHE Accelerators (ASIC, FPGA, In-Memory)
+      group: Homomorphic Encryption
+      description: FHE ASIC/FPGA/near-memory accelerators, TFHE and CKKS hardware
+    - name: FHE on GPUs and Scale-Out Systems
+      group: Homomorphic Encryption
+      description: GPU FHE libraries, TFHE bootstrapping, multi-GPU/multi-chip encrypted inference
+    - name: FHE Compilers and Private Inference
+      group: Homomorphic Encryption
+      description: Bootstrapping management, FHE compilers/frameworks, HE private inference protocols
+    - name: Zero-Knowledge Proof Systems and Accelerators
+      group: Proofs and Cryptographic Kernels
+      description: ZKP provers, NTT/MSM, zkVMs, verifiable databases
+    - name: PQC and Cryptographic Kernel Acceleration
+      group: Proofs and Cryptographic Kernels
+      description: Post-quantum signatures, pairing and generic crypto kernels on CPU/GPU/ASIC
+    - name: Private Information Retrieval and Encrypted Search
+      group: Private Data Processing
+      description: PIR accelerators, private retrieval and encrypted semantic/vector search
+    - name: MPC, ORAM and Oblivious Analytics
+      group: Private Data Processing
+      description: Secure multiparty computation, ORAM, oblivious joins/maps/graphs/SQL, oblivious transfer
+    - name: Differential Privacy and Secure Aggregation Systems
+      group: Private Data Processing
+      description: DP training/collectives, DP query processing, secure aggregation
+    - name: Confidential AI and GPU/Accelerator TEEs
+      group: Confidential Computing
+      description: Confidential LLM/ML on GPUs and accelerators, TEE performance
+    - name: TEEs for Cloud, Serverless and Databases
+      group: Confidential Computing
+      description: Enclave/VM-TEE runtimes, confidential serverless, databases, trusted hardware
+    - name: Secure Memory and CXL Protection
+      group: Confidential Computing
+      description: Memory encryption, counter caches, secure CXL/disaggregated memory
+    classify:
+    - subtopic: Zero-Knowledge Proof Systems and Accelerators
+      rules: ['zero[- ]knowledge', \bzk, \bZKP, \bSNARK, \bSTARK, \bMSM\b, multi-scalar, proof]
+    - subtopic: PQC and Cryptographic Kernel Acceleration
+      rules: [post-quantum, \bPQC, lattice, \bNTT\b, number theoretic, Kyber, Dilithium, \bAES\b, hash]
+    - subtopic: FHE Accelerators (ASIC, FPGA, In-Memory)
+      rules: [(FHE|homomorphic).*(accelerat|FPGA|ASIC|in-memory|PIM|hardware|chip), (accelerat|FPGA|ASIC|hardware).*(FHE|homomorphic)]
+    - subtopic: FHE on GPUs and Scale-Out Systems
+      rules: [(FHE|homomorphic).*(GPU|distributed|scale|cluster), GPU.*(FHE|homomorphic)]
+    - subtopic: FHE Compilers and Private Inference
+      rules: [\bFHE\b, homomorphic, \bCKKS, \bTFHE, private inference, encrypted (inference|neural)]
+    - subtopic: Private Information Retrieval and Encrypted Search
+      rules: [private information retrieval, \bPIR\b, encrypted search, (private|encrypted|secure) (vector|semantic|nearest|keyword|search)]
+    - subtopic: Differential Privacy and Secure Aggregation Systems
+      rules: ['differential(ly)? priva', \bDP\b, secure aggregation, federated]
+    - subtopic: MPC, ORAM and Oblivious Analytics
+      rules: [\bMPC\b, 'multi-?party', secret shar, garbled, \bORAM\b, oblivious, secure computation]
+    - subtopic: Secure Memory and CXL Protection
+      rules: [memory (encryption|integrity|protection|safety), \bCXL\b, Rowhammer, integrity tree]
+    - subtopic: Confidential AI and GPU/Accelerator TEEs
+      rules: [confidential (AI|GPU|LLM|inference), (GPU|accelerator|NPU).*(TEE|confidential|enclave), (TEE|confidential|enclave).*(GPU|accelerator|LLM|model)]
+    - subtopic: TEEs for Cloud, Serverless and Databases
+      rules: [.]
+  9:
+    name: AI for Performance Optimization
+    file: 9-AI-for-Perf-Opt-ReadingList.md
+    scope: LLMs and agents that generate or optimize code and kernels, ML-based compilers and autotuning, learned cost and performance models, learned database components (query optimization, knob tuning,
+      learned indexes), ML-driven resource management, and ML for hardware design.
+    ranked: true
+    keywords:
+      strong:
+      - (LLMs?|language models?|agents?|agentic)\b.*\b(code|kernel|compil|optimi|tun|program|query|rewrite|database|DBMS|HPC|hardware|HDL|Verilog|RTL|performance)
+      - \b(code|kernel|program|query|HDL|Verilog|RTL)\b.*\b(LLMs?|language models?|agents?)\b
+      - auto-?tun
+      - autotun
+      - (learned|learning-based|ML-based|neural) (cost|performance|index|query|cardinality|optimizer|model)
+      - learned index
+      - cardinality estimat
+      - query optimi[sz]er
+      - knob tuning
+      - configuration tuning
+      - (database|DBMS) tuning
+      - index (tuning|advis|selection)
+      - reinforcement learning (for|based)
+      - (RL|reinforcement learning)[- ](based|driven|enabled)
+      - machine learning for
+      - \bML for\b
+      - superoptimi
+      - tensor program
+      - \bAIOps
+      - performance predict
+      - cost model
+      - Bayesian optimization
+      weak: [\blearn(ed|ing)\b, '\bLLMs?\b', '\bagents?\b', tuning, predict, \bAI\b]
+      exclude: [\bfuzz, \bverif]
+    subtopics:
+    - name: LLM Kernel and Code Generation/Optimization
+      group: Code and Compiler Optimization
+      description: LLMs and agents that generate, optimize or verify GPU/accelerator kernels, parallel code and DB engine code.
+    - name: Tensor-Program Search and Compiler Autotuning
+      group: Code and Compiler Optimization
+      description: Search-, learning- and superoptimization-based tensor program tuning, compiler autotuning and auto-schedulers.
+    - name: Learned Performance and Cost Models
+      group: Code and Compiler Optimization
+      description: ML/analytical-hybrid models predicting CPU, GPU, accelerator and system performance; ML-for-systems generalizability.
+    - name: Database Knob and Configuration Tuning
+      group: Learned Data Systems
+      description: BO/RL/LLM-based knob, configuration and parameter tuning for DBMSs, engines and indexes.
+    - name: Learned Query Optimization and Rewriting
+      group: Learned Data Systems
+      description: Learned cost models, plan steering, LLM query rewriting, index advisors and their evaluation.
+    - name: Learned Indexes and Learned Data Structures
+      group: Learned Data Systems
+      description: Learned indexes, LSM/buffer-management learning and robustness of learned components.
+    - name: ML-Driven Resource Management, Tuning and AIOps Agents
+      group: ML for Systems and Hardware
+      description: RL/ML for cloud resource allocation, OS/storage/network tuning, congestion control, consensus adaptation and AI ops agents.
+    - name: ML for Architecture and Hardware Design
+      group: ML for Systems and Hardware
+      description: ML-guided prefetching/memory management, LLM/ML hardware design, EDA, PPA prediction and design-space exploration.
+    classify:
+    - subtopic: ML for Architecture and Hardware Design
+      rules: [\bHDL\b, Verilog, \bRTL\b, hardware design, chip design, prefetch, \bPPA\b, (design|architecture) space, microarchitect, \bEDA\b, synthesis]
+    - subtopic: LLM Kernel and Code Generation/Optimization
+      rules: ['(LLMs?|language models?|agents?|agentic)\b.*\b(code|kernel|program|compil|operator)', '\b(code|kernel|program)\b.*\b(LLMs?|agents?)', code generation, kernel (generation|optimization)]
+    - subtopic: Database Knob and Configuration Tuning
+      rules: [knob, configuration (tuning|debug), (database|DBMS|Spark|system) tuning, parameter tuning]
+    - subtopic: Learned Indexes and Learned Data Structures
+      rules: [learned index, '\bindex(es)?\b.*learn', learned (data structure|bloom|filter|hash), \bLSM]
+    - subtopic: Learned Query Optimization and Rewriting
+      rules: [quer, cardinality, join order, rewrite, index (tuning|advis|selection|benefit), cost model.*(database|DBMS|SQL)]
+    - subtopic: Tensor-Program Search and Compiler Autotuning
+      rules: [tensor program, 'auto-?tun', autotun, superoptimi, compiler, schedul.*search, e-graph]
+    - subtopic: Learned Performance and Cost Models
+      rules: [performance (model|predict|estimat), cost model, latency predict, predict]
+    - subtopic: ML-Driven Resource Management, Tuning and AIOps Agents
+      rules: [.]
