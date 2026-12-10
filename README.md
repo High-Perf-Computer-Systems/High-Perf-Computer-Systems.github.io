@@ -2,7 +2,7 @@
 
 **Michigan State University \| Department of Computer Science and Engineering**
 
-**Instructors:** Sandeep Kulkarni and H. Metin Aktulga  
+**Instructors:** Sandeep Kulkarni, H. Metin Aktulga and Xuhao Chen  
 **Format:** Graduate Research Seminar  
 **Duration:** 14 weeks
 
