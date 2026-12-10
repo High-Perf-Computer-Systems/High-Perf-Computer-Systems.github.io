@@ -1,0 +1,1 @@
+# Titles to ignore for good (one per line). scripts/update.py skips them.
