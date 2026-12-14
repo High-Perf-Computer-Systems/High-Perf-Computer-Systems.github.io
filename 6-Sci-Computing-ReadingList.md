@@ -15,7 +15,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 5 | [Trojan Horse: Aggregate-and-Batch for Scaling Up Sparse Direct Solvers on GPU Clusters](https://doi.org/10.1145/3774934.3786442) | PPoPP 2026 | – | Best Paper Nominee |
 | 6 | [Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e) | SC 2026 | 0 | Best Paper Finalist |
 | 7 | [FSZ: Breaking the Prediction-Throughput Trade-off in GPU Lossy Compression](https://arxiv.org/abs/2607.15413) | SC 2026 | 0 | Best Paper Finalist |
-| 8 | [DTC-SpMM: Bridging the Gap in Accelerating General Sparse Matrix Multiplication with Tensor Cores](https://doi.org/10.1145/3620666.3651378) | ASPLOS 2024 | 104 |  |
+| 8 | [LLM.265: Video Codecs are Secretly Tensor Codecs](https://doi.org/10.1145/3725843.3756078) | MICRO 2025 | 20 | Best Paper |
 | 9 | [Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA) | SC 2026 | 1 | Best Paper Finalist |
 | 10 | [ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores](https://doi.org/10.1145/3627535.3638476) | PPoPP 2024 | 49 | Best Paper |
 
@@ -41,8 +41,8 @@ The ten papers selected for student presentations in this section. Citation coun
     - [Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) (9)
     - [Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) (14)
     - [Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) (12)
-  - [Scientific Data Compression](#scientific-data-compression) (12)
-    - [Scientific Data Compression](#scientific-data-compression) (12)
+  - [Scientific Data Compression](#scientific-data-compression) (13)
+    - [Scientific Data Compression](#scientific-data-compression) (13)
 
 ## How this list is organized
 
@@ -77,7 +77,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**156** papers: 147 from 2025 on, plus 9 award winners from 2023–2024.
+**157** papers: 148 from 2025 on, plus 9 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
@@ -86,7 +86,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | SIGMOD | — | — | 2 | — | 2 | 4 |
 | VLDB | — | — | 2 | 1 | — | 3 |
 | ISCA | — | — | 10 | 11 | — | 21 |
-| MICRO | — | — | 10 | 6 | — | 16 |
+| MICRO | — | — | 11 | 6 | — | 17 |
 | HPCA | — | — | 3 | 8 | — | 11 |
 | SC | 3 | 3 | 37 | 14 | — | 57 |
 | PPoPP | — | 1 | 8 | 9 | — | 18 |
@@ -103,7 +103,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | [Quantum Computing Systems: Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) | 0 | 0 | 4 | 4 | 1 | 9 |
 | [Quantum Computing Systems: Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) | 0 | 1 | 7 | 6 | 0 | 14 |
 | [Quantum Computing Systems: Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) | 0 | 0 | 5 | 7 | 0 | 12 |
-| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 0 | 0 | 9 | 3 | 0 | 12 |
+| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 0 | 0 | 10 | 3 | 0 | 13 |
 
 ### Sparse and Dense Linear Algebra
 
@@ -538,6 +538,10 @@ _Error-bounded lossy and lossless floating-point compression for scientific data
 
 - **Beyond Compression: A Comprehensive Evaluation of Lossless Floating-Point Compression** [[paper]](https://www.vldb.org/pvldb/vol18/p4396-hishida.pdf)
 - **QPET: A Versatile and Portable Quantity-of-Interest-preservation Framework for Error-Bounded Lossy Compression** [[paper]](https://www.vldb.org/pvldb/vol18/p2440-liang.pdf)
+
+**MICRO 2025**
+
+- ⭐ **LLM.265: Video Codecs are Secretly Tensor Codecs** [[paper]](https://doi.org/10.1145/3725843.3756078) 🏆 *Best Paper* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 **SC 2025**
 

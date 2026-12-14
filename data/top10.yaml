@@ -123,10 +123,10 @@ sections:
     link: https://www.vldb.org/pvldb/vol19/p224-chandramouli.pdf
     award: Best Research Paper
     gs: 1
-  - title: 'Block-STM: Scaling Blockchain Execution by Turning Ordering Curse to a Performance Blessing'
-    venue: PPoPP 2023
-    link: https://doi.org/10.1145/3572848.3577524
-    gs: 153
+  - title: Modular GPU Programming with Typed Perspectives
+    venue: PLDI 2026
+    link: https://doi.org/10.1145/3808290
+    award: Distinguished Paper
   - title: 'Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives'
     venue: SC 2026
     link: https://arxiv.org/abs/2607.16100
@@ -197,15 +197,16 @@ sections:
     award: Best Paper
     gs: 17
     short: Parallel Biconnectivity (FAST-BCC)
-  - title: 'OpenCilk: A Modular and Extensible Software Infrastructure for Fast Task-Parallel Code'
-    venue: PPoPP 2023
-    link: https://doi.org/10.1145/3572848.3577509
-    gs: 55
-  - title: 'Parallel Integer Sort: Theory and Practice'
-    venue: PPoPP 2024
-    link: https://doi.org/10.1145/3627535.3638483
+  - title: 'X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms'
+    venue: SC 2025
+    link: https://doi.org/10.1145/3712285.3759886
+    award: Best Student Paper
     gs: 18
-    short: Parallel Integer Sort
+  - title: 'UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786431
+    award: Best Paper Nominee
+    gs: 2
   3:
   - title: 'Pond: CXL-Based Memory Pooling Systems for Cloud Platforms'
     venue: ASPLOS 2023
@@ -219,10 +220,10 @@ sections:
     venue: OSDI 2025
     link: https://www.usenix.org/conference/osdi25/presentation/shen-weihang
     gs: 42
-  - title: Demystifying CXL Memory with Genuine CXL-Ready Systems and Devices
-    venue: MICRO 2023
-    link: https://doi.org/10.1145/3613424.3614256
-    gs: 370
+  - title: Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases
+    venue: SIGMOD 2025
+    link: https://doi.org/10.1145/3722212.3724460
+    award: Best Industry Paper
   - title: 'Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization'
     venue: VLDB 2026
     link: https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf
@@ -386,10 +387,11 @@ sections:
     link: https://arxiv.org/abs/2607.15413
     award: Best Paper Finalist
     gs: 0
-  - title: 'DTC-SpMM: Bridging the Gap in Accelerating General Sparse Matrix Multiplication with Tensor Cores'
-    venue: ASPLOS 2024
-    link: https://doi.org/10.1145/3620666.3651378
-    gs: 104
+  - title: 'LLM.265: Video Codecs are Secretly Tensor Codecs'
+    venue: MICRO 2025
+    link: https://doi.org/10.1145/3725843.3756078
+    award: Best Paper
+    gs: 20
   - title: Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs
     venue: SC 2026
     link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA

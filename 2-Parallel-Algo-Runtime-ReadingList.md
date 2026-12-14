@@ -16,8 +16,8 @@ The ten papers selected for student presentations in this section. Citation coun
 | 6 | [Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training](https://www.usenix.org/conference/osdi26/presentation/chen-luofan) | OSDI 2026 | 3 | Best Paper |
 | 7 | [GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores](https://doi.org/10.1145/3712285.3759861) | SC 2025 | 2 | Best Paper Finalist |
 | 8 | [Provably Fast and Space-Efficient Parallel Biconnectivity](https://doi.org/10.1145/3572848.3577483) | PPoPP 2023 | 17 | Best Paper |
-| 9 | [OpenCilk: A Modular and Extensible Software Infrastructure for Fast Task-Parallel Code](https://doi.org/10.1145/3572848.3577509) | PPoPP 2023 | 55 |  |
-| 10 | [Parallel Integer Sort: Theory and Practice](https://doi.org/10.1145/3627535.3638483) | PPoPP 2024 | 18 |  |
+| 9 | [X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms](https://doi.org/10.1145/3712285.3759886) | SC 2025 | 18 | Best Student Paper |
+| 10 | [UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees](https://doi.org/10.1145/3774934.3786431) | PPoPP 2026 | 2 | Best Paper Nominee |
 
 **Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Scheduling Multithreaded Computations by Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999]; [The Implementation of the Cilk-5 Multithreaded Language](https://doi.org/10.1145/277652.277725) [PLDI 1998]; [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://doi.org/10.1109/SC41405.2020.00024) [SC 2020]; [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021].
 
@@ -29,9 +29,9 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Distributed Training Parallelism](#distributed-training-parallelism) (46)
+  - [Distributed Training Parallelism](#distributed-training-parallelism) (47)
     - [Pipeline, Sequence and Context Parallelism](#pipeline-sequence-and-context-parallelism) (21)
-    - [Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) (11)
+    - [Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) (12)
     - [Stragglers, Elasticity and Fault Tolerance in Training](#stragglers-elasticity-and-fault-tolerance-in-training) (14)
   - [Cluster and Cloud Scheduling](#cluster-and-cloud-scheduling) (47)
     - [GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) (12)
@@ -83,7 +83,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**149** papers: 145 from 2025 on, plus 4 award winners from 2023–2024.
+**150** papers: 146 from 2025 on, plus 4 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
@@ -97,14 +97,14 @@ The ten papers selected for student presentations in this section. Citation coun
 | ISCA | — | — | 3 | 1 | — | 4 |
 | MICRO | — | — | 2 | 1 | — | 3 |
 | HPCA | — | — | 2 | 4 | — | 6 |
-| SC | — | — | 9 | — | — | 9 |
+| SC | — | — | 10 | — | — | 10 |
 | PPoPP | 1 | — | 5 | 7 | — | 13 |
 | PLDI | — | — | 2 | 2 | — | 4 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
 | [Distributed Training Parallelism: Pipeline, Sequence and Context Parallelism](#pipeline-sequence-and-context-parallelism) | 0 | 0 | 16 | 5 | 0 | 21 |
-| [Distributed Training Parallelism: Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) | 0 | 0 | 5 | 6 | 0 | 11 |
+| [Distributed Training Parallelism: Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) | 0 | 0 | 6 | 6 | 0 | 12 |
 | [Distributed Training Parallelism: Stragglers, Elasticity and Fault Tolerance in Training](#stragglers-elasticity-and-fault-tolerance-in-training) | 0 | 0 | 6 | 8 | 0 | 14 |
 | [Cluster and Cloud Scheduling: GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) | 1 | 0 | 5 | 6 | 0 | 12 |
 | [Cluster and Cloud Scheduling: Cloud Resource Management and VM/Container Scheduling](#cloud-resource-management-and-vmcontainer-scheduling) | 0 | 1 | 6 | 4 | 1 | 12 |
@@ -217,6 +217,7 @@ _Planning, search and placement of hybrid parallel strategies across devices and
 
 - **Balanced and Elastic End-to-end Training of Dynamic LLMs** [[paper]](https://doi.org/10.1145/3712285.3759775)
 - **Hypertron: Efficiently Scaling Large Models by Exploring High-Dimensional Parallelization Space** [[paper]](https://doi.org/10.1145/3712285.3759783)
+- ⭐ **X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms** [[paper]](https://doi.org/10.1145/3712285.3759886) 🏆 *Best Student Paper* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 #### Stragglers, Elasticity and Fault Tolerance in Training
 

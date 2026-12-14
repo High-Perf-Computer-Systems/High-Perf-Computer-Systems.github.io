@@ -4636,6 +4636,7 @@
   venue: PLDI
   year: 2026
   sections:
+    1: Concurrency Correctness and Testing
     3: GPU Software Optimization, Sharing and Kernels
   url: https://doi.org/10.1145/3808290
 

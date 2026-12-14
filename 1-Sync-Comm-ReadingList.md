@@ -12,7 +12,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 2 | [COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts](https://openreview.net/forum?id=fGgQS5VW09) | MLSys 2025 | 123 | Outstanding Paper Honorable Mention |
 | 3 | [MSCCL++: Rethinking GPU Communication Abstractions for AI Inference](https://doi.org/10.1145/3779212.3790188) | ASPLOS 2026 | 46 | Best Paper Honorable Mention |
 | 4 | [Garnet: A Next-Generation Cache-Store for Accelerating Applications and Services](https://www.vldb.org/pvldb/vol19/p224-chandramouli.pdf) | VLDB 2026 | 1 | Best Research Paper |
-| 5 | [Block-STM: Scaling Blockchain Execution by Turning Ordering Curse to a Performance Blessing](https://doi.org/10.1145/3572848.3577524) | PPoPP 2023 | 153 |  |
+| 5 | [Modular GPU Programming with Typed Perspectives](https://doi.org/10.1145/3808290) | PLDI 2026 | – | Distinguished Paper |
 | 6 | [Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives](https://arxiv.org/abs/2607.16100) | SC 2026 | 5 | Best Paper Finalist |
 | 7 | [CortenMM: Efficient Memory Management with Strong Correctness Guarantees](https://doi.org/10.1145/3731569.3764836) | SOSP 2025 | 15 | Best Paper |
 | 8 | [Publish on Ping: A Better Way to Publish Reservations in Memory Reclamation for Concurrent Data Structures](https://doi.org/10.1145/3710848.3710890) | PPoPP 2025 | 2 | Distinguished Paper |
@@ -29,12 +29,12 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Synchronization and Concurrency](#synchronization-and-concurrency) (87)
+  - [Synchronization and Concurrency](#synchronization-and-concurrency) (88)
     - [Locks, Atomics and Delegation](#locks-atomics-and-delegation) (19)
     - [Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) (18)
     - [Transactions and Concurrency Control](#transactions-and-concurrency-control) (14)
     - [Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) (20)
-    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (16)
+    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (17)
   - [Communication and Networking](#communication-and-networking) (80)
     - [Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) (21)
     - [Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) (22)
@@ -73,7 +73,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**167** papers: 157 from 2025 on, plus 10 award winners from 2023–2024.
+**168** papers: 158 from 2025 on, plus 10 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
@@ -89,7 +89,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | HPCA | 1 | — | 3 | 3 | — | 7 |
 | SC | 1 | — | 5 | 1 | — | 7 |
 | PPoPP | — | — | 10 | 8 | — | 18 |
-| PLDI | — | — | 6 | 3 | — | 9 |
+| PLDI | — | — | 6 | 4 | — | 10 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
@@ -97,7 +97,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | [Synchronization and Concurrency: Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) | 0 | 0 | 10 | 8 | 0 | 18 |
 | [Synchronization and Concurrency: Transactions and Concurrency Control](#transactions-and-concurrency-control) | 0 | 0 | 7 | 6 | 1 | 14 |
 | [Synchronization and Concurrency: Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) | 0 | 2 | 13 | 5 | 0 | 20 |
-| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 1 | 2 | 7 | 6 | 0 | 16 |
+| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 1 | 2 | 7 | 7 | 0 | 17 |
 | [Communication and Networking: Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) | 1 | 0 | 8 | 12 | 0 | 21 |
 | [Communication and Networking: Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) | 0 | 1 | 12 | 9 | 0 | 22 |
 | [Communication and Networking: RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) | 0 | 0 | 13 | 10 | 0 | 23 |
@@ -337,6 +337,7 @@ _Linearizability/atomicity monitoring, data-race detection and fixing, memory mo
 
 - **Fast Atomicity Monitoring** [[paper]](https://doi.org/10.1145/3808248)
 - **Fixed Parameter Tractable Linearizability Monitoring** [[paper]](https://doi.org/10.1145/3808315)
+- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 - **SuperCollider: Scalable and Effective Data Race Detection for CUDA** [[paper]](https://doi.org/10.1145/3808339)
 
 **ASPLOS 2025**

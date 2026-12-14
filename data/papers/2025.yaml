@@ -1637,6 +1637,8 @@
   year: 2025
   sections:
     3: Memory Disaggregation and Far Memory
+  url: https://doi.org/10.1145/3722212.3724460
+  s2: 46
 
 - title: Using Process Calculus for Optimizing Data and Computation Sharing in Complex Stateful Parallel Computations
   venue: SIGMOD
@@ -2955,6 +2957,7 @@
   venue: MICRO
   year: 2025
   sections:
+    6: Scientific Data Compression
     7: Quantization, Sparsity & Model Compression
   url: https://doi.org/10.1145/3725843.3756078
   gs: 20
@@ -3958,6 +3961,7 @@
   venue: SC
   year: 2025
   sections:
+    2: Hybrid Parallelism Planning and Device Placement
     7: LLM, MoE & Multimodal Training Systems
   url: https://doi.org/10.1145/3712285.3759886
   gs: 18

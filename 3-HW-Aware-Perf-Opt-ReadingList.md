@@ -11,7 +11,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 1 | [Pond: CXL-Based Memory Pooling Systems for Cloud Platforms](https://doi.org/10.1145/3575693.3578835) | ASPLOS 2023 | 778 | Distinguished Paper |
 | 2 | [TPP: Transparent Page Placement for CXL-Enabled Tiered-Memory](https://doi.org/10.1145/3582016.3582063) | ASPLOS 2023 | 590 |  |
 | 3 | [XSched: Preemptive Scheduling for Diverse XPUs](https://www.usenix.org/conference/osdi25/presentation/shen-weihang) | OSDI 2025 | 42 |  |
-| 4 | [Demystifying CXL Memory with Genuine CXL-Ready Systems and Devices](https://doi.org/10.1145/3613424.3614256) | MICRO 2023 | 370 |  |
+| 4 | [Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases](https://doi.org/10.1145/3722212.3724460) | SIGMOD 2025 | – | Best Industry Paper |
 | 5 | [Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization](https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf) | VLDB 2026 | 0 | Best Research Paper Honorable Mention |
 | 6 | [CoddSpeed: Hardware Accelerated Query Processing in Microsoft Fabric](https://doi.org/10.1145/3788853.3803077) | SIGMOD 2026 | 15 | Best Industry Paper |
 | 7 | [PACT: A Criticality-First Design for Tiered Memory](https://doi.org/10.1145/3779212.3790198) | ASPLOS 2026 | 11 | Best Paper Honorable Mention |
@@ -229,7 +229,7 @@ _Far-memory runtimes, paging, indexes, allocation and caching over RDMA/CXL disa
 
 **SIGMOD 2025**
 
-- **Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases** [[search]](https://scholar.google.com/scholar?q=%22Unlocking%20the%20Potential%20of%20CXL%20for%20Disaggregated%20Memory%20in%20Cloud-Native%20Databases%22) 🏆 *Best Industry Paper*
+- ⭐ **Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases** [[paper]](https://doi.org/10.1145/3722212.3724460) 🏆 *Best Industry Paper*
 
 **VLDB 2025**
 
@@ -396,7 +396,7 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 **PLDI 2026**
 
 - **Kuiper: Correct and Efficient GPU Programming with Dependent Types and Separation Logic** [[paper]](https://doi.org/10.1145/3808280)
-- **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper*
+- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 - **Neptune: Advanced ML Operator Fusion for Locality and Parallelism on GPUs** [[paper]](https://doi.org/10.1145/3808298) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 **SOSP 2025**
