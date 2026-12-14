@@ -38,7 +38,7 @@ Check `data/candidates.md` for weak matches worth adding by hand.
 | `data/candidates.md` | weak matches from the last run | yes |
 | `data/mirror/anns.md` | the ANNS-ReadingList README used for section 5 | yes |
 
-Award winners and the top-10 lists are curated by hand: add awards to `data/awards.yaml` when conferences announce them.
+Award winners and the top-10 lists are curated by hand: add awards to `data/awards.yaml` when conferences announce them. Best-paper winners from 2023–2024 (before the monthly job's start year) were added by hand in `data/papers/2023.yaml` and `2024.yaml`; the monthly job only refreshes their citation counts.
 
 ## Running locally
 

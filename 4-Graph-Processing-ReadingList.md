@@ -33,10 +33,10 @@ The ten papers selected for student presentations in this section. Citation coun
     - [Parallel Graph Algorithms](#parallel-graph-algorithms) (20)
     - [Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) (25)
     - [Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) (5)
-  - [Graph Systems](#graph-systems) (39)
+  - [Graph Systems](#graph-systems) (41)
     - [Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) (17)
     - [Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) (11)
-    - [Graph Databases & Query Processing](#graph-databases--query-processing) (11)
+    - [Graph Databases & Query Processing](#graph-databases--query-processing) (13)
   - [GNN Systems](#gnn-systems) (33)
     - [Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) (18)
     - [Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) (15)
@@ -46,7 +46,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## How this list is organized
 
-**Scope.** Graph analytics frameworks, parallel / GPU / distributed graph algorithms, graph pattern mining and subgraph matching, dynamic and streaming graphs, graph databases and query processing, GNN systems, and graph accelerators. Graph-based vector search is in [section 5](5-High-Perf-DataSys.md). Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Graph analytics frameworks, parallel / GPU / distributed graph algorithms, graph pattern mining and subgraph matching, dynamic and streaming graphs, graph databases and query processing, GNN systems, and graph accelerators. Graph-based vector search is in [section 5](5-High-Perf-DataSys.md). Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -70,39 +70,40 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**140** papers from 2025 on.
+**142** papers: 140 from 2025 on, plus 2 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| OSDI | — | 2 | — | 2 |
-| ASPLOS | 3 | 2 | — | 5 |
-| SIGMOD | 19 | 21 | 7 | 47 |
-| VLDB | 20 | 21 | 3 | 44 |
-| MLSys | — | 1 | — | 1 |
-| ISCA | 2 | 1 | — | 3 |
-| MICRO | 2 | 3 | — | 5 |
-| HPCA | 7 | 2 | — | 9 |
-| SC | 12 | 1 | — | 13 |
-| PPoPP | 4 | 7 | — | 11 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| OSDI | — | — | — | 2 | — | 2 |
+| ASPLOS | — | — | 3 | 2 | — | 5 |
+| SIGMOD | — | 1 | 19 | 21 | 7 | 48 |
+| VLDB | 1 | — | 20 | 21 | 3 | 45 |
+| MLSys | — | — | — | 1 | — | 1 |
+| ISCA | — | — | 2 | 1 | — | 3 |
+| MICRO | — | — | 2 | 3 | — | 5 |
+| HPCA | — | — | 7 | 2 | — | 9 |
+| SC | — | — | 12 | 1 | — | 13 |
+| PPoPP | — | — | 4 | 7 | — | 11 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 8 | 10 | 2 | 20 |
-| [Graph Algorithms & Mining: Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) | 10 | 12 | 3 | 25 |
-| [Graph Algorithms & Mining: Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) | 3 | 1 | 1 | 5 |
-| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 10 | 7 | 0 | 17 |
-| [Graph Systems: Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) | 7 | 4 | 0 | 11 |
-| [Graph Systems: Graph Databases & Query Processing](#graph-databases--query-processing) | 7 | 4 | 0 | 11 |
-| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 8 | 8 | 2 | 18 |
-| [GNN Systems: Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) | 6 | 8 | 1 | 15 |
-| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 5 | 6 | 1 | 12 |
-| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 5 | 1 | 0 | 6 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 0 | 0 | 8 | 10 | 2 | 20 |
+| [Graph Algorithms & Mining: Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) | 0 | 0 | 10 | 12 | 3 | 25 |
+| [Graph Algorithms & Mining: Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) | 0 | 0 | 3 | 1 | 1 | 5 |
+| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 0 | 0 | 10 | 7 | 0 | 17 |
+| [Graph Systems: Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) | 0 | 0 | 7 | 4 | 0 | 11 |
+| [Graph Systems: Graph Databases & Query Processing](#graph-databases--query-processing) | 1 | 1 | 7 | 4 | 0 | 13 |
+| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 0 | 0 | 8 | 8 | 2 | 18 |
+| [GNN Systems: Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) | 0 | 0 | 6 | 8 | 1 | 15 |
+| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 0 | 0 | 5 | 6 | 1 | 12 |
+| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 0 | 0 | 5 | 1 | 0 | 6 |
 
 ### Graph Algorithms & Mining
 
@@ -345,6 +346,14 @@ _Graph DBMS engines, path queries and query optimization/concurrency with a perf
 - **Robust Recursive Query Parallelism in Graph Database Management Systems** [[paper]](https://www.vldb.org/pvldb/vol18/p4465-chakraborty.pdf)
 - **Shifting Transaction Isolation on Graphs: From Systems to Data** [[paper]](https://www.vldb.org/pvldb/vol18/p3784-cao.pdf)
 - **TuskFlow: An Efficient Graph Database for Long-Running Transactions** [[paper]](https://www.vldb.org/pvldb/vol18/p4777-theodorakis.pdf)
+
+**SIGMOD 2024**
+
+- **Implementation Strategies for Views over Property Graphs** [[paper]](https://doi.org/10.1145/3654949) 🏆 *Best Paper*
+
+**VLDB 2023**
+
+- **The LDBC Social Network Benchmark: Business Intelligence Workload** [[paper]](https://doi.org/10.14778/3574245.3574270) 🏆 *Best Experiment, Analysis & Benchmark Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 

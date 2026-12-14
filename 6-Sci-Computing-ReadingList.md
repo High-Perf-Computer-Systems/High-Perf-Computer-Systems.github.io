@@ -29,24 +29,24 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Sparse and Dense Linear Algebra](#sparse-and-dense-linear-algebra) (44)
-    - [Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) (18)
+  - [Sparse and Dense Linear Algebra](#sparse-and-dense-linear-algebra) (47)
+    - [Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) (20)
     - [Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) (13)
-    - [Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) (13)
-  - [Stencils, FFT and Scientific Simulation](#stencils-fft-and-scientific-simulation) (38)
-    - [Stencils and FFT](#stencils-and-fft) (8)
-    - [Large-Scale Scientific Simulation](#large-scale-scientific-simulation) (30)
-  - [Quantum Computing Systems](#quantum-computing-systems) (51)
-    - [Quantum Compilers and Programming](#quantum-compilers-and-programming) (17)
+    - [Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) (14)
+  - [Stencils, FFT and Scientific Simulation](#stencils-fft-and-scientific-simulation) (43)
+    - [Stencils and FFT](#stencils-and-fft) (9)
+    - [Large-Scale Scientific Simulation](#large-scale-scientific-simulation) (34)
+  - [Quantum Computing Systems](#quantum-computing-systems) (54)
+    - [Quantum Compilers and Programming](#quantum-compilers-and-programming) (19)
     - [Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) (9)
-    - [Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) (13)
+    - [Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) (14)
     - [Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) (12)
   - [Scientific Data Compression](#scientific-data-compression) (12)
     - [Scientific Data Compression](#scientific-data-compression) (12)
 
 ## How this list is organized
 
-**Scope.** Sparse and dense linear algebra, solvers and mixed precision, stencils and FFT, large-scale scientific simulation, quantum computing systems, and scientific data compression. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Sparse and dense linear algebra, solvers and mixed precision, stencils and FFT, large-scale scientific simulation, quantum computing systems, and scientific data compression. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -70,39 +70,40 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**145** papers from 2025 on.
+**156** papers: 147 from 2025 on, plus 9 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| OSDI | 2 | 1 | — | 3 |
-| ASPLOS | 8 | 6 | — | 14 |
-| SIGMOD | 2 | — | 2 | 4 |
-| VLDB | 2 | 1 | — | 3 |
-| ISCA | 10 | 11 | — | 21 |
-| MICRO | 10 | 6 | — | 16 |
-| HPCA | 3 | 8 | — | 11 |
-| SC | 37 | 14 | — | 51 |
-| PPoPP | 8 | 9 | — | 17 |
-| PLDI | 2 | 3 | — | 5 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| OSDI | — | — | 2 | 1 | — | 3 |
+| ASPLOS | — | — | 8 | 6 | — | 14 |
+| SIGMOD | — | — | 2 | — | 2 | 4 |
+| VLDB | — | — | 2 | 1 | — | 3 |
+| ISCA | — | — | 10 | 11 | — | 21 |
+| MICRO | — | — | 10 | 6 | — | 16 |
+| HPCA | — | — | 3 | 8 | — | 11 |
+| SC | 3 | 3 | 37 | 14 | — | 57 |
+| PPoPP | — | 1 | 8 | 9 | — | 18 |
+| PLDI | 2 | — | 2 | 5 | — | 9 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Sparse and Dense Linear Algebra: Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) | 11 | 6 | 1 | 18 |
-| [Sparse and Dense Linear Algebra: Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) | 9 | 4 | 0 | 13 |
-| [Sparse and Dense Linear Algebra: Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) | 7 | 6 | 0 | 13 |
-| [Stencils, FFT and Scientific Simulation: Stencils and FFT](#stencils-and-fft) | 5 | 3 | 0 | 8 |
-| [Stencils, FFT and Scientific Simulation: Large-Scale Scientific Simulation](#large-scale-scientific-simulation) | 19 | 11 | 0 | 30 |
-| [Quantum Computing Systems: Quantum Compilers and Programming](#quantum-compilers-and-programming) | 8 | 9 | 0 | 17 |
-| [Quantum Computing Systems: Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) | 4 | 4 | 1 | 9 |
-| [Quantum Computing Systems: Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) | 7 | 6 | 0 | 13 |
-| [Quantum Computing Systems: Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) | 5 | 7 | 0 | 12 |
-| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 9 | 3 | 0 | 12 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Sparse and Dense Linear Algebra: Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) | 2 | 0 | 11 | 6 | 1 | 20 |
+| [Sparse and Dense Linear Algebra: Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) | 0 | 0 | 9 | 4 | 0 | 13 |
+| [Sparse and Dense Linear Algebra: Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) | 0 | 0 | 7 | 7 | 0 | 14 |
+| [Stencils, FFT and Scientific Simulation: Stencils and FFT](#stencils-and-fft) | 0 | 1 | 5 | 3 | 0 | 9 |
+| [Stencils, FFT and Scientific Simulation: Large-Scale Scientific Simulation](#large-scale-scientific-simulation) | 2 | 2 | 19 | 11 | 0 | 34 |
+| [Quantum Computing Systems: Quantum Compilers and Programming](#quantum-compilers-and-programming) | 1 | 0 | 8 | 10 | 0 | 19 |
+| [Quantum Computing Systems: Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) | 0 | 0 | 4 | 4 | 1 | 9 |
+| [Quantum Computing Systems: Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) | 0 | 1 | 7 | 6 | 0 | 14 |
+| [Quantum Computing Systems: Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) | 0 | 0 | 5 | 7 | 0 | 12 |
+| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 0 | 0 | 9 | 3 | 0 | 12 |
 
 ### Sparse and Dense Linear Algebra
 
@@ -159,6 +160,14 @@ _SpMV, SpMM, SpGEMM, sparse tensor contraction and sparse solvers kernels and fo
 - **FlashSparse: Minimizing Computation Redundancy for Fast Sparse Matrix Multiplications on Tensor Cores** [[paper]](https://doi.org/10.1145/3710848.3710858)
 - **Popcorn: Accelerating Kernel K-means on GPUs through Sparse Linear Algebra** [[paper]](https://doi.org/10.1145/3710848.3710887)
 
+**SC 2023**
+
+- **PanguLU: A Scalable Regular Two-Dimensional Block-Cyclic Sparse Direct Solver on Distributed Heterogeneous Systems** [[paper]](https://doi.org/10.1145/3581784.3607050) 🏆 *Best Paper*
+
+**PLDI 2023**
+
+- **Mosaic: An Interoperable Compiler for Tensor Algebra** [[paper]](https://doi.org/10.1145/3591236) 🏆 *Distinguished Paper*
+
 #### Sparse Accelerators and Architectures
 
 _Dedicated accelerators, sparse tensor cores, dataflows, tiling and cache designs for sparse algebra_
@@ -208,6 +217,7 @@ _GEMM, eigen/SVD, multigrid and preconditioners, Krylov methods, low/extended/mi
 **PLDI 2026**
 
 - **Compiling Strassen-like Matrix Multiplication Algorithms to Fast CUDA Kernels** [[paper]](https://doi.org/10.1145/3808267)
+- **Synthesizing Backward Error Bounds, Backward** [[paper]](https://doi.org/10.1145/3808333) 🏆 *Distinguished Paper*
 
 **SC 2025**
 
@@ -253,6 +263,10 @@ _Stencil and FFT computation on tensor cores, matrix units and wafer-scale or ve
 
 - **FlashFFTStencil: Bridging Fast Fourier Transforms to Memory-Efficient Stencil Computations on Tensor Core Units** [[paper]](https://doi.org/10.1145/3710848.3710897)
 - **Jigsaw: Toward Conflict-free Vectorized Stencil Computation by Tessellating Swizzled Registers** [[paper]](https://doi.org/10.1145/3710848.3710886)
+
+**PPoPP 2024**
+
+- ⭐ **ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores** [[paper]](https://doi.org/10.1145/3627535.3638476) 🏆 *Best Paper*
 
 #### Large-Scale Scientific Simulation
 
@@ -301,6 +315,16 @@ _Molecular dynamics, climate, cosmology, materials, quantum chemistry and Gordon
 - **An AI-Enhanced 1km-Resolution Seamless Global Weather and Climate Model to Achieve Year-Scale Simulation Speed using 34 Million Cores** [[paper]](https://doi.org/10.1145/3710848.3710893)
 - **TensorMD: Molecular Dynamics Simulation with Ab Initio Accuracy of 50 Billion Atoms** [[paper]](https://doi.org/10.1145/3710848.3710882)
 
+**SC 2024**
+
+- **Boosting Earth System Model Outputs and Saving PetaBytes in Their Storage Using Exascale Climate Emulators** [[paper]](https://doi.org/10.1109/SC41406.2024.00008) 🏆 *Gordon Bell Prize for Climate Modelling*
+- **Breaking the Million-Electron and 1 EFLOP/s Barriers: Biomolecular-Scale Ab Initio Molecular Dynamics Using MP2 Potentials** [[paper]](https://doi.org/10.1109/SC41406.2024.00015) 🏆 *Gordon Bell Prize*
+
+**SC 2023**
+
+- **Large-scale Materials Modeling at Quantum Accuracy: Ab Initio Simulations of Quasicrystals and Interacting Extended Defects in Metallic Alloys** [[paper]](https://doi.org/10.1145/3581784.3627037) 🏆 *Gordon Bell Prize*
+- **The Simple Cloud-Resolving E3SM Atmosphere Model Running on the Frontier Exascale System** [[paper]](https://doi.org/10.1145/3581784.3627044) 🏆 *Gordon Bell Prize for Climate Modelling*
+
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
 ### Quantum Computing Systems
@@ -333,6 +357,7 @@ _Circuit optimization, qubit mapping/routing, Hamiltonian simulation compilation
 
 - **Cobble: Compiling Block Encodings for Quantum Computational Linear Algebra** [[paper]](https://doi.org/10.1145/3808255) 🏆 *Distinguished Paper*
 - **Equality Saturation for Quantum Circuit Optimization** [[paper]](https://doi.org/10.1145/3808254)
+- **Verification of Recursively Defined Quantum Circuits** [[paper]](https://doi.org/10.1145/3808273) 🏆 *Distinguished Paper*
 
 **OSDI 2025**
 
@@ -359,6 +384,10 @@ _Circuit optimization, qubit mapping/routing, Hamiltonian simulation compilation
 
 - **MarQSim: Reconciling Determinism and Randomness in Compiler Optimization for Quantum Simulation** [[paper]](https://doi.org/10.1145/3729269)
 - **QVM: Quantum Gate Virtualization Machine** [[paper]](https://doi.org/10.1145/3729290)
+
+**PLDI 2023**
+
+- **An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits** [[paper]](https://doi.org/10.1145/3591270) 🏆 *Distinguished Paper*
 
 #### Quantum Circuit Simulation and Hybrid Systems
 
@@ -436,6 +465,10 @@ _Architectures, layout and scheduling for fault-tolerant, QCCD, photonic and dis
 **HPCA 2025**
 
 - **LSQCA: Resource-Efficient Load/Store Architecture for Limited-Scale Fault-Tolerant Quantum Computing** [[paper]](https://doi.org/10.1109/HPCA61900.2025.00033)
+
+**SC 2024**
+
+- **On the Efficacy of Surface Codes in Compensating for Radiation Events in Superconducting Devices** [[paper]](https://doi.org/10.1109/SC41406.2024.00075) 🏆 *Best Student Paper*
 
 #### Quantum Error Correction Decoding and Calibration
 

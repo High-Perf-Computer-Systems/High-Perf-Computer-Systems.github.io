@@ -33,21 +33,21 @@ The ten papers selected for student presentations in this section. Citation coun
     - [FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) (18)
     - [FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) (12)
     - [FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) (9)
-  - [Proofs and Cryptographic Kernels](#proofs-and-cryptographic-kernels) (17)
+  - [Proofs and Cryptographic Kernels](#proofs-and-cryptographic-kernels) (18)
     - [Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) (13)
-    - [PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) (4)
-  - [Private Data Processing](#private-data-processing) (39)
+    - [PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) (5)
+  - [Private Data Processing](#private-data-processing) (41)
     - [Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) (7)
     - [MPC, ORAM and Oblivious Analytics](#mpc-oram-and-oblivious-analytics) (25)
-    - [Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) (7)
-  - [Confidential Computing](#confidential-computing) (23)
+    - [Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) (9)
+  - [Confidential Computing](#confidential-computing) (24)
     - [Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) (7)
-    - [TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) (9)
+    - [TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) (10)
     - [Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) (7)
 
 ## How this list is organized
 
-**Scope.** Fully homomorphic encryption, zero-knowledge proofs, MPC, PIR, ORAM and oblivious computation, differential-privacy systems, confidential computing and TEEs, and cryptographic kernel acceleration (NTT, MSM, PQC) — with a performance focus. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Fully homomorphic encryption, zero-knowledge proofs, MPC, PIR, ORAM and oblivious computation, differential-privacy systems, confidential computing and TEEs, and cryptographic kernel acceleration (NTT, MSM, PQC) — with a performance focus. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -72,42 +72,44 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**118** papers from 2025 on.
+**122** papers: 119 from 2025 on, plus 3 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| SOSP | 1 | 5 | — | 6 |
-| OSDI | 2 | 3 | — | 5 |
-| NSDI | — | 1 | — | 1 |
-| ASPLOS | 12 | 11 | — | 23 |
-| SIGMOD | 3 | 4 | 3 | 10 |
-| VLDB | 8 | 7 | 2 | 17 |
-| MLSys | — | 6 | — | 6 |
-| ISCA | 4 | 10 | — | 14 |
-| MICRO | 8 | 8 | — | 16 |
-| HPCA | 7 | 11 | — | 18 |
-| SC | 1 | — | — | 1 |
-| PPoPP | — | 1 | — | 1 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | — | — | 1 | 5 | — | 6 |
+| OSDI | — | 1 | 2 | 3 | — | 6 |
+| NSDI | — | — | — | 1 | — | 1 |
+| ASPLOS | — | — | 12 | 11 | — | 23 |
+| SIGMOD | — | — | 3 | 5 | 3 | 11 |
+| VLDB | — | — | 8 | 7 | 2 | 17 |
+| MLSys | — | — | — | 6 | — | 6 |
+| ISCA | — | — | 4 | 10 | — | 14 |
+| MICRO | — | — | 8 | 8 | — | 16 |
+| HPCA | — | — | 7 | 11 | — | 18 |
+| SC | 1 | — | 1 | — | — | 2 |
+| PPoPP | — | — | — | 1 | — | 1 |
+| PLDI | 1 | — | — | — | — | 1 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Homomorphic Encryption: FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) | 9 | 9 | 0 | 18 |
-| [Homomorphic Encryption: FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) | 3 | 9 | 0 | 12 |
-| [Homomorphic Encryption: FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) | 3 | 6 | 0 | 9 |
-| [Proofs and Cryptographic Kernels: Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) | 6 | 6 | 1 | 13 |
-| [Proofs and Cryptographic Kernels: PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) | 2 | 2 | 0 | 4 |
-| [Private Data Processing: Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) | 3 | 3 | 1 | 7 |
-| [Private Data Processing: MPC, ORAM and Oblivious Analytics](#mpc-oram-and-oblivious-analytics) | 12 | 10 | 3 | 25 |
-| [Private Data Processing: Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) | 1 | 6 | 0 | 7 |
-| [Confidential Computing: Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) | 2 | 5 | 0 | 7 |
-| [Confidential Computing: TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) | 3 | 6 | 0 | 9 |
-| [Confidential Computing: Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) | 2 | 5 | 0 | 7 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Homomorphic Encryption: FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) | 0 | 0 | 9 | 9 | 0 | 18 |
+| [Homomorphic Encryption: FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) | 0 | 0 | 3 | 9 | 0 | 12 |
+| [Homomorphic Encryption: FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) | 0 | 0 | 3 | 6 | 0 | 9 |
+| [Proofs and Cryptographic Kernels: Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) | 0 | 0 | 6 | 6 | 1 | 13 |
+| [Proofs and Cryptographic Kernels: PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) | 1 | 0 | 2 | 2 | 0 | 5 |
+| [Private Data Processing: Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) | 0 | 0 | 3 | 3 | 1 | 7 |
+| [Private Data Processing: MPC, ORAM and Oblivious Analytics](#mpc-oram-and-oblivious-analytics) | 0 | 0 | 12 | 10 | 3 | 25 |
+| [Private Data Processing: Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) | 1 | 0 | 1 | 7 | 0 | 9 |
+| [Confidential Computing: Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) | 0 | 0 | 2 | 5 | 0 | 7 |
+| [Confidential Computing: TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) | 0 | 1 | 3 | 6 | 0 | 10 |
+| [Confidential Computing: Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) | 0 | 0 | 2 | 5 | 0 | 7 |
 
 ### Homomorphic Encryption
 
@@ -307,6 +309,10 @@ _Post-quantum signatures, pairing and generic crypto kernels on CPU/GPU/ASIC_
 
 - **Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware** [[paper]](https://doi.org/10.1145/3725843.3756120)
 
+**PLDI 2023**
+
+- **CryptOpt: Verified Compilation with Randomized Program Search for Cryptographic Primitives** [[paper]](https://doi.org/10.1145/3591272) 🏆 *Distinguished Paper*
+
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
 ### Private Data Processing
@@ -425,6 +431,7 @@ _DP training/collectives, DP query processing, secure aggregation_
 **SIGMOD 2026**
 
 - **DP-S4S: Accurate and Scalable Select-Join-Aggregate Query Processing with User-Level Differential Privacy** [[paper]](https://doi.org/10.1145/3802042)
+- **GPM: The Gaussian Pancake Mechanism for Planting Undetectable Backdoors in Differential Privacy** [[paper]](https://doi.org/10.1145/3802068) 🏆 *Best Paper*
 
 **VLDB 2026**
 
@@ -442,6 +449,10 @@ _DP training/collectives, DP query processing, secure aggregation_
 **SC 2025**
 
 - **DPAR: High-Performance, Secure, and Scalable Differential Privacy-based AllReduce** [[paper]](https://doi.org/10.1145/3712285.3759828)
+
+**SC 2023**
+
+- **HEAR: Homomorphically Encrypted Allreduce** [[paper]](https://doi.org/10.1145/3581784.3607099) 🏆 *Best Student Paper* <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -511,6 +522,10 @@ _Enclave/VM-TEE runtimes, confidential serverless, databases, trusted hardware_
 **VLDB 2025**
 
 - **LETIndex: A Secure Learned Index with TEE** [[paper]](https://www.vldb.org/pvldb/vol18/p5403-li.pdf)
+
+**OSDI 2024**
+
+- **VeriSMo: A Verified Security Module for Confidential VMs** [[search]](https://scholar.google.com/scholar?q=%22VeriSMo%3A%20A%20Verified%20Security%20Module%20for%20Confidential%20VMs%22) 🏆 *Best Paper*
 
 #### Secure Memory and CXL Protection
 

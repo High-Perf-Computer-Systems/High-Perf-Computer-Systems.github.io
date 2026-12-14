@@ -1586,6 +1586,14 @@
     3: Storage Hierarchy and I/O Performance
   url: https://doi.org/10.1145/3779212.3790243
 
+- title: 'vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures'
+  venue: ASPLOS
+  year: 2026
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  url: https://doi.org/10.1145/3779212.3790245
+  s2: 6
+
 - title: 'WorksetEnclave: Towards Optimizing Cold Starts in Confidential Serverless with Workset-Based Enclave Restore'
   venue: ASPLOS
   year: 2026
@@ -1803,6 +1811,14 @@
   sections:
     4: Graph Processing Frameworks & Partitioning
   url: https://doi.org/10.1145/3769795
+
+- title: 'GPM: The Gaussian Pancake Mechanism for Planting Undetectable Backdoors in Differential Privacy'
+  venue: SIGMOD
+  year: 2026
+  sections:
+    8: Differential Privacy and Secure Aggregation Systems
+  url: https://doi.org/10.1145/3802068
+  s2: 1
 
 - title: 'GraphMatch: Subgraph Query Processing on Steroids'
   venue: SIGMOD
@@ -3703,6 +3719,12 @@
     9: ML for Architecture and Hardware Design
   gs: 0
 
+- title: Pistil – A Decoupled Pipeline Architecture for Sustained Memory Bandwidth across a 20-Chiplet 2.5D SiP for Edge SLM Inference
+  venue: MICRO
+  year: 2026
+  sections:
+    7: ML Accelerators, PIM & Wafer-Scale Architectures
+
 - title: 'ReclaimX: Device-Side Memory Reclamation via Stalled GPU Execution for UVM Oversubscription'
   venue: MICRO
   year: 2026
@@ -4650,6 +4672,14 @@
     1: Concurrency Correctness and Testing
   url: https://doi.org/10.1145/3808339
 
+- title: Synthesizing Backward Error Bounds, Backward
+  venue: PLDI
+  year: 2026
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  url: https://doi.org/10.1145/3808333
+  s2: 0
+
 - title: 'TreeCoder: Systematic Exploration and Optimisation of Decoding and Constraints for LLM Code Generation'
   venue: PLDI
   year: 2026
@@ -4658,3 +4688,11 @@
   url: https://doi.org/10.1145/3808347
   gs: 9
   s2: 6
+
+- title: Verification of Recursively Defined Quantum Circuits
+  venue: PLDI
+  year: 2026
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://doi.org/10.1145/3808273
+  s2: 9

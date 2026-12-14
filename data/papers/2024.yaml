@@ -1,0 +1,173 @@
+# Papers for this year. `sections` maps section number -> sub-topic (a paper can be in several).
+# gs = Google Scholar citations (snapshot, Dec 2026); s2 = Semantic Scholar citations (refreshed monthly).
+# `auto: true` marks papers added by scripts/update.py whose section/sub-topic still needs a human check.
+
+- title: 'FBDetect: Catching Tiny Performance Regressions at Hyperscale through In-Production Monitoring'
+  venue: SOSP
+  year: 2024
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  url: https://doi.org/10.1145/3694715.3695977
+  s2: 19
+
+- title: 'LazyLog: A New Shared Log Abstraction for Low-Latency Applications'
+  venue: SOSP
+  year: 2024
+  sections:
+    1: Consensus, Replication and Linearizability
+  url: https://doi.org/10.1145/3694715.3695983
+  s2: 20
+
+- title: 'OZZ: Identifying Kernel Out-of-Order Concurrency Bugs with In-Vivo Memory Access Reordering'
+  venue: SOSP
+  year: 2024
+  sections:
+    1: Concurrency Correctness and Testing
+  s2: 11
+
+- title: 'ServiceLab: Preventing Tiny Performance Regressions at Hyperscale through Pre-Production Testing'
+  venue: OSDI
+  year: 2024
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  s2: 19
+
+- title: 'VeriSMo: A Verified Security Module for Confidential VMs'
+  venue: OSDI
+  year: 2024
+  sections:
+    8: TEEs for Cloud, Serverless and Databases
+  s2: 37
+
+- title: 'Autothrottle: A Practical Bi-Level Approach to Resource Management for SLO-Targeted Microservices'
+  venue: NSDI
+  year: 2024
+  sections:
+    9: ML-Driven Resource Management, Tuning and AIOps Agents
+  s2: 84
+
+- title: 'Can''t Be Late: Optimizing Spot Instance Savings under Deadlines'
+  venue: NSDI
+  year: 2024
+  sections:
+    2: Cloud Resource Management and VM/Container Scheduling
+  s2: 45
+
+- title: 'The Bedrock of Byzantine Fault Tolerance: A Unified Platform for BFT Protocols Analysis, Implementation, and Experimentation'
+  venue: NSDI
+  year: 2024
+  sections:
+    1: Consensus, Replication and Linearizability
+  s2: 40
+
+- title: Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors
+  venue: ASPLOS
+  year: 2024
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+  s2: 15
+
+- title: 'Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning'
+  venue: ASPLOS
+  year: 2024
+  sections:
+    1: Distributed Training Communication, Overlap and Stragglers
+    7: LLM, MoE & Multimodal Training Systems
+  url: https://doi.org/10.1145/3620666.3651379
+  s2: 115
+
+- title: 'CSSTs: A Dynamic Data Structure for Partial Orders in Concurrent Execution Analysis'
+  venue: ASPLOS
+  year: 2024
+  sections:
+    1: Concurrency Correctness and Testing
+  url: https://doi.org/10.1145/3620666.3651358
+  s2: 8
+
+- title: 'ngAP: Non-blocking Large-scale Automata Processing on GPUs'
+  venue: ASPLOS
+  year: 2024
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  url: https://doi.org/10.1145/3617232.3624848
+  s2: 15
+
+- title: Implementation Strategies for Views over Property Graphs
+  venue: SIGMOD
+  year: 2024
+  sections:
+    4: Graph Databases & Query Processing
+  url: https://doi.org/10.1145/3654949
+  s2: 16
+
+- title: 'PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory'
+  venue: SIGMOD
+  year: 2024
+  sections:
+    3: Memory Disaggregation and Far Memory
+  url: https://doi.org/10.1145/3626246.3653377
+  s2: 40
+
+- title: 'AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration'
+  venue: MLSys
+  year: 2024
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  url: https://arxiv.org/abs/2306.00978
+  s2: 2360
+
+- title: 'Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering'
+  venue: MICRO
+  year: 2024
+  sections:
+    7: ML Accelerators, PIM & Wafer-Scale Architectures
+  url: https://doi.org/10.1109/MICRO61859.2024.00016
+  s2: 19
+
+- title: Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology
+  venue: HPCA
+  year: 2024
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+  url: https://doi.org/10.1109/HPCA57654.2024.00029
+  s2: 81
+
+- title: Boosting Earth System Model Outputs and Saving PetaBytes in Their Storage Using Exascale Climate Emulators
+  venue: SC
+  year: 2024
+  sections:
+    6: Large-Scale Scientific Simulation
+  url: https://doi.org/10.1109/SC41406.2024.00008
+  s2: 27
+
+- title: 'Breaking the Million-Electron and 1 EFLOP/s Barriers: Biomolecular-Scale Ab Initio Molecular Dynamics Using MP2 Potentials'
+  venue: SC
+  year: 2024
+  sections:
+    6: Large-Scale Scientific Simulation
+  url: https://doi.org/10.1109/SC41406.2024.00015
+  s2: 22
+
+- title: 'LLAMP: Assessing Network Latency Tolerance of HPC Applications with Linear Programming'
+  venue: SC
+  year: 2024
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  url: https://doi.org/10.1109/SC41406.2024.00070
+  s2: 10
+
+- title: On the Efficacy of Surface Codes in Compensating for Radiation Events in Superconducting Devices
+  venue: SC
+  year: 2024
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  url: https://doi.org/10.1109/SC41406.2024.00075
+  s2: 11
+
+- title: 'ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores'
+  venue: PPoPP
+  year: 2024
+  sections:
+    6: Stencils and FFT
+  url: https://doi.org/10.1145/3627535.3638476
+  s2: 43

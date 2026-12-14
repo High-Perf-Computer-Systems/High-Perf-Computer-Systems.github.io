@@ -606,3 +606,325 @@
   award: Best Paper Finalist
   title: Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs
   source: https://sc26.conference-program.com/
+
+# 2023–2024 winners and 2025–2026 additions (researched Dec 2026)
+- venue: SOSP 2023
+  award: Best Paper
+  title: 'TreeSLS: A Whole-system Persistent Microkernel with Tree-structured State Checkpoint on NVM'
+  source: https://sosp2023.mpi-sws.org/program.html
+- venue: SOSP 2023
+  award: Best Paper
+  title: Validating JIT Compilers via Compilation Space Exploration
+  source: https://sosp2023.mpi-sws.org/program.html
+- venue: SOSP 2023
+  award: Best Paper
+  title: Enabling High-Performance and Secure Userspace NVM File Systems with the Trio Architecture
+  source: https://sosp2023.mpi-sws.org/program.html
+- venue: SOSP 2024
+  award: Best Paper
+  title: 'OZZ: Identifying Kernel Out-of-Order Concurrency Bugs with In-Vivo Memory Access Reordering'
+  source: https://sigops.org/s/conferences/sosp/2024/
+- venue: SOSP 2024
+  award: Best Paper
+  title: 'LazyLog: A New Shared Log Abstraction for Low-Latency Applications'
+  source: https://sigops.org/s/conferences/sosp/2024/
+- venue: SOSP 2024
+  award: Best Paper
+  title: 'FBDetect: Catching Tiny Performance Regressions at Hyperscale through In-Production Monitoring'
+  source: https://sigops.org/s/conferences/sosp/2024/
+- venue: OSDI 2023
+  award: Best Paper
+  title: Triangulating Python Performance Issues with SCALENE
+  source: https://www.usenix.org/conference/osdi23/technical-sessions
+- venue: OSDI 2023
+  award: Best Paper
+  title: 'Ensō: A Streaming Interface for NIC-Application Communication'
+  source: https://www.usenix.org/conference/osdi23/technical-sessions
+- venue: OSDI 2024
+  award: Best Paper
+  title: 'ServiceLab: Preventing Tiny Performance Regressions at Hyperscale through Pre-Production Testing'
+  source: https://www.usenix.org/conference/osdi24/technical-sessions
+- venue: OSDI 2024
+  award: Best Paper
+  title: 'VeriSMo: A Verified Security Module for Confidential VMs'
+  source: https://www.usenix.org/conference/osdi24/technical-sessions
+- venue: OSDI 2024
+  award: Best Paper
+  title: 'Anvil: Verifying Liveness of Cluster Management Controllers'
+  source: https://www.usenix.org/conference/osdi24/technical-sessions
+- venue: OSDI 2026
+  award: Best Paper
+  title: 'Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training (Operational Systems)'
+  source: https://www.usenix.org/conference/osdi26/technical-sessions
+- venue: NSDI 2023
+  award: Best Paper
+  title: 'LeakyScatter: A Frequency-Agile Directional Backscatter Network Above 100 GHz'
+  source: https://www.usenix.org/conference/nsdi23/technical-sessions
+- venue: NSDI 2023
+  award: Best Paper
+  title: 'CausalSim: A Causal Framework for Unbiased Trace-Driven Simulation'
+  source: https://www.usenix.org/conference/nsdi23/technical-sessions
+- venue: NSDI 2023
+  award: Best Paper
+  title: 'DOTE: Rethinking (Predictive) WAN Traffic Engineering'
+  source: https://www.usenix.org/conference/nsdi23/technical-sessions
+- venue: NSDI 2024
+  award: Outstanding Paper
+  title: 'Autothrottle: A Practical Bi-Level Approach to Resource Management for SLO-Targeted Microservices'
+  source: https://www.usenix.org/conference/nsdi24/technical-sessions
+- venue: NSDI 2024
+  award: Outstanding Paper
+  title: 'Can''t Be Late: Optimizing Spot Instance Savings under Deadlines'
+  source: https://www.usenix.org/conference/nsdi24/technical-sessions
+- venue: NSDI 2024
+  award: Outstanding Paper
+  title: 'The Bedrock of Byzantine Fault Tolerance: A Unified Platform for BFT Protocols Analysis, Implementation, and Experimentation'
+  source: https://www.usenix.org/conference/nsdi24/technical-sessions
+- venue: NSDI 2024
+  award: Outstanding Paper
+  title: Democratizing Direct-to-Cell Low Earth Orbit Satellite Networks
+  source: https://www.usenix.org/conference/nsdi24/technical-sessions
+- venue: NSDI 2024
+  award: Outstanding Paper
+  title: 'Sidekick: In-Network Assistance for Secure End-to-End Transport Protocols'
+  source: https://www.usenix.org/conference/nsdi24/technical-sessions
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Pond: CXL-Based Memory Pooling Systems for Cloud Platforms'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'MC Mutants: Evaluating and Improving Testing for Memory Consistency Specifications'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Junkyard Computing: Repurposing Discarded Smartphones to Minimize Carbon'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Lucid: A Non-Intrusive, Scalable and Interpretable Scheduler for Deep Learning Training Jobs'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Hacky Racers: Exploiting Instruction-Level Parallelism to Generate Stealthy Fine-Grained Timers'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: A Generic Service to Provide In-network Aggregation for Key-value Streams
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'eHDL: Turning eBPF/XDP Programs into Hardware Designs for the NIC'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Going Beyond the Limits of SFI: Flexible Hardware-Assisted In-Process Isolation with HFI'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2023
+  award: Distinguished Paper
+  title: 'Mosaic Pages: Big TLB Reach with Small Pages'
+  source: https://www.asplos-conference.org/asplos2023/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: 'Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning'
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: 'GIANTSAN: Efficient Memory Sanitization with Segment Folding'
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: 'CSSTs: A Dynamic Data Structure for Partial Orders in Concurrent Execution Analysis'
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: 'PDIP: Priority Directed Instruction Prefetching'
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ASPLOS 2024
+  award: Best Paper
+  title: 'ngAP: Non-blocking Large-scale Automata Processing on GPUs'
+  source: https://www.asplos-conference.org/asplos2024/best-paper-awards/
+- venue: ISCA 2023
+  award: Best Paper
+  title: 'Contiguitas: The Pursuit of Physical Memory Contiguity in Datacenters'
+  source: https://www.sigarch.org/other-announcements/congratulating-isca-2023-awards-recipients/
+- venue: ISCA 2023
+  award: Best Paper
+  title: 'SCALO: An Accelerator-Rich Distributed System for Scalable Brain-Computer Interfacing'
+  source: https://www.sigarch.org/other-announcements/congratulating-isca-2023-awards-recipients/
+- venue: ISCA 2024
+  award: Best Paper
+  title: 'Constable: Improving Performance and Power Efficiency by Safely Eliminating Load Execution'
+  source: https://iscaconf.org/isca2024/
+- venue: MICRO 2023
+  award: Best Paper
+  title: 'Phantom: Exploiting Decoder-detectable Mispredictions'
+  source: https://ee.ethz.ch/news-and-events/d-itet-news-channel/2023/11/comsec-wins-the-best-paper-award-at-micro23.html
+- venue: MICRO 2024
+  award: Best Paper
+  title: 'Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering'
+  source: https://www.microarch.org/micro57/program/
+- venue: MICRO 2026
+  award: Distinguished Paper
+  title: Pistil – A Decoupled Pipeline Architecture for Sustained Memory Bandwidth across a 20-Chiplet 2.5D SiP for Edge SLM Inference
+  source: https://www.sigarch.org/micro-2026-trip-report/
+- venue: HPCA 2023
+  award: Best Paper
+  title: 'DIMM-Link: Enabling Efficient Inter-DIMM Communication for Near-Memory Processing'
+  source: https://hpca-conf.org/2023/main-program/
+- venue: HPCA 2023
+  award: Best Paper
+  title: 'Scalable and Secure Row-Swap: Efficient and Safe Row Hammer Mitigation in Memory Systems'
+  source: https://hpca-conf.org/2023/main-program/
+- venue: HPCA 2024
+  award: Best Paper
+  title: Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology
+  source: https://ee.kaist.ac.kr/en/research-achieve/professor-rhu-minsoos-team-wins-the-best-paper-award-at-the-international-symposium-on-high-performance-computer-architecture-hpca/
+- venue: PPoPP 2024
+  award: Best Paper
+  title: 'ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores'
+  source: https://ppopp24.sigplan.org/track/PPoPP-2024-papers
+- venue: SC 2023
+  award: Best Paper
+  title: 'PanguLU: A Scalable Regular Two-Dimensional Block-Cyclic Sparse Direct Solver on Distributed Heterogeneous Systems'
+  source: https://sc23.supercomputing.org/awards/
+- venue: SC 2023
+  award: Best Student Paper
+  title: 'HEAR: Homomorphically Encrypted Allreduce'
+  source: https://sc23.supercomputing.org/awards/
+- venue: SC 2023
+  award: Gordon Bell Prize
+  title: 'Large-scale Materials Modeling at Quantum Accuracy: Ab Initio Simulations of Quasicrystals and Interacting Extended Defects in Metallic Alloys'
+  source: https://sc23.supercomputing.org/awards/
+- venue: SC 2023
+  award: Gordon Bell Prize for Climate Modelling
+  title: The Simple Cloud-Resolving E3SM Atmosphere Model Running on the Frontier Exascale System
+  source: https://sc23.supercomputing.org/awards/
+- venue: SC 2024
+  award: Best Paper
+  title: 'LLAMP: Assessing Network Latency Tolerance of HPC Applications with Linear Programming'
+  source: https://sc24.supercomputing.org/program/awards/
+- venue: SC 2024
+  award: Best Student Paper
+  title: On the Efficacy of Surface Codes in Compensating for Radiation Events in Superconducting Devices
+  source: https://sc24.supercomputing.org/program/awards/
+- venue: SC 2024
+  award: Gordon Bell Prize
+  title: 'Breaking the Million-Electron and 1 EFLOP/s Barriers: Biomolecular-Scale Ab Initio Molecular Dynamics Using MP2 Potentials'
+  source: https://sc24.supercomputing.org/program/awards/
+- venue: SC 2024
+  award: Gordon Bell Prize for Climate Modelling
+  title: Boosting Earth System Model Outputs and Saving PetaBytes in Their Storage Using Exascale Climate Emulators
+  source: https://sc24.supercomputing.org/program/awards/
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: 'Covering All the Bases: Type-Based Verification of Test Input Generators'
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: 'CryptOpt: Verified Compilation with Randomized Program Search for Cryptographic Primitives'
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: Extensible Metatheory Mechanization via Family Polymorphism
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: 'Mosaic: An Interoperable Compiler for Tensor Algebra'
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: Mostly Automated Proof Repair for Verified Libraries
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: Synthesizing MILP Constraints for Efficient and Robust Optimization
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2023
+  award: Distinguished Paper
+  title: Trace-Guided Inductive Synthesis of Recursive Functional Programs
+  source: https://pldi23.sigplan.org/track/pldi-2023-pldi
+- venue: PLDI 2024
+  award: Distinguished Paper
+  title: 'V-Star: Learning Visibly Pushdown Grammars from Program Inputs'
+  source: https://news.engr.psu.edu/2024/jia-xiaodong-acm-pldi-best-paper-award.aspx
+- venue: PLDI 2024
+  award: Distinguished Paper
+  title: Predictable Verification using Intrinsic Definitions
+  source: https://www.conference-publishing.com/toc/PLDI24
+- venue: VLDB 2023
+  award: Best Research Paper
+  title: 'Auto-Tables: Synthesizing Multi-Step Transformations to Relationalize Tables without Using Examples'
+  source: https://vldb.org/2023/?conference-awards
+- venue: VLDB 2023
+  award: Best Research Paper
+  title: 'DBSP: Automatic Incremental View Maintenance for Rich Query Languages'
+  source: https://vldb.org/2023/?conference-awards
+- venue: VLDB 2023
+  award: Best Industry Paper
+  title: 'Kora: A Cloud-Native Event Streaming Platform For Kafka'
+  source: https://vldb.org/2023/?conference-awards
+- venue: VLDB 2023
+  award: Best Experiment, Analysis & Benchmark Paper
+  title: 'The LDBC Social Network Benchmark: Business Intelligence Workload'
+  source: https://vldb.org/2023/?conference-awards
+- venue: VLDB 2024
+  award: Best Research Paper
+  title: BOSS - An Architecture for Database Kernel Composition
+  source: https://www.imperial.ac.uk/news/255953/imperial-research-team-receives-best-paper/
+- venue: VLDB 2024
+  award: Best Research Paper
+  title: 'OmniSketch: Efficient Multi-Dimensional High-Velocity Stream Analytics with Arbitrary Predicates'
+  source: https://www.tuc.gr/en/university/in-the-spotlight/item/best-paper-award-vldb-2024-to-prof-minos-garofalakis-1
+- venue: SIGMOD 2023
+  award: Best Paper
+  title: Detecting Logic Bugs of Join Optimizations in DBMS
+  source: https://2023.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2023
+  award: Best Paper
+  title: Predicate Pushdown for Data Science Pipelines
+  source: https://2023.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2023
+  award: Best Industry Paper
+  title: 'PG-Schema: Schemas for Property Graphs'
+  source: https://2023.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2024
+  award: Best Paper
+  title: Implementation Strategies for Views over Property Graphs
+  source: https://2024.sigmod.org/sigmod_awards.shtml
+- venue: SIGMOD 2024
+  award: Best Industry Paper
+  title: 'PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory'
+  source: https://2024.sigmod.org/sigmod_awards.shtml
+- venue: MLSys 2023
+  award: Outstanding Paper
+  title: Virtual Machine Allocation with Lifetime Predictions
+  source: https://mlsys.org/virtual/2023/awards_detail
+- venue: MLSys 2023
+  award: Outstanding Paper
+  title: Validating Large Language Models with ReLM
+  source: https://mlsys.org/virtual/2023/awards_detail
+- venue: MLSys 2023
+  award: Outstanding Paper
+  title: Efficiently Scaling Transformer Inference
+  source: https://mlsys.org/virtual/2023/awards_detail
+- venue: MLSys 2024
+  award: Best Paper
+  title: 'AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration'
+  source: https://mlsys.org/virtual/2024/awards_detail

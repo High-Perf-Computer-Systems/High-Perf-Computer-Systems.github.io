@@ -1,0 +1,212 @@
+# Papers for this year. `sections` maps section number -> sub-topic (a paper can be in several).
+# gs = Google Scholar citations (snapshot, Dec 2026); s2 = Semantic Scholar citations (refreshed monthly).
+# `auto: true` marks papers added by scripts/update.py whose section/sub-topic still needs a human check.
+
+- title: Enabling High-Performance and Secure Userspace NVM File Systems with the Trio Architecture
+  venue: SOSP
+  year: 2023
+  sections:
+    3: Storage Hierarchy and I/O Performance
+  url: https://doi.org/10.1145/3600006.3613171
+  s2: 23
+
+- title: 'TreeSLS: A Whole-system Persistent Microkernel with Tree-structured State Checkpoint on NVM'
+  venue: SOSP
+  year: 2023
+  sections:
+    3: Storage Hierarchy and I/O Performance
+  url: https://doi.org/10.1145/3600006.3613160
+  s2: 23
+
+- title: 'Ensō: A Streaming Interface for NIC-Application Communication'
+  venue: OSDI
+  year: 2023
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+
+- title: Triangulating Python Performance Issues with SCALENE
+  venue: OSDI
+  year: 2023
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  url: https://arxiv.org/abs/2212.07597
+  s2: 28
+
+- title: 'CausalSim: A Causal Framework for Unbiased Trace-Driven Simulation'
+  venue: NSDI
+  year: 2023
+  sections:
+    9: Learned Performance and Cost Models
+  s2: 51
+
+- title: 'DOTE: Rethinking (Predictive) WAN Traffic Engineering'
+  venue: NSDI
+  year: 2023
+  sections:
+    9: ML-Driven Resource Management, Tuning and AIOps Agents
+  s2: 87
+
+- title: A Generic Service to Provide In-network Aggregation for Key-value Streams
+  venue: ASPLOS
+  year: 2023
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  url: https://doi.org/10.1145/3575693.3575708
+  s2: 57
+
+- title: 'eHDL: Turning eBPF/XDP Programs into Hardware Designs for the NIC'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+  url: https://doi.org/10.1145/3582016.3582035
+  s2: 23
+
+- title: 'Lucid: A Non-Intrusive, Scalable and Interpretable Scheduler for Deep Learning Training Jobs'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    2: GPU and ML Cluster Scheduling
+  url: https://doi.org/10.1145/3575693.3575705
+  s2: 74
+
+- title: 'MC Mutants: Evaluating and Improving Testing for Memory Consistency Specifications'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    1: Concurrency Correctness and Testing
+  url: https://doi.org/10.1145/3575693.3575750
+  s2: 16
+
+- title: 'Mosaic Pages: Big TLB Reach with Small Pages'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    3: Caches, Prefetching and Address Translation
+  url: https://doi.org/10.1145/3582016.3582021
+  s2: 38
+
+- title: 'Pond: CXL-Based Memory Pooling Systems for Cloud Platforms'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  url: https://doi.org/10.1145/3575693.3578835
+  s2: 578
+
+- title: 'Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    3: Heterogeneous Systems and Compiler/Runtime Support
+  url: https://doi.org/10.1145/3575693.3575727
+  s2: 49
+
+- title: 'RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning'
+  venue: ASPLOS
+  year: 2023
+  sections:
+    2: Parallel Execution Models and Deterministic Runtimes
+  url: https://doi.org/10.1145/3582016.3582034
+  s2: 35
+
+- title: 'The LDBC Social Network Benchmark: Business Intelligence Workload'
+  venue: VLDB
+  year: 2023
+  sections:
+    4: Graph Databases & Query Processing
+  url: https://doi.org/10.14778/3574245.3574270
+  s2: 110
+
+- title: Efficiently Scaling Transformer Inference
+  venue: MLSys
+  year: 2023
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  url: https://arxiv.org/abs/2211.05102
+  s2: 916
+
+- title: Virtual Machine Allocation with Lifetime Predictions
+  venue: MLSys
+  year: 2023
+  sections:
+    9: ML-Driven Resource Management, Tuning and AIOps Agents
+  s2: 25
+
+- title: 'Contiguitas: The Pursuit of Physical Memory Contiguity in Datacenters'
+  venue: ISCA
+  year: 2023
+  sections:
+    3: Caches, Prefetching and Address Translation
+
+- title: 'DIMM-Link: Enabling Efficient Inter-DIMM Communication for Near-Memory Processing'
+  venue: HPCA
+  year: 2023
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  url: https://doi.org/10.1109/HPCA56546.2023.10071005
+  s2: 53
+
+- title: 'HEAR: Homomorphically Encrypted Allreduce'
+  venue: SC
+  year: 2023
+  sections:
+    8: Differential Privacy and Secure Aggregation Systems
+    1: Collective Communication Libraries and Algorithms
+  url: https://doi.org/10.1145/3581784.3607099
+  s2: 8
+
+- title: 'Large-scale Materials Modeling at Quantum Accuracy: Ab Initio Simulations of Quasicrystals and Interacting Extended Defects in Metallic Alloys'
+  venue: SC
+  year: 2023
+  sections:
+    6: Large-Scale Scientific Simulation
+  url: https://doi.org/10.1145/3581784.3627037
+  s2: 52
+
+- title: 'PanguLU: A Scalable Regular Two-Dimensional Block-Cyclic Sparse Direct Solver on Distributed Heterogeneous Systems'
+  venue: SC
+  year: 2023
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  url: https://doi.org/10.1145/3581784.3607050
+  s2: 31
+
+- title: The Simple Cloud-Resolving E3SM Atmosphere Model Running on the Frontier Exascale System
+  venue: SC
+  year: 2023
+  sections:
+    6: Large-Scale Scientific Simulation
+  url: https://doi.org/10.1145/3581784.3627044
+  s2: 40
+
+- title: Provably Fast and Space-Efficient Parallel Biconnectivity
+  venue: PPoPP
+  year: 2023
+  sections:
+    2: Parallel Algorithms and Data Structures
+  url: https://doi.org/10.1145/3572848.3577483
+
+- title: An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits
+  venue: PLDI
+  year: 2023
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://doi.org/10.1145/3591270
+  s2: 61
+
+- title: 'CryptOpt: Verified Compilation with Randomized Program Search for Cryptographic Primitives'
+  venue: PLDI
+  year: 2023
+  sections:
+    8: PQC and Cryptographic Kernel Acceleration
+  url: https://doi.org/10.1145/3591272
+  s2: 17
+
+- title: 'Mosaic: An Interoperable Compiler for Tensor Algebra'
+  venue: PLDI
+  year: 2023
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  url: https://doi.org/10.1145/3591236
+  s2: 39

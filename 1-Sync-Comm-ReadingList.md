@@ -29,21 +29,21 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Synchronization and Concurrency](#synchronization-and-concurrency) (80)
+  - [Synchronization and Concurrency](#synchronization-and-concurrency) (87)
     - [Locks, Atomics and Delegation](#locks-atomics-and-delegation) (19)
     - [Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) (18)
     - [Transactions and Concurrency Control](#transactions-and-concurrency-control) (14)
-    - [Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) (17)
-    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (12)
-  - [Communication and Networking](#communication-and-networking) (74)
-    - [Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) (20)
-    - [Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) (21)
+    - [Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) (20)
+    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (16)
+  - [Communication and Networking](#communication-and-networking) (80)
+    - [Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) (21)
+    - [Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) (22)
     - [RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) (23)
-    - [SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) (10)
+    - [SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) (14)
 
 ## How this list is organized
 
-**Scope.** Locks, atomics, lock-free and concurrent data structures, memory reclamation, transactions and concurrency control, consensus and replication, and concurrency correctness; plus communication: collective communication, communication–computation overlap in distributed training, RDMA and datacenter transports, SmartNICs, in-network computing and interconnects. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Locks, atomics, lock-free and concurrent data structures, memory reclamation, transactions and concurrency control, consensus and replication, and concurrency correctness; plus communication: collective communication, communication–computation overlap in distributed training, RDMA and datacenter transports, SmartNICs, in-network computing and interconnects. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -66,41 +66,42 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**154** papers from 2025 on.
+**167** papers: 157 from 2025 on, plus 10 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| SOSP | 6 | 4 | — | 10 |
-| OSDI | 5 | 12 | — | 17 |
-| NSDI | 15 | 13 | — | 28 |
-| ASPLOS | 6 | 5 | — | 11 |
-| SIGMOD | 1 | 6 | 1 | 8 |
-| VLDB | 14 | 4 | — | 18 |
-| MLSys | 2 | 4 | — | 6 |
-| ISCA | 3 | 4 | — | 7 |
-| MICRO | 5 | 6 | — | 11 |
-| HPCA | 3 | 3 | — | 6 |
-| SC | 5 | 1 | — | 6 |
-| PPoPP | 10 | 8 | — | 18 |
-| PLDI | 5 | 3 | — | 8 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | — | 2 | 6 | 4 | — | 12 |
+| OSDI | 1 | — | 6 | 12 | — | 19 |
+| NSDI | — | 1 | 15 | 13 | — | 29 |
+| ASPLOS | 2 | 2 | 6 | 6 | — | 16 |
+| SIGMOD | — | — | 1 | 6 | 1 | 8 |
+| VLDB | — | — | 14 | 4 | — | 18 |
+| MLSys | — | — | 2 | 4 | — | 6 |
+| ISCA | — | — | 3 | 4 | — | 7 |
+| MICRO | — | — | 5 | 6 | — | 11 |
+| HPCA | 1 | — | 3 | 3 | — | 7 |
+| SC | 1 | — | 5 | 1 | — | 7 |
+| PPoPP | — | — | 10 | 8 | — | 18 |
+| PLDI | — | — | 6 | 3 | — | 9 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Synchronization and Concurrency: Locks, Atomics and Delegation](#locks-atomics-and-delegation) | 7 | 12 | 0 | 19 |
-| [Synchronization and Concurrency: Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) | 10 | 8 | 0 | 18 |
-| [Synchronization and Concurrency: Transactions and Concurrency Control](#transactions-and-concurrency-control) | 7 | 6 | 1 | 14 |
-| [Synchronization and Concurrency: Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) | 12 | 5 | 0 | 17 |
-| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 6 | 6 | 0 | 12 |
-| [Communication and Networking: Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) | 8 | 12 | 0 | 20 |
-| [Communication and Networking: Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) | 12 | 9 | 0 | 21 |
-| [Communication and Networking: RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) | 13 | 10 | 0 | 23 |
-| [Communication and Networking: SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) | 5 | 5 | 0 | 10 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Synchronization and Concurrency: Locks, Atomics and Delegation](#locks-atomics-and-delegation) | 0 | 0 | 7 | 12 | 0 | 19 |
+| [Synchronization and Concurrency: Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) | 0 | 0 | 10 | 8 | 0 | 18 |
+| [Synchronization and Concurrency: Transactions and Concurrency Control](#transactions-and-concurrency-control) | 0 | 0 | 7 | 6 | 1 | 14 |
+| [Synchronization and Concurrency: Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) | 0 | 2 | 13 | 5 | 0 | 20 |
+| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 1 | 2 | 7 | 6 | 0 | 16 |
+| [Communication and Networking: Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) | 1 | 0 | 8 | 12 | 0 | 21 |
+| [Communication and Networking: Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) | 0 | 1 | 12 | 9 | 0 | 22 |
+| [Communication and Networking: RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) | 0 | 0 | 13 | 10 | 0 | 23 |
+| [Communication and Networking: SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) | 3 | 0 | 5 | 6 | 0 | 14 |
 
 ### Synchronization and Concurrency
 
@@ -285,6 +286,7 @@ _Paxos/Raft/BFT/DAG consensus, state-machine replication, linearizable reads, in
 
 **OSDI 2025**
 
+- **Basilisk: Using Provenance Invariants to Automate Proofs of Undecidable Protocols** [[search]](https://scholar.google.com/scholar?q=%22Basilisk%3A%20Using%20Provenance%20Invariants%20to%20Automate%20Proofs%20of%20Undecidable%20Protocols%22) 🏆 *Best Paper*
 - **Picsou: Enabling Replicated State Machines to Communicate Efficiently** [[paper]](https://www.usenix.org/conference/osdi25/presentation/frank)
 
 **NSDI 2025**
@@ -305,6 +307,14 @@ _Paxos/Raft/BFT/DAG consensus, state-machine replication, linearizable reads, in
 - **FLEET: High-Performance Durable Replicated State Machines using Scattered and Coordinated Log Entries** [[paper]](https://www.vldb.org/pvldb/vol18/p1522-fan.pdf)
 - **HoliPaxos: Towards More Predictable Performance in State Machine Replication** [[paper]](https://www.vldb.org/pvldb/vol18/p2505-charapko.pdf)
 - **The LAW theorem: Local Reads and Linearizable Asynchronous Replication** [[paper]](https://www.vldb.org/pvldb/vol18/p2831-giortamis.pdf)
+
+**SOSP 2024**
+
+- **LazyLog: A New Shared Log Abstraction for Low-Latency Applications** [[paper]](https://doi.org/10.1145/3694715.3695983) 🏆 *Best Paper*
+
+**NSDI 2024**
+
+- **The Bedrock of Byzantine Fault Tolerance: A Unified Platform for BFT Protocols Analysis, Implementation, and Experimentation** [[search]](https://scholar.google.com/scholar?q=%22The%20Bedrock%20of%20Byzantine%20Fault%20Tolerance%3A%20A%20Unified%20Platform%20for%20BFT%20Protocols%20Analysis%2C%20Implementation%2C%20and%20Experimentation%22) 🏆 *Outstanding Paper*
 
 #### Concurrency Correctness and Testing
 
@@ -344,8 +354,21 @@ _Linearizability/atomicity monitoring, data-race detection and fixing, memory mo
 
 **PLDI 2025**
 
+- **AWDIT: An Optimal Weak Database Isolation Tester** [[paper]](https://doi.org/10.1145/3742465) 🏆 *Distinguished Paper*
 - **DR.FIX: Automatically Fixing Data Races at Industry Scale** [[paper]](https://doi.org/10.1145/3729265)
 - **Efficient Linearizability Monitoring** [[paper]](https://doi.org/10.1145/3729328)
+
+**SOSP 2024**
+
+- **OZZ: Identifying Kernel Out-of-Order Concurrency Bugs with In-Vivo Memory Access Reordering** [[search]](https://scholar.google.com/scholar?q=%22OZZ%3A%20Identifying%20Kernel%20Out-of-Order%20Concurrency%20Bugs%20with%20In-Vivo%20Memory%20Access%20Reordering%22) 🏆 *Best Paper*
+
+**ASPLOS 2024**
+
+- **CSSTs: A Dynamic Data Structure for Partial Orders in Concurrent Execution Analysis** [[paper]](https://doi.org/10.1145/3620666.3651358) 🏆 *Best Paper*
+
+**ASPLOS 2023**
+
+- **MC Mutants: Evaluating and Improving Testing for Memory Consistency Specifications** [[paper]](https://doi.org/10.1145/3575693.3575750) 🏆 *Distinguished Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -411,6 +434,10 @@ _All-reduce/all-to-all/NCCL-MPI-style libraries, topology-aware schedule synthes
 - **Bine Trees: Enhancing Collective Operations by Optimizing Communication Locality** [[paper]](https://doi.org/10.1145/3712285.3759835)
 - **cMPI: Using CXL Memory Sharing for MPI One-Sided and Two-Sided Inter-Node Communications** [[paper]](https://doi.org/10.1145/3712285.3759816) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 - **LCI: a Lightweight Communication Interface for Efficient Asynchronous Multithreaded Communication** [[paper]](https://doi.org/10.1145/3712285.3759881)
+
+**SC 2023**
+
+- **HEAR: Homomorphically Encrypted Allreduce** [[paper]](https://doi.org/10.1145/3581784.3607099) 🏆 *Best Student Paper* <sub>Also in: [8. High-Performance Privacy-Preserving Computing](8-Privacy-Computing-ReadingList.md)</sub>
 
 #### Distributed Training Communication, Overlap and Stragglers
 
@@ -479,6 +506,10 @@ _Communication-computation overlap, MoE/expert-parallel communication, training 
 - **COMPSO: Optimizing Gradient Compression for Distributed Training with Second-Order Optimizers** [[paper]](https://doi.org/10.1145/3710848.3710852)
 - **Harnessing Inter-GPU Shared Memory for Seamless MoE Communication-Computation Fusion** [[paper]](https://doi.org/10.1145/3710848.3710868) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **WeiPipe: Weight Pipeline Parallelism for Communication-Effective Long-Context Large Model Training** [[paper]](https://doi.org/10.1145/3710848.3710869) <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md), [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+
+**ASPLOS 2024**
+
+- **Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning** [[paper]](https://doi.org/10.1145/3620666.3651379) 🏆 *Best Paper* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 #### RDMA, Datacenter Transport and RPC
 
@@ -555,6 +586,7 @@ _SmartNIC offload, programmable-switch in-network computing, NoC/chiplet/CXL/waf
 
 - **Reconfigurable Torus Fabrics for Multi-tenant ML** [[paper]](https://doi.org/10.1145/3779212.3790238)
 - **SG-IOV: Socket-Granular I/O Virtualization for SmartNIC-Based Container Networks** [[paper]](https://doi.org/10.1145/3779212.3790218)
+- **vCXLGen: Automated Synthesis and Verification of CXL Bridges for Heterogeneous Architectures** [[paper]](https://doi.org/10.1145/3779212.3790245) 🏆 *Best Paper*
 
 **SIGMOD 2026**
 
@@ -576,5 +608,17 @@ _SmartNIC offload, programmable-switch in-network computing, NoC/chiplet/CXL/waf
 **MICRO 2025**
 
 - **NetSparse: In-Network Acceleration of Distributed Sparse Kernels** [[paper]](https://doi.org/10.1145/3725843.3756076) <sub>Also in: [6. Parallel Scientific Computing](6-Sci-Computing-ReadingList.md)</sub>
+
+**OSDI 2023**
+
+- **Ensō: A Streaming Interface for NIC-Application Communication** [[search]](https://scholar.google.com/scholar?q=%22Ens%C5%8D%3A%20A%20Streaming%20Interface%20for%20NIC-Application%20Communication%22) 🏆 *Best Paper*
+
+**ASPLOS 2023**
+
+- **A Generic Service to Provide In-network Aggregation for Key-value Streams** [[paper]](https://doi.org/10.1145/3575693.3575708) 🏆 *Distinguished Paper*
+
+**HPCA 2023**
+
+- **DIMM-Link: Enabling Efficient Inter-DIMM Communication for Near-Memory Processing** [[paper]](https://doi.org/10.1109/HPCA56546.2023.10071005) 🏆 *Best Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
