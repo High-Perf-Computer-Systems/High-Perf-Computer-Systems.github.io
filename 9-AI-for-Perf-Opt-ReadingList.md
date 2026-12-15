@@ -11,7 +11,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 1 | [λ-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://doi.org/10.1145/3709652) | SIGMOD 2025 | 78 |  |
 | 2 | [LLM-R2: A Large Language Model Enhanced Rule-based Rewrite System for Boosting Query Efficiency](https://www.vldb.org/pvldb/vol18/p53-yuan.pdf) | VLDB 2025 | 96 |  |
 | 3 | [KernelBench: Can LLMs Write Efficient GPU Kernels?](https://arxiv.org/abs/2502.10517) | ICML 2025 | 386 |  |
-| 4 | [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) | ICLR 2025 | 1681 |  |
+| 4 | [PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization](https://arxiv.org/abs/2607.19653) | arXiv 2026 | – |  |
 | 5 | [PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction](https://doi.org/10.1109/ISCA66397.2026.00126) | ISCA 2026 | 9 |  |
 | 6 | [PF-LLM: Large Language Model Hinted Hardware Prefetching](https://doi.org/10.1145/3779212.3790202) | ASPLOS 2026 | 6 | Best Paper |
 | 7 | [AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html) | MLSys 2026 | 40 |  |
@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [SmoothE: Differentiable E-Graph Extraction](https://doi.org/10.1145/3669940.3707262) | ASPLOS 2025 | 32 | Best Paper |
 | 10 | [KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta](https://doi.org/10.1109/ISCA66397.2026.00063) | ISCA 2026 | 51 |  |
 
-**Classic background.** Foundational papers to know before reading this section, oldest first.
+**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also listed as influential papers in the [course README](README.md).
 
 - [Resource Management with Deep Reinforcement Learning (DeepRM)](https://doi.org/10.1145/3005745.3005750) [HotNets 2016]
 - [Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017]
@@ -31,6 +31,7 @@ The ten papers selected for student presentations in this section. Citation coun
 - [Bao: Making Learned Query Optimization Practical](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021]
 - [Competition-Level Code Generation with AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022]
 - [Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022]
+- [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] §
 
 <a name="readme-index"></a>
 
@@ -54,7 +55,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## How this list is organized
 
-**Scope.** LLMs and agents that generate or optimize code and kernels, ML-based compilers and autotuning, learned cost and performance models, learned database components (query optimization, knob tuning, learned indexes), ML-driven resource management, and ML for hardware design. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Foundational pre-2025 papers are listed under Classic background above.
+**Scope.** LLMs and agents that generate or optimize code and kernels, ML-based compilers and autotuning, learned cost and performance models, learned database components (query optimization, knob tuning, learned indexes), ML-driven resource management, and ML for hardware design. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Foundational papers are listed under Classic background above.
 
 **Sub-topics.** Every paper has exactly one:
 

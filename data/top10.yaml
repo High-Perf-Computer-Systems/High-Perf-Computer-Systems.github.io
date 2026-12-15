@@ -11,12 +11,12 @@ influential:
   venue: TOCS 1991
   link: https://doi.org/10.1145/103727.103729
   gs: 1497
-  short: Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors (MCS lock)
+  short: MCS lock
 - title: Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms
   venue: PODC 1996
   link: https://doi.org/10.1145/248052.248106
   gs: 969
-  short: Non-Blocking and Blocking Concurrent Queue Algorithms (Michael-Scott queue)
+  short: Michael-Scott queue
 - title: Scheduling Multithreaded Computations by Work Stealing
   venue: JACM 1999
   link: https://doi.org/10.1145/324133.324234
@@ -50,7 +50,7 @@ influential:
   venue: SOSP 2013
   link: https://doi.org/10.1145/2517349.2522739
   gs: 624
-  short: A Lightweight Infrastructure for Graph Analytics (Galois)
+  short: Galois
 - title: Scalable GPU Graph Traversal
   venue: PPoPP 2012
   link: https://doi.org/10.1145/2145816.2145832
@@ -101,6 +101,11 @@ influential:
   venue: MICRO 2021
   link: https://doi.org/10.1145/3466752.3480070
   gs: 436
+- title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
+  venue: ICLR 2025
+  link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
+  gs: 1681
+  short: OpenHands
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -185,7 +190,7 @@ sections:
     link: https://www.usenix.org/conference/osdi26/presentation/chen-luofan
     award: Best Paper
     gs: 3
-    short: Efficient Data Pipelines for LLM Pre-Training (Teaching the Old Dog New Tricks)
+    short: Teaching the Old Dog New Tricks
   - title: 'GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores'
     venue: SC 2025
     link: https://doi.org/10.1145/3712285.3759861
@@ -507,10 +512,9 @@ sections:
     venue: ICML 2025
     link: https://arxiv.org/abs/2502.10517
     gs: 386
-  - title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
-    venue: ICLR 2025
-    link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
-    gs: 1681
+  - title: 'PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization'
+    venue: arXiv 2026
+    link: https://arxiv.org/abs/2607.19653
   - title: 'PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction'
     venue: ISCA 2026
     link: https://doi.org/10.1109/ISCA66397.2026.00126

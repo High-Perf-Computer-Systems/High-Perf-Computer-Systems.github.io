@@ -68,7 +68,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## How this list is organized
 
-**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024, capped at the **250 highest-ranked** papers. Foundational pre-2025 papers are listed under Classic background above.
+**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024, capped at the **250 highest-ranked** papers. Foundational papers are listed under Classic background above.
 
 **Sub-topics.** Every paper has exactly one:
 

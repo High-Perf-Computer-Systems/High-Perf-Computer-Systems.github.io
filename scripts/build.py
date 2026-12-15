@@ -186,9 +186,9 @@ def render(sec):
         L += [f"    - [{n}](#{anchor(n)}) ({len(bysub[n])})" for gg, n, _ in subs if gg == g]
     scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}, plus best-paper winners from {START - 2}–{START - 1}"
     if ranked and cap:
-        scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational pre-2025 papers are listed under Classic background above."
+        scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational papers are listed under Classic background above."
     elif ranked:
-        scope_line += ". Foundational pre-2025 papers are listed under Classic background above."
+        scope_line += ". Foundational papers are listed under Classic background above."
     else:
         scope_line += ". Older influential papers appear only in the top-10 table above."
     L += ["", "## How this list is organized", "", scope_line, "",
