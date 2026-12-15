@@ -13,8 +13,8 @@ The ten papers selected for student presentations in this section. Citation coun
 |---:|---|---|---:|---|
 | 1 | [LEANN: A Low-Storage Overhead Vector Index](https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html) | MLSys 2026 | 0 | Best Research Paper |
 | 2 | [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://doi.org/10.1145/3654970) | SIGMOD 2024 | 321 |  |
-| 3 | [SPFresh: Incremental In-Place Update for Billion-Scale Vector Search](https://doi.org/10.1145/3600006.3613166) | SOSP 2023 | 218 |  |
-| 4 | [VBASE: Unifying Online Vector Similarity Search and Relational Queries via Relaxed Monotonicity](https://www.usenix.org/conference/osdi23/presentation/zhang-qianxi) | OSDI 2023 | 196 |  |
+| 3 | [High-Throughput, Cost-Effective Billion-Scale Vector Search with a Single GPU](https://doi.org/10.1145/3769799) | SIGMOD 2026 | – |  |
+| 4 | [Harmonizing Efficiency and Accuracy in Filtered Vector Search](https://www.vldb.org/pvldb/vol19/p2059-chen.pdf) | VLDB 2026 | – |  |
 | 5 | [ParlayANN: Scalable and Deterministic Parallel Graph-Based Approximate Nearest Neighbor Search Algorithms](https://arxiv.org/pdf/2305.04359.pdf) | PPoPP 2024 | 137 |  |
 | 6 | [Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD](https://www.usenix.org/conference/osdi25/presentation/guo) | OSDI 2025 | 85 |  |
 | 7 | [NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in On-SSD Graph-Based Vector Search](https://www.vldb.org/pvldb/vol20/p481-song.pdf) | VLDB 2027 | 1 |  |
