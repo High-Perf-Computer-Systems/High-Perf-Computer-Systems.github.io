@@ -134,6 +134,10 @@ influential:
   venue: SOSP 2023
   link: https://doi.org/10.1145/3600006.3613165
   gs: 10972
+- title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
+  venue: NeurIPS 2022
+  link: https://arxiv.org/abs/2205.14135
+  s2: 6273
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'

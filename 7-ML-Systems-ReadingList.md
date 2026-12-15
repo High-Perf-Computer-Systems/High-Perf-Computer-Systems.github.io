@@ -37,10 +37,10 @@ The ten papers selected for student presentations in this section. Citation coun
 - [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021] · 613 citations
 - [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668) [ICLR 2021] · 2,724 citations (Semantic Scholar)
 - [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021] · 1,577 citations (Semantic Scholar)
+- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar) §
 - [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) [JMLR 2022] · 5,729 citations (Semantic Scholar)
 - [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339) [NeurIPS 2022] · 1,541 citations (Semantic Scholar)
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 1,204 citations (Semantic Scholar)
-- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar)
 - [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) [SOSP 2023] · 10,972 citations §
 
 <a name="readme-index"></a>
