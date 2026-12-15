@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency](https://doi.org/10.1109/HPCA61900.2025.00102) | HPCA 2025 | 471 | Best Paper |
 | 10 | [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](https://openreview.net/forum?id=RXPofAsL8F) | MLSys 2025 | 513 | Outstanding Paper |
 
-**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also in section 0, Influential Papers, of the [course README](README.md).
+**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also listed as influential papers in the [course README](README.md).
 
 - [Large Scale Distributed Deep Networks (DistBelief)](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012]
 - [Scaling Distributed Machine Learning with the Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014]

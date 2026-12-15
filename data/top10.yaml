@@ -1,5 +1,5 @@
 # Hand-curated lists (not changed by scripts/update.py).
-# influential: section 0 of the README. sections: ten suggested papers per section, in display order.
+# influential: foundational papers, shown in the README under the sections listed in data/classics.yaml. sections: ten suggested papers per section, in display order.
 # short: name shown in the README table (defaults to the text before the colon).
 
 influential:

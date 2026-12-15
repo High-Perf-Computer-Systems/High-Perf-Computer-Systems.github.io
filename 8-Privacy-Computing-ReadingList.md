@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [LÆGIS: Pinpointing and Addressing Performance Overheads of GPU-Based Confidential Computing](https://doi.org/10.1109/ISCA66397.2026.00046) | ISCA 2026 | 2 |  |
 | 10 | [Scalable Zero-knowledge Proof Made Easy](https://chenxuhao.github.io/docs/hpca-2027.pdf) | HPCA 2027 | – |  |
 
-**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption](https://doi.org/10.1145/3466752.3480070) [MICRO 2021].
+**Classic background** (also listed as influential papers in the [course README](README.md)): [F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption](https://doi.org/10.1145/3466752.3480070) [MICRO 2021].
 
 <a name="readme-index"></a>
 

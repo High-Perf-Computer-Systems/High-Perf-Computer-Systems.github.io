@@ -30,7 +30,7 @@ Check `data/candidates.md` for weak matches worth adding by hand.
 |---|---|---|
 | `config.yaml` | venues, sections, sub-topics, keywords, instructor rules, ranking | no |
 | `data/papers/<year>.yaml` | every listed paper: venue, link, sections, citation counts | yes (adds papers, refreshes `s2`) |
-| `data/top10.yaml` | section 0 (Influential Papers) and each section's ten suggested papers | no |
+| `data/top10.yaml` | the influential papers (shown per section via `data/classics.yaml`) and each section's ten suggested papers | no |
 | `data/classics.yaml` | each section's Classic background | no |
 | `data/awards.yaml` | best-paper and similar awards | no |
 | `data/reviewed.txt` | titles already judged, so they are not judged again | yes |
