@@ -11,7 +11,7 @@ from_influential:
   4: ['PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs', 'Ligra: A Lightweight Graph Processing Framework for Shared Memory', A Lightweight Infrastructure for Graph Analytics, Scalable GPU Graph Traversal, Direction-Optimizing Breadth-First Search]
   5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node']
   6: [Benchmarking GPUs to Tune Dense Linear Algebra, Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
-  7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library']
+  7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library', Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)]
   8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
   9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
 extra:

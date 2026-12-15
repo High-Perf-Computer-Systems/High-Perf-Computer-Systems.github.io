@@ -8,7 +8,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 | # | Paper | Venue | Citations | Award |
 |---:|---|---|---:|---|
-| 1 | [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) | SOSP 2023 | 10972 |  |
+| 1 | [FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) | MLSys 2026 | 108 |  |
 | 2 | [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](https://openreview.net/forum?id=1FfmStySS1) | MLSys 2025 | 363 |  |
 | 3 | [Efficient Streaming Language Models with Attention Sinks (StreamingLLM)](https://arxiv.org/abs/2309.17453) | ICLR 2024 | 3168 |  |
 | 4 | [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978) | MLSys 2024 | 2300 | Best Paper |
@@ -41,6 +41,7 @@ The ten papers selected for student presentations in this section. Citation coun
 - [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339) [NeurIPS 2022] · 1,541 citations (Semantic Scholar)
 - [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 1,204 citations (Semantic Scholar)
 - [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar)
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) [SOSP 2023] · 10,972 citations §
 
 <a name="readme-index"></a>
 
@@ -332,8 +333,8 @@ _ML compilers, operator fusion, attention/GEMM kernel frameworks, compute-commun
 
 1. ⭐ **FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving** [MLSys 2025] [[paper]](https://openreview.net/forum?id=RXPofAsL8F) · 526 citations 🏆 *Outstanding Paper*
 1. ⭐ **ExecuTorch - A Unified PyTorch Solution to Run ML Models On-Device** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html) · 16 citations 🏆 *Best Industry Paper*
+1. ⭐ **FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) · 108 citations
 1. **Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F₂** [ASPLOS 2026] [[search]](https://scholar.google.com/scholar?q=%22Linear%20Layouts%3A%20Robust%20Code%20Generation%20of%20Efficient%20Tensor%20Computation%20Using%20F%E2%82%82%22) · 26 citations 🏆 *Best Paper Honorable Mention*
-1. **FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) · 108 citations
 1. **Mirage: A Multi-Level Superoptimizer for Tensor Programs** [OSDI 2025] [[paper]](https://www.usenix.org/conference/osdi25/presentation/wu-mengdi) · 100 citations <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
 1. **RedFuser: An Automatic Operator Fusion Framework for Cascaded Reductions on AI Accelerators** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790209) · 2 citations 🏆 *Best Paper Honorable Mention* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **ParallelKittens: Systematic and Practical Simplification of Multi-GPU AI Kernels** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ff997469ac66cf893c4183efeb22212a-Abstract-Conference.html) · 28 citations

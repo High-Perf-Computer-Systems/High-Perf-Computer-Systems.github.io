@@ -130,6 +130,10 @@ influential:
 - title: Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA
   venue: PPoPP 2008
   link: https://doi.org/10.1145/1345206.1345220
+- title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
+  venue: SOSP 2023
+  link: https://doi.org/10.1145/3600006.3613165
+  gs: 10972
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -431,10 +435,10 @@ sections:
     award: Best Paper
     gs: 49
   7:
-  - title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
-    venue: SOSP 2023
-    link: https://doi.org/10.1145/3600006.3613165
-    gs: 10972
+  - title: 'FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html
+    gs: 108
   - title: 'QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving'
     venue: MLSys 2025
     link: https://openreview.net/forum?id=1FfmStySS1
