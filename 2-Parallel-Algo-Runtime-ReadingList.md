@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms](https://doi.org/10.1145/3712285.3759886) | SC 2025 | 18 | Best Student Paper |
 | 10 | [UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees](https://doi.org/10.1145/3774934.3786431) | PPoPP 2026 | 2 | Best Paper Nominee |
 
-**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Scheduling Multithreaded Computations by Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999]; [The Implementation of the Cilk-5 Multithreaded Language](https://doi.org/10.1145/277652.277725) [PLDI 1998]; [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://doi.org/10.1109/SC41405.2020.00024) [SC 2020]; [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Scheduling Multithreaded Computations by Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999] · 1,977 citations; [The Implementation of the Cilk-5 Multithreaded Language](https://doi.org/10.1145/277652.277725) [PLDI 1998] · 1,526 citations; [MapReduce: Simplified Data Processing on Large Clusters](https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters) [OSDI 2004] · 27,055 citations (Semantic Scholar).
 
 <a name="readme-index"></a>
 

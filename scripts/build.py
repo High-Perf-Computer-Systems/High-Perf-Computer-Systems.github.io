@@ -126,14 +126,20 @@ def top_block(sec):
     by_title = {d["title"]: d for d in influential}
     cl = [by_title[t] for t in (classics_cfg["from_influential"].get(sec) or [])]
     ex = (classics_cfg.get("extra") or {}).get(sec) or []
+    name = short if sec in (classics_cfg.get("short_names") or []) else (lambda d: d["title"])
+
+    def cites(d):
+        if d.get("gs") is not None:
+            return f" · {d['gs']:,} citations"
+        return f" · {d['s2']:,} citations (Semantic Scholar)" if d.get("s2") is not None else ""
     if not ex:
-        out += ["", "**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): " +
-                "; ".join(f"[{d['title']}]({d['link']}) [{d['venue']}]" for d in cl) + ".", ""]
+        out += ["", "**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): " +
+                "; ".join(f"[{name(d)}]({d['link']}) [{d['venue']}]{cites(d)}" for d in cl) + ".", ""]
     else:
-        out += ["", "**Classic background.** Foundational papers to know before reading this section, oldest first." +
-                (" Papers marked § are also in section 0, Influential Papers, of the [course README](README.md)." if cl else ""), ""]
+        out += ["", "**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked." +
+                (" Papers marked § are also listed as influential papers in the [course README](README.md)." if cl else ""), ""]
         allc = sorted([dict(d, s0=True) for d in cl] + ex, key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1)))
-        out += [f"- [{d['title']}]({d['link']}) [{d['venue']}]{' §' if d.get('s0') else ''}" for d in allc] + [""]
+        out += [f"- [{name(d)}]({d['link']}) [{d['venue']}]{cites(d)}{' §' if d.get('s0') else ''}" for d in allc] + [""]
     return out
 
 
@@ -184,11 +190,12 @@ def render(sec):
     for g in groups:
         L.append(f"  - [{g}](#{anchor(g)}) ({sum(len(bysub[n]) for gg, n, _ in subs if gg == g)})")
         L += [f"    - [{n}](#{anchor(n)}) ({len(bysub[n])})" for gg, n, _ in subs if gg == g]
-    scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}, plus best-paper winners from {START - 2}–{START - 1}"
+    scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}" + (
+        f", plus best-paper winners from {START - 2}–{START - 1}" if any(p["year"] < START for p in rows) else "")
     if ranked and cap:
-        scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational pre-2025 papers are listed under Classic background above."
+        scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational papers are listed under Classic background above."
     elif ranked:
-        scope_line += ". Foundational pre-2025 papers are listed under Classic background above."
+        scope_line += ". Foundational papers are listed under Classic background above."
     else:
         scope_line += ". Older influential papers appear only in the top-10 table above."
     L += ["", "## How this list is organized", "", scope_line, "",
@@ -302,14 +309,17 @@ def early_note(sec):
 
 
 def render_readme(counts):
-    T = ["| # | Section | Suggested papers | Reading list |", "|---:|---|---|---|"]
-    cell0 = "<br>".join(f"{i}. [{short(d)}]({d['link']}) ({d['venue']})" for i, d in enumerate(influential, 1))
-    T.append(f"| 0 | **Influential Papers** | {cell0} | Foundational papers (2021 and earlier); background for all sections |")
+    T = ["| # | Section | Suggested Paper Reading | Influential Papers and More Papers |", "|---:|---|---|---|"]
+    by_title = {d["title"]: d for d in influential}
     for s in range(1, 10):
         name, fname = (SECTIONS[s]["name"], SECTIONS[s]["file"]) if s in SECTIONS else (MIRROR["name"], MIRROR["file"])
         cell = "<br>".join(f"{i}. [{short(d)}]({d.get('link') or scholar(d['title'])}) ({d['venue']}{', ' + d['award'] if d.get('award') else ''})"
-                           for i, d in enumerate(top[s], 1))
-        T.append(f"| {s} | **{name}** | {cell} | [{fname}]({fname})<br>{counts.get(s)} papers, 2025–2027{early_note(s)} |")
+                           for i, d in enumerate(sorted(top[s], key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1))), 1))
+        infl = [by_title[t] for t in (classics_cfg["from_influential"].get(s) or [])]
+        infl_cell = ("**Influential:**<br>" + "<br>".join(f"• [{short(d)}]({d['link']}) ({d['venue']})" for d in infl) + "<br><br>"
+                     if infl else "")
+        T.append(f"| {s} | **{name}** | {cell} | {infl_cell}**More papers:** [{fname}]({fname})<br>"
+                 f"{counts.get(s)} papers, 2025–2027{early_note(s)} |")
     path = ROOT / "README.md"
     rd = path.read_text()
     rd = re.sub(r"<!-- BEGIN SECTIONS -->.*?<!-- END SECTIONS -->",

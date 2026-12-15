@@ -1,5 +1,5 @@
 # Hand-curated lists (not changed by scripts/update.py).
-# influential: section 0 of the README. sections: ten suggested papers per section, in display order.
+# influential: foundational papers, shown in the README under the sections listed in data/classics.yaml. sections: ten suggested papers per section, in display order.
 # short: name shown in the README table (defaults to the text before the colon).
 
 influential:
@@ -11,24 +11,27 @@ influential:
   venue: TOCS 1991
   link: https://doi.org/10.1145/103727.103729
   gs: 1497
-  short: Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors (MCS lock)
+  short: MCS lock
 - title: Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms
   venue: PODC 1996
   link: https://doi.org/10.1145/248052.248106
   gs: 969
-  short: Non-Blocking and Blocking Concurrent Queue Algorithms (Michael-Scott queue)
+  short: Michael-Scott queue
 - title: Scheduling Multithreaded Computations by Work Stealing
   venue: JACM 1999
   link: https://doi.org/10.1145/324133.324234
   gs: 1977
+  short: Work Stealing
 - title: The Implementation of the Cilk-5 Multithreaded Language
   venue: PLDI 1998
   link: https://doi.org/10.1145/277652.277725
   gs: 1526
+  short: Cilk-5
 - title: Dark Silicon and the End of Multicore Scaling
   venue: ISCA 2011
   link: https://doi.org/10.1145/2000064.2000108
   gs: 2261
+  short: Dark Silicon
 - title: Benchmarking GPUs to Tune Dense Linear Algebra
   venue: SC 2008
   link: https://doi.org/10.1109/SC.2008.5214359
@@ -50,18 +53,15 @@ influential:
   venue: SOSP 2013
   link: https://doi.org/10.1145/2517349.2522739
   gs: 624
-  short: A Lightweight Infrastructure for Graph Analytics (Galois)
+  short: Galois
 - title: Scalable GPU Graph Traversal
   venue: PPoPP 2012
   link: https://doi.org/10.1145/2145816.2145832
   gs: 609
-- title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
-  venue: PPoPP 2016
-  link: https://doi.org/10.1145/2851141.2851145
-  short: Gunrock
 - title: Direction-Optimizing Breadth-First Search
   venue: SC 2012
   link: https://doi.org/10.1109/SC.2012.50
+  s2: 607
 - title: Billion-Scale Similarity Search with GPUs
   venue: IEEE TBD 2019
   link: https://arxiv.org/abs/1702.08734
@@ -91,16 +91,53 @@ influential:
   gs: 2403
 - title: 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models'
   venue: SC 2020
-  link: https://doi.org/10.1109/SC41405.2020.00024
+  link: https://arxiv.org/abs/1910.02054
   gs: 2348
-- title: 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning'
-  venue: SC 2021
-  link: https://doi.org/10.1145/3458817.3476205
-  gs: 613
 - title: 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption'
   venue: MICRO 2021
   link: https://doi.org/10.1145/3466752.3480070
   gs: 436
+- title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
+  venue: ICLR 2025
+  link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
+  gs: 1681
+  short: OpenHands
+- title: 'MapReduce: Simplified Data Processing on Large Clusters'
+  venue: OSDI 2004
+  link: https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters
+  s2: 27055
+- title: 'Gazelle: A Low Latency Framework for Secure Neural Network Inference'
+  venue: USENIX Security 2018
+  link: https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar
+  s2: 1213
+- title: 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture'
+  venue: ISCA 2021
+  link: https://doi.org/10.1109/ISCA52012.2021.00040
+  s2: 123
+- title: The Case for Learned Index Structures
+  venue: SIGMOD 2018
+  link: https://doi.org/10.1145/3183713.3196909
+  s2: 1371
+- title: Competition-Level Code Generation with AlphaCode
+  venue: Science 2022
+  link: https://doi.org/10.1126/science.abq1158
+  short: AlphaCode
+  s2: 2806
+- title: 'PyTorch: An Imperative Style, High-Performance Deep Learning Library'
+  venue: NeurIPS 2019
+  link: https://arxiv.org/abs/1912.01703
+  s2: 59544
+- title: Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA
+  venue: PPoPP 2008
+  link: https://doi.org/10.1145/1345206.1345220
+- title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
+  venue: SOSP 2023
+  link: https://doi.org/10.1145/3600006.3613165
+  gs: 10972
+- title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
+  venue: NeurIPS 2022
+  link: https://arxiv.org/abs/2205.14135
+  s2: 6273
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -185,7 +222,7 @@ sections:
     link: https://www.usenix.org/conference/osdi26/presentation/chen-luofan
     award: Best Paper
     gs: 3
-    short: Efficient Data Pipelines for LLM Pre-Training (Teaching the Old Dog New Tricks)
+    short: Teaching the Old Dog New Tricks
   - title: 'GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores'
     venue: SC 2025
     link: https://doi.org/10.1145/3712285.3759861
@@ -286,11 +323,9 @@ sections:
     venue: VLDB 2025
     link: https://arxiv.org/abs/2405.03488
     gs: 14
-  - title: 'UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees'
-    venue: PPoPP 2026
-    link: https://doi.org/10.1145/3774934.3786431
-    award: Best Paper Nominee
-    gs: 2
+  - title: Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs
+    venue: SIGMOD 2027
+    link: https://arxiv.org/abs/2605.15173
   - title: 'CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM'
     venue: ASPLOS 2026
     link: https://doi.org/10.1145/3779212.3790142
@@ -404,10 +439,10 @@ sections:
     award: Best Paper
     gs: 49
   7:
-  - title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
-    venue: SOSP 2023
-    link: https://doi.org/10.1145/3600006.3613165
-    gs: 10972
+  - title: 'FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling'
+    venue: MLSys 2026
+    link: https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html
+    gs: 108
   - title: 'QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving'
     venue: MLSys 2025
     link: https://openreview.net/forum?id=1FfmStySS1
@@ -507,10 +542,9 @@ sections:
     venue: ICML 2025
     link: https://arxiv.org/abs/2502.10517
     gs: 386
-  - title: 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents'
-    venue: ICLR 2025
-    link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
-    gs: 1681
+  - title: 'PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization'
+    venue: arXiv 2026
+    link: https://arxiv.org/abs/2607.19653
   - title: 'PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction'
     venue: ISCA 2026
     link: https://doi.org/10.1109/ISCA66397.2026.00126

@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [How to Copy Memory? Coordinated Asynchronous Copy as a First-Class OS Service](https://doi.org/10.1145/3731569.3764800) | SOSP 2025 | 12 | Best Paper |
 | 10 | [CounterPoint: Using Hardware Event Counters to Refute and Refine Microarchitectural Assumptions](https://doi.org/10.1145/3779212.3790145) | ASPLOS 2026 | 2 | Best Paper |
 
-**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Dark Silicon and the End of Multicore Scaling](https://doi.org/10.1145/2000064.2000108) [ISCA 2011]; [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008]; [Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU](https://doi.org/10.1145/1815961.1816021) [ISCA 2010].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Dark Silicon and the End of Multicore Scaling](https://doi.org/10.1145/2000064.2000108) [ISCA 2011] · 2,261 citations; [Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA](https://doi.org/10.1145/1345206.1345220) [PPoPP 2008]; [Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU](https://doi.org/10.1145/1815961.1816021) [ISCA 2010] · 866 citations.
 
 <a name="readme-index"></a>
 

@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA) | SC 2026 | 1 | Best Paper Finalist |
 | 10 | [ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores](https://doi.org/10.1145/3627535.3638476) | PPoPP 2024 | 49 | Best Paper |
 
-**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009]; [Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008] · 989 citations; [Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009] · 1,012 citations; [Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007] · 887 citations.
 
 <a name="readme-index"></a>
 

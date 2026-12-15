@@ -22,7 +22,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [VADER: Filtered Vector Search with Declarative Recall](https://www.vldb.org/pvldb/vol20/p927-chatzakis.pdf) | VLDB 2027 | 1 |  |
 | 10 | [All-in-One Graph-Based Indexing for Hybrid Search on GPUs](https://arxiv.org/abs/2511.00855) | SIGMOD 2027 | 8 |  |
 
-**Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Billion-Scale Similarity Search with GPUs](https://arxiv.org/abs/1702.08734) [IEEE TBD 2019]; [Milvus: A Purpose-Built Vector Data Management System](https://doi.org/10.1145/3448016.3457550) [SIGMOD 2021]; [DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node](https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf) [NeurIPS 2019].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Billion-Scale Similarity Search with GPUs](https://arxiv.org/abs/1702.08734) [IEEE TBD 2019] · 6,829 citations; [Milvus: A Purpose-Built Vector Data Management System](https://doi.org/10.1145/3448016.3457550) [SIGMOD 2021] · 736 citations; [DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node](https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf) [NeurIPS 2019] · 556 citations.
 
 <!-- BEGIN INDEX -->
 

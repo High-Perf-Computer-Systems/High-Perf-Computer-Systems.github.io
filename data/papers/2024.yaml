@@ -92,14 +92,6 @@
   url: https://doi.org/10.1145/3617232.3624848
   s2: 15
 
-- title: Implementation Strategies for Views over Property Graphs
-  venue: SIGMOD
-  year: 2024
-  sections:
-    4: Graph Databases & Query Processing
-  url: https://doi.org/10.1145/3654949
-  s2: 16
-
 - title: 'PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory'
   venue: SIGMOD
   year: 2024

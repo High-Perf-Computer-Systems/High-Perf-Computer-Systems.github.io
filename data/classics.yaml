@@ -1,97 +1,138 @@
 # Classic background per section: titles picked from data/top10.yaml `influential`,
 # plus section-specific extras (rendered as a list, oldest first).
+# short_names: sections whose Classic background shows short names instead of full titles.
+
+short_names: [4]
 
 from_influential:
   1: [Wait-Free Synchronization, Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors, 'Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms']
-  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language, 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning']
-  3: [Dark Silicon and the End of Multicore Scaling, Benchmarking GPUs to Tune Dense Linear Algebra, 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU']
-  4: ['PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs', 'Ligra: A Lightweight Graph Processing Framework for Shared Memory', A Lightweight Infrastructure for Graph Analytics, Scalable GPU Graph Traversal, 'Gunrock: A High-Performance Graph Processing Library on the GPU', Direction-Optimizing Breadth-First Search]
+  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language, 'MapReduce: Simplified Data Processing on Large Clusters']
+  3: [Dark Silicon and the End of Multicore Scaling, Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA, 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU']
+  4: ['PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs', 'Ligra: A Lightweight Graph Processing Framework for Shared Memory', A Lightweight Infrastructure for Graph Analytics, Scalable GPU Graph Traversal, Direction-Optimizing Breadth-First Search]
   5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node']
-  6: [Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
-  7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning']
-  8: ['F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption']
-  9: []
+  6: [Benchmarking GPUs to Tune Dense Linear Algebra, Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
+  7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library', Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM), 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness']
+  8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
+  9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
 extra:
+  4:
+  - title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
+    venue: PPoPP 2016
+    link: https://doi.org/10.1145/2851141.2851145
+    short: Gunrock
+    s2: 616
   7:
   - title: Large Scale Distributed Deep Networks (DistBelief)
     venue: NeurIPS 2012
     link: https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html
+    s2: 4383
   - title: Scaling Distributed Machine Learning with the Parameter Server
     venue: OSDI 2014
     link: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu
+    s2: 2064
   - title: 'TensorFlow: A System for Large-Scale Machine Learning'
     venue: OSDI 2016
     link: https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi
+    s2: 19676
   - title: 'Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding'
     venue: ICLR 2016
     link: https://arxiv.org/abs/1510.00149
+    s2: 11005
   - title: 'EIE: Efficient Inference Engine on Compressed Deep Neural Network'
     venue: ISCA 2016
     link: https://doi.org/10.1109/ISCA.2016.30
+    s2: 2675
   - title: 'Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks'
     venue: ISCA 2016
     link: https://doi.org/10.1109/ISCA.2016.40
+    s2: 1724
   - title: In-Datacenter Performance Analysis of a Tensor Processing Unit
     venue: ISCA 2017
     link: https://doi.org/10.1145/3079856.3080246
+    s2: 5705
   - title: Mixed Precision Training
     venue: ICLR 2018
     link: https://arxiv.org/abs/1710.03740
+    s2: 2831
   - title: 'Ray: A Distributed Framework for Emerging AI Applications'
     venue: OSDI 2018
     link: https://www.usenix.org/conference/osdi18/presentation/moritz
-  - title: 'PyTorch: An Imperative Style, High-Performance Deep Learning Library'
-    venue: NeurIPS 2019
-    link: https://arxiv.org/abs/1912.01703
+    s2: 1914
+  - title: 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning'
+    venue: SC 2021
+    link: https://doi.org/10.1145/3458817.3476205
+    gs: 613
   - title: 'GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism'
     venue: NeurIPS 2019
     link: https://arxiv.org/abs/1811.06965
+    s2: 2452
   - title: 'GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding'
     venue: ICLR 2021
     link: https://arxiv.org/abs/2006.16668
+    s2: 2724
   - title: Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM
     venue: SC 2021
     link: https://doi.org/10.1145/3458817.3476209
+    s2: 1577
   - title: 'Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity'
     venue: JMLR 2022
     link: https://arxiv.org/abs/2101.03961
+    s2: 5729
   - title: 'LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale'
     venue: NeurIPS 2022
     link: https://arxiv.org/abs/2208.07339
+    s2: 1541
   - title: 'Orca: A Distributed Serving System for Transformer-Based Generative Models'
     venue: OSDI 2022
     link: https://www.usenix.org/conference/osdi22/presentation/yu
-  - title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
-    venue: NeurIPS 2022
-    link: https://arxiv.org/abs/2205.14135
+    s2: 1204
   9:
   - title: Evaluating Large Language Models Trained on Code (Codex)
     venue: arXiv 2021
     link: https://arxiv.org/abs/2107.03374
-  - title: Competition-Level Code Generation with AlphaCode
-    venue: Science 2022
-    link: https://doi.org/10.1126/science.abq1158
+    s2: 13422
   - title: Resource Management with Deep Reinforcement Learning (DeepRM)
     venue: HotNets 2016
     link: https://doi.org/10.1145/3005745.3005750
-  - title: The Case for Learned Index Structures
-    venue: SIGMOD 2018
-    link: https://doi.org/10.1145/3183713.3196909
+    s2: 1546
   - title: Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)
     venue: Nature 2022
     link: https://doi.org/10.1038/s41586-022-05172-4
+    s2: 820
   - title: Learning Scheduling Algorithms for Data Processing Clusters (Decima)
     venue: SIGCOMM 2019
     link: https://doi.org/10.1145/3341302.3342080
+    s2: 930
   - title: A Graph Placement Methodology for Fast Chip Design
     venue: Nature 2021
     link: https://doi.org/10.1038/s41586-021-03544-w
+    s2: 898
   - title: Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)
     venue: SIGMOD 2017
     link: https://doi.org/10.1145/3035918.3064029
+    s2: 756
   - title: 'Neo: A Learned Query Optimizer'
     venue: VLDB 2019
     link: https://doi.org/10.14778/3342263.3342644
+    s2: 587
   - title: 'Bao: Making Learned Query Optimization Practical'
     venue: SIGMOD 2021
     link: https://doi.org/10.1145/3448016.3452838
+    s2: 397
+  8:
+  - title: 'CHET: An Optimizing Compiler for Fully-Homomorphic Neural-Network Inferencing'
+    venue: PLDI 2019
+    link: https://doi.org/10.1145/3314221.3314628
+    s2: 319
+  - title: 'HEAX: An Architecture for Computing on Encrypted Data'
+    venue: ASPLOS 2020
+    link: https://doi.org/10.1145/3373376.3378523
+    s2: 307
+  - title: Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-centric Optimization with GPUs
+    venue: TCHES 2021
+    link: https://doi.org/10.46586/tches.v2021.i4.114-148
+    s2: 247
+  - title: 'CraterLake: A Hardware Accelerator for Efficient Unbounded Computation on Encrypted Data'
+    venue: ISCA 2022
+    link: https://doi.org/10.1145/3470496.3527393
+    s2: 304

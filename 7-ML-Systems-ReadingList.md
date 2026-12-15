@@ -8,7 +8,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 | # | Paper | Venue | Citations | Award |
 |---:|---|---|---:|---|
-| 1 | [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) | SOSP 2023 | 10972 |  |
+| 1 | [FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) | MLSys 2026 | 108 |  |
 | 2 | [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](https://openreview.net/forum?id=1FfmStySS1) | MLSys 2025 | 363 |  |
 | 3 | [Efficient Streaming Language Models with Attention Sinks (StreamingLLM)](https://arxiv.org/abs/2309.17453) | ICLR 2024 | 3168 |  |
 | 4 | [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978) | MLSys 2024 | 2300 | Best Paper |
@@ -19,28 +19,29 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency](https://doi.org/10.1109/HPCA61900.2025.00102) | HPCA 2025 | 471 | Best Paper |
 | 10 | [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](https://openreview.net/forum?id=RXPofAsL8F) | MLSys 2025 | 513 | Outstanding Paper |
 
-**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also in section 0, Influential Papers, of the [course README](README.md).
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [Large Scale Distributed Deep Networks (DistBelief)](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012]
-- [Scaling Distributed Machine Learning with the Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014]
-- [TensorFlow: A System for Large-Scale Machine Learning](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016]
-- [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](https://arxiv.org/abs/1510.00149) [ICLR 2016]
-- [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016]
-- [Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016]
-- [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://doi.org/10.1145/3079856.3080246) [ISCA 2017]
-- [TVM: An Automated End-to-End Optimizing Compiler for Deep Learning](https://www.usenix.org/conference/osdi18/presentation/chen) [OSDI 2018] §
-- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018]
-- [Ray: A Distributed Framework for Emerging AI Applications](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018]
-- [PyTorch: An Imperative Style, High-Performance Deep Learning Library](https://arxiv.org/abs/1912.01703) [NeurIPS 2019]
-- [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](https://arxiv.org/abs/1811.06965) [NeurIPS 2019]
-- [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://doi.org/10.1109/SC41405.2020.00024) [SC 2020] §
-- [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021] §
-- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668) [ICLR 2021]
-- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021]
-- [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) [JMLR 2022]
-- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339) [NeurIPS 2022]
-- [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022]
-- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022]
+- [Large Scale Distributed Deep Networks (DistBelief)](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012] · 4,383 citations (Semantic Scholar)
+- [Scaling Distributed Machine Learning with the Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014] · 2,064 citations (Semantic Scholar)
+- [TensorFlow: A System for Large-Scale Machine Learning](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016] · 19,676 citations (Semantic Scholar)
+- [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](https://arxiv.org/abs/1510.00149) [ICLR 2016] · 11,005 citations (Semantic Scholar)
+- [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016] · 2,675 citations (Semantic Scholar)
+- [Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016] · 1,724 citations (Semantic Scholar)
+- [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://doi.org/10.1145/3079856.3080246) [ISCA 2017] · 5,705 citations (Semantic Scholar)
+- [TVM: An Automated End-to-End Optimizing Compiler for Deep Learning](https://www.usenix.org/conference/osdi18/presentation/chen) [OSDI 2018] · 2,403 citations §
+- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018] · 2,831 citations (Semantic Scholar)
+- [Ray: A Distributed Framework for Emerging AI Applications](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018] · 1,914 citations (Semantic Scholar)
+- [PyTorch: An Imperative Style, High-Performance Deep Learning Library](https://arxiv.org/abs/1912.01703) [NeurIPS 2019] · 59,544 citations (Semantic Scholar) §
+- [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](https://arxiv.org/abs/1811.06965) [NeurIPS 2019] · 2,452 citations (Semantic Scholar)
+- [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://arxiv.org/abs/1910.02054) [SC 2020] · 2,348 citations §
+- [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021] · 613 citations
+- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668) [ICLR 2021] · 2,724 citations (Semantic Scholar)
+- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021] · 1,577 citations (Semantic Scholar)
+- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar) §
+- [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) [JMLR 2022] · 5,729 citations (Semantic Scholar)
+- [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339) [NeurIPS 2022] · 1,541 citations (Semantic Scholar)
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 1,204 citations (Semantic Scholar)
+- [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) [SOSP 2023] · 10,972 citations §
 
 <a name="readme-index"></a>
 
@@ -68,7 +69,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## How this list is organized
 
-**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024, capped at the **250 highest-ranked** papers. Foundational pre-2025 papers are listed under Classic background above.
+**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024, capped at the **250 highest-ranked** papers. Foundational papers are listed under Classic background above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -332,8 +333,8 @@ _ML compilers, operator fusion, attention/GEMM kernel frameworks, compute-commun
 
 1. ⭐ **FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving** [MLSys 2025] [[paper]](https://openreview.net/forum?id=RXPofAsL8F) · 526 citations 🏆 *Outstanding Paper*
 1. ⭐ **ExecuTorch - A Unified PyTorch Solution to Run ML Models On-Device** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/236f915dd02af4f11927f67330b21d4b-Abstract-Conference.html) · 16 citations 🏆 *Best Industry Paper*
+1. ⭐ **FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) · 108 citations
 1. **Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F₂** [ASPLOS 2026] [[search]](https://scholar.google.com/scholar?q=%22Linear%20Layouts%3A%20Robust%20Code%20Generation%20of%20Efficient%20Tensor%20Computation%20Using%20F%E2%82%82%22) · 26 citations 🏆 *Best Paper Honorable Mention*
-1. **FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html) · 108 citations
 1. **Mirage: A Multi-Level Superoptimizer for Tensor Programs** [OSDI 2025] [[paper]](https://www.usenix.org/conference/osdi25/presentation/wu-mengdi) · 100 citations <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
 1. **RedFuser: An Automatic Operator Fusion Framework for Cascaded Reductions on AI Accelerators** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790209) · 2 citations 🏆 *Best Paper Honorable Mention* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **ParallelKittens: Systematic and Practical Simplification of Multi-GPU AI Kernels** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/ff997469ac66cf893c4183efeb22212a-Abstract-Conference.html) · 28 citations
