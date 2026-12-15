@@ -13,8 +13,8 @@ The ten papers selected for student presentations in this section. Citation coun
 |---:|---|---|---:|---|
 | 1 | [LEANN: A Low-Storage Overhead Vector Index](https://proceedings.mlsys.org/paper_files/paper/2026/hash/e27ea0cd50b798ff8942caf9203f0992-Abstract-Conference.html) | MLSys 2026 | 0 | Best Research Paper |
 | 2 | [RaBitQ: Quantizing High-Dimensional Vectors with a Theoretical Error Bound for Approximate Nearest Neighbor Search](https://doi.org/10.1145/3654970) | SIGMOD 2024 | 321 |  |
-| 3 | [High-Throughput, Cost-Effective Billion-Scale Vector Search with a Single GPU](https://doi.org/10.1145/3769799) | SIGMOD 2026 | – |  |
-| 4 | [Harmonizing Efficiency and Accuracy in Filtered Vector Search](https://www.vldb.org/pvldb/vol19/p2059-chen.pdf) | VLDB 2026 | – |  |
+| 3 | [High-Throughput, Cost-Effective Billion-Scale Vector Search with a Single GPU](https://doi.org/10.1145/3769799) | SIGMOD 2026 | 17 |  |
+| 4 | [Harmonizing Efficiency and Accuracy in Filtered Vector Search](https://www.vldb.org/pvldb/vol19/p2059-chen.pdf) | VLDB 2026 | 0 |  |
 | 5 | [ParlayANN: Scalable and Deterministic Parallel Graph-Based Approximate Nearest Neighbor Search Algorithms](https://arxiv.org/pdf/2305.04359.pdf) | PPoPP 2024 | 137 |  |
 | 6 | [Achieving Low-Latency Graph-Based Vector Search via Aligning Best-First Search Algorithm with SSD](https://www.usenix.org/conference/osdi25/presentation/guo) | OSDI 2025 | 85 |  |
 | 7 | [NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in On-SSD Graph-Based Vector Search](https://www.vldb.org/pvldb/vol20/p481-song.pdf) | VLDB 2027 | 1 |  |
@@ -22,7 +22,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [VADER: Filtered Vector Search with Declarative Recall](https://www.vldb.org/pvldb/vol20/p927-chatzakis.pdf) | VLDB 2027 | 1 |  |
 | 10 | [All-in-One Graph-Based Indexing for Hybrid Search on GPUs](https://arxiv.org/abs/2511.00855) | SIGMOD 2027 | 8 |  |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Faiss](https://arxiv.org/abs/1702.08734) [IEEE TBD 2019] · 6,829 citations; [Milvus](https://doi.org/10.1145/3448016.3457550) [SIGMOD 2021] · 736 citations; [DiskANN](https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf) [NeurIPS 2019] · 556 citations; [HNSW](https://arxiv.org/abs/1603.09320) [TPAMI 2018] · 3,142 citations (Semantic Scholar); [Product Quantization](https://doi.org/10.1109/TPAMI.2010.57) [TPAMI 2011] · 4,092 citations (Semantic Scholar).
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Faiss](https://arxiv.org/abs/1702.08734) [IEEE TBD 2019] · 6,829 citations; [Milvus](https://doi.org/10.1145/3448016.3457550) [SIGMOD 2021] · 736 citations; [DiskANN](https://proceedings.neurips.cc/paper_files/paper/2019/file/09853c7fb1d3f8ee67a61b6bf4a7f8e6-Paper.pdf) [NeurIPS 2019] · 556 citations; [HNSW](https://arxiv.org/abs/1603.09320) [TPAMI 2018] · 4,894 citations; [Product Quantization](https://doi.org/10.1109/TPAMI.2010.57) [TPAMI 2011] · 5,990 citations.
 
 <!-- BEGIN INDEX -->
 

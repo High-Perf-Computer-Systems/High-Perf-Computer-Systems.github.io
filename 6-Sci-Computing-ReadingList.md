@@ -12,14 +12,14 @@ The ten papers selected for student presentations in this section. Citation coun
 | 2 | [Global Attention with Linear Complexity for Exascale Generative Data Assimilation in Earth System Prediction](https://arxiv.org/abs/2604.16590) | SC 2026 | 5 | Gordon Bell Prize for Climate Modelling |
 | 3 | [Sensor Placement for Tsunami Early Warning via Large-Scale Bayesian Optimal Experimental Design](https://arxiv.org/abs/2604.08812) | SC 2026 | 3 | Best Paper |
 | 4 | [Do We Need Tensor Cores for Stencil Computations?](https://arxiv.org/abs/2603.00477) | SC 2026 | 3 | Best Student Paper |
-| 5 | [Trojan Horse: Aggregate-and-Batch for Scaling Up Sparse Direct Solvers on GPU Clusters](https://doi.org/10.1145/3774934.3786442) | PPoPP 2026 | – | Best Paper Nominee |
+| 5 | [Trojan Horse: Aggregate-and-Batch for Scaling Up Sparse Direct Solvers on GPU Clusters](https://doi.org/10.1145/3774934.3786442) | PPoPP 2026 | 2 | Best Paper Nominee |
 | 6 | [Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e) | SC 2026 | 0 | Best Paper Finalist |
 | 7 | [FSZ: Breaking the Prediction-Throughput Trade-off in GPU Lossy Compression](https://arxiv.org/abs/2607.15413) | SC 2026 | 0 | Best Paper Finalist |
 | 8 | [LLM.265: Video Codecs are Secretly Tensor Codecs](https://doi.org/10.1145/3725843.3756078) | MICRO 2025 | 20 | Best Paper |
 | 9 | [Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA) | SC 2026 | 1 | Best Paper Finalist |
 | 10 | [ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores](https://doi.org/10.1145/3627535.3638476) | PPoPP 2024 | 49 | Best Paper |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008] · 989 citations; [SpMV on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009] · 1,012 citations; [SpMV on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007] · 887 citations; [Anatomy of High-Performance GEMM](https://doi.org/10.1145/1356052.1356053) [TOMS 2008] · 888 citations (Semantic Scholar); [FFTW3](https://doi.org/10.1109/JPROC.2004.840301) [Proc. IEEE 2005] · 5,397 citations (Semantic Scholar).
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008] · 989 citations; [SpMV on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009] · 1,012 citations; [SpMV on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007] · 887 citations; [Anatomy of High-Performance GEMM](https://doi.org/10.1145/1356052.1356053) [TOMS 2008] · 1,224 citations; [FFTW3](https://doi.org/10.1109/JPROC.2004.840301) [Proc. IEEE 2005] · 7,507 citations.
 
 <a name="readme-index"></a>
 

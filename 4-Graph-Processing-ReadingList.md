@@ -14,7 +14,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 4 | [GraphRTX: Lighting the Way to Scalable Graph Analytics](https://doi.org/10.1145/3802070) | SIGMOD 2026 | 0 |  |
 | 5 | [BerryBees: Breadth First Search by Bit-Tensor-Cores](https://doi.org/10.1145/3710848.3710859) | PPoPP 2025 | 20 | Distinguished Paper |
 | 6 | [Accurate and Fast Approximate Graph Pattern Mining at Scale (ScaleGPM)](https://arxiv.org/abs/2405.03488) | VLDB 2025 | 14 |  |
-| 7 | [Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs](https://arxiv.org/abs/2605.15173) | SIGMOD 2027 | – |  |
+| 7 | [Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs](https://arxiv.org/abs/2605.15173) | SIGMOD 2027 | 1 |  |
 | 8 | [CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM](https://doi.org/10.1145/3779212.3790142) | ASPLOS 2026 | 1 |  |
 | 9 | [Pluto: High-Performance, Memory-Efficient Distributed Graph Analytics through Advanced Mirroring](https://www.usenix.org/conference/osdi26/presentation/wu-ying-wei) | OSDI 2026 | 0 |  |
 | 10 | [Efficient GPU-Centric Evolving Graph Processing at Scale](https://www.usenix.org/conference/osdi26/presentation/zhang-yunmo) | OSDI 2026 | 0 |  |
@@ -23,10 +23,10 @@ The ten papers selected for student presentations in this section. Citation coun
 
 - [PowerGraph](https://www.usenix.org/conference/osdi12/technical-sessions/presentation/gonzalez) [OSDI 2012] · 2,056 citations §
 - [Scalable GPU Graph Traversal](https://doi.org/10.1145/2145816.2145832) [PPoPP 2012] · 609 citations §
-- [Direction-Optimizing Breadth-First Search](https://doi.org/10.1109/SC.2012.50) [SC 2012] · 607 citations (Semantic Scholar) §
+- [Direction-Optimizing Breadth-First Search](https://doi.org/10.1109/SC.2012.50) [SC 2012] · 918 citations §
 - [Ligra](https://doi.org/10.1145/2442516.2442530) [PPoPP 2013] · 1,077 citations §
 - [Galois](https://doi.org/10.1145/2517349.2522739) [SOSP 2013] · 624 citations §
-- [Gunrock](https://doi.org/10.1145/2851141.2851145) [PPoPP 2016] · 616 citations (Semantic Scholar)
+- [Gunrock](https://doi.org/10.1145/2851141.2851145) [PPoPP 2016] · 824 citations
 
 <a name="readme-index"></a>
 

@@ -21,15 +21,15 @@ The ten papers selected for student presentations in this section. Citation coun
 
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [Path ORAM](https://doi.org/10.1145/2508859.2516660) [CCS 2013] · 1,188 citations (Semantic Scholar) §
-- [SCONE](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov) [OSDI 2016] §
-- [Gazelle](https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar) [USENIX Security 2018] · 1,213 citations (Semantic Scholar) §
-- [CHET](https://doi.org/10.1145/3314221.3314628) [PLDI 2019] · 319 citations (Semantic Scholar)
-- [HEAX](https://doi.org/10.1145/3373376.3378523) [ASPLOS 2020] · 307 citations (Semantic Scholar)
+- [Path ORAM](https://doi.org/10.1145/2508859.2516660) [CCS 2013] · 1,583 citations §
+- [SCONE](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov) [OSDI 2016] · 1,318 citations §
+- [Gazelle](https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar) [USENIX Security 2018] · 1,663 citations §
+- [CHET](https://doi.org/10.1145/3314221.3314628) [PLDI 2019] · 445 citations
+- [HEAX](https://doi.org/10.1145/3373376.3378523) [ASPLOS 2020] · 435 citations
 - [F1](https://doi.org/10.1145/3466752.3480070) [MICRO 2021] · 436 citations §
-- [PipeZK](https://doi.org/10.1109/ISCA52012.2021.00040) [ISCA 2021] · 123 citations (Semantic Scholar) §
-- [100x Faster Bootstrapping](https://doi.org/10.46586/tches.v2021.i4.114-148) [TCHES 2021] · 247 citations (Semantic Scholar)
-- [CraterLake](https://doi.org/10.1145/3470496.3527393) [ISCA 2022] · 304 citations (Semantic Scholar)
+- [PipeZK](https://doi.org/10.1109/ISCA52012.2021.00040) [ISCA 2021] · 166 citations §
+- [100x Faster Bootstrapping](https://doi.org/10.46586/tches.v2021.i4.114-148) [TCHES 2021] · 346 citations
+- [CraterLake](https://doi.org/10.1145/3470496.3527393) [ISCA 2022] · 402 citations
 
 <a name="readme-index"></a>
 

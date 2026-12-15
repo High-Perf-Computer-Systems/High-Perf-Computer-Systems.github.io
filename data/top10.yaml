@@ -61,7 +61,7 @@ influential:
 - title: Direction-Optimizing Breadth-First Search
   venue: SC 2012
   link: https://doi.org/10.1109/SC.2012.50
-  s2: 607
+  gs: 918
 - title: Billion-Scale Similarity Search with GPUs
   venue: IEEE TBD 2019
   link: https://arxiv.org/abs/1702.08734
@@ -105,32 +105,32 @@ influential:
 - title: 'MapReduce: Simplified Data Processing on Large Clusters'
   venue: OSDI 2004
   link: https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters
-  s2: 27055
+  gs: 14354
 - title: 'Gazelle: A Low Latency Framework for Secure Neural Network Inference'
   venue: USENIX Security 2018
   link: https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar
-  s2: 1213
+  gs: 1663
 - title: 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture'
   venue: ISCA 2021
   link: https://doi.org/10.1109/ISCA52012.2021.00040
-  s2: 123
+  gs: 166
 - title: The Case for Learned Index Structures
   venue: SIGMOD 2018
   link: https://doi.org/10.1145/3183713.3196909
-  s2: 1371
+  gs: 1914
 - title: Competition-Level Code Generation with AlphaCode
   venue: Science 2022
   link: https://doi.org/10.1126/science.abq1158
   short: AlphaCode
-  s2: 2806
+  gs: 3125
 - title: 'PyTorch: An Imperative Style, High-Performance Deep Learning Library'
   venue: NeurIPS 2019
   link: https://arxiv.org/abs/1912.01703
-  s2: 59544
+  gs: 84012
 - title: Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA
   venue: PPoPP 2008
   link: https://doi.org/10.1145/1345206.1345220
-  s2: 1030
+  gs: 1326
 - title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
   venue: SOSP 2023
   link: https://doi.org/10.1145/3600006.3613165
@@ -138,76 +138,77 @@ influential:
 - title: 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness'
   venue: NeurIPS 2022
   link: https://arxiv.org/abs/2205.14135
-  s2: 6273
+  gs: 7670
 - title: 'Transactional Memory: Architectural Support for Lock-Free Data Structures'
   venue: ISCA 1993
   link: https://doi.org/10.1145/165123.165164
   short: Transactional Memory
-  s2: 2625
+  gs: 3474
 - title: In Search of an Understandable Consensus Algorithm (Raft)
   venue: USENIX ATC 2014
   link: https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro
   short: Raft
-  s2: 2999
+  gs: 5151
 - title: 'Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing (Spark)'
   venue: NSDI 2012
   link: https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia
   short: Spark
-  s2: 4974
+  gs: 6917
 - title: A Bridging Model for Parallel Computation (BSP)
   venue: CACM 1990
   link: https://doi.org/10.1145/79173.79181
   short: BSP
-  s2: 4333
+  gs: 5723
 - title: 'Roofline: An Insightful Visual Performance Model for Multicore Architectures'
   venue: CACM 2009
   link: https://doi.org/10.1145/1498765.1498785
   short: Roofline
-  s2: 1709
+  gs: 4565
 - title: 'Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines'
   venue: PLDI 2013
   link: https://doi.org/10.1145/2491956.2462176
   short: Halide
-  s2: 1545
+  gs: 2168
 - title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs (HNSW)
   venue: TPAMI 2018
   link: https://arxiv.org/abs/1603.09320
   short: HNSW
-  s2: 3142
+  gs: 4894
 - title: Product Quantization for Nearest Neighbor Search
   venue: TPAMI 2011
   link: https://doi.org/10.1109/TPAMI.2010.57
   short: Product Quantization
-  s2: 4092
+  gs: 5990
 - title: Anatomy of High-Performance Matrix Multiplication
   venue: TOMS 2008
   link: https://doi.org/10.1145/1356052.1356053
   short: Anatomy of High-Performance GEMM
-  s2: 888
+  gs: 1224
 - title: The Design and Implementation of FFTW3
   venue: Proc. IEEE 2005
   link: https://doi.org/10.1109/JPROC.2004.840301
   short: FFTW3
-  s2: 5397
+  gs: 7507
 - title: 'Path ORAM: An Extremely Simple Oblivious RAM Protocol'
   venue: CCS 2013
   link: https://doi.org/10.1145/2508859.2516660
   short: Path ORAM
-  s2: 1188
+  gs: 1583
 - title: 'SCONE: Secure Linux Containers with Intel SGX'
   venue: OSDI 2016
   link: https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov
   short: SCONE
+  gs: 1318
 - title: Learning to Optimize Tensor Programs (AutoTVM)
   venue: NeurIPS 2018
   link: https://arxiv.org/abs/1805.08166
   short: AutoTVM
-  s2: 548
+  gs: 749
 - title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
   venue: ICLR 2024
   link: https://arxiv.org/abs/2310.06770
   short: SWE-bench
-  s2: 5502
+  gs: 6859
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -234,6 +235,7 @@ sections:
     venue: PLDI 2026
     link: https://doi.org/10.1145/3808290
     award: Distinguished Paper
+    gs: 5
   - title: 'Every Microsecond Matters: Achieving Near Speed-of-Light Latency in GPU Collectives'
     venue: SC 2026
     link: https://arxiv.org/abs/2607.16100
@@ -331,6 +333,7 @@ sections:
     venue: SIGMOD 2025
     link: https://doi.org/10.1145/3722212.3724460
     award: Best Industry Paper
+    gs: 60
   - title: 'Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization'
     venue: VLDB 2026
     link: https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf
@@ -396,6 +399,7 @@ sections:
   - title: Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs
     venue: SIGMOD 2027
     link: https://arxiv.org/abs/2605.15173
+    gs: 1
   - title: 'CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM'
     venue: ASPLOS 2026
     link: https://doi.org/10.1145/3779212.3790142
@@ -423,10 +427,12 @@ sections:
     venue: SIGMOD 2026
     link: https://doi.org/10.1145/3769799
     short: GustANN
+    gs: 17
   - title: Harmonizing Efficiency and Accuracy in Filtered Vector Search
     venue: VLDB 2026
     link: https://www.vldb.org/pvldb/vol19/p2059-chen.pdf
     short: BigFANN
+    gs: 0
   - title: 'ParlayANN: Scalable and Deterministic Parallel Graph-Based Approximate Nearest Neighbor Search Algorithms'
     venue: PPoPP 2024
     link: https://arxiv.org/pdf/2305.04359.pdf
@@ -481,6 +487,7 @@ sections:
     link: https://doi.org/10.1145/3774934.3786442
     award: Best Paper Nominee
     short: Trojan Horse (Sparse Direct Solvers on GPU Clusters)
+    gs: 2
   - title: Format-Driven Automatic Pipeline Construction and Load Balancing for SpMM on GPUs
     venue: SC 2026
     link: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e
@@ -615,6 +622,7 @@ sections:
   - title: 'PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization'
     venue: arXiv 2026
     link: https://arxiv.org/abs/2607.19653
+    gs: 12
   - title: 'PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction'
     venue: ISCA 2026
     link: https://doi.org/10.1109/ISCA66397.2026.00126
