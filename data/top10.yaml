@@ -300,12 +300,11 @@ sections:
     link: https://doi.org/10.1145/3712285.3759861
     award: Best Paper Finalist
     gs: 2
-  - title: Provably Fast and Space-Efficient Parallel Biconnectivity
-    venue: PPoPP 2023
-    link: https://doi.org/10.1145/3572848.3577483
-    award: Best Paper
-    gs: 17
-    short: Parallel Biconnectivity (FAST-BCC)
+  - title: 'ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities'
+    venue: PPoPP 2026
+    link: https://doi.org/10.1145/3774934.3786461
+    gs: 0
+    short: ROME
   - title: 'X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms'
     venue: SC 2025
     link: https://doi.org/10.1145/3712285.3759886
@@ -374,11 +373,12 @@ sections:
     award: Best Student Paper Finalist
     gs: 0
     short: DOLPHIN
-  - title: 'ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities'
-    venue: PPoPP 2026
-    link: https://doi.org/10.1145/3774934.3786461
-    gs: 0
-    short: ROME
+  - title: Provably Fast and Space-Efficient Parallel Biconnectivity
+    venue: PPoPP 2023
+    link: https://doi.org/10.1145/3572848.3577483
+    award: Best Paper
+    gs: 17
+    short: Parallel Biconnectivity (FAST-BCC)
   - title: 'ThunderGNN: Unlocking Tensor Cores for Graph Neural Networks'
     venue: VLDB 2026
     link: https://www.vldb.org/pvldb/vol19/p2699-chen.pdf

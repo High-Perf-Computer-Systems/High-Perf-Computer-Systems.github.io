@@ -177,6 +177,7 @@
   year: 2023
   sections:
     2: Parallel Algorithms and Data Structures
+    4: Parallel Graph Algorithms
   url: https://doi.org/10.1145/3572848.3577483
 
 - title: An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits

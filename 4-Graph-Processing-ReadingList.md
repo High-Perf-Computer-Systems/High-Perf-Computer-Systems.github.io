@@ -9,7 +9,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | # | Paper | Venue | Citations | Award |
 |---:|---|---|---:|---|
 | 1 | [DOLPHIN: Scalable Disk–RAM–GPU Pipelined Training for Massive Temporal GNNs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a156/2lkuzlMVRII) | SC 2026 | 0 | Best Student Paper Finalist |
-| 2 | [ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities](https://doi.org/10.1145/3774934.3786461) | PPoPP 2026 | 0 |  |
+| 2 | [Provably Fast and Space-Efficient Parallel Biconnectivity](https://doi.org/10.1145/3572848.3577483) | PPoPP 2023 | 17 | Best Paper |
 | 3 | [ThunderGNN: Unlocking Tensor Cores for Graph Neural Networks](https://www.vldb.org/pvldb/vol19/p2699-chen.pdf) | VLDB 2026 | 0 |  |
 | 4 | [GraphRTX: Lighting the Way to Scalable Graph Analytics](https://doi.org/10.1145/3802070) | SIGMOD 2026 | 0 |  |
 | 5 | [BerryBees: Breadth First Search by Bit-Tensor-Cores](https://doi.org/10.1145/3710848.3710859) | PPoPP 2025 | 20 | Distinguished Paper |
@@ -36,8 +36,8 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Graph Algorithms & Mining](#graph-algorithms--mining) (50)
-    - [Parallel Graph Algorithms](#parallel-graph-algorithms) (20)
+  - [Graph Algorithms & Mining](#graph-algorithms--mining) (51)
+    - [Parallel Graph Algorithms](#parallel-graph-algorithms) (21)
     - [Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) (25)
     - [Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) (5)
   - [Graph Systems](#graph-systems) (39)
@@ -53,7 +53,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## How this list is organized
 
-**Scope.** Graph analytics frameworks, parallel / GPU / distributed graph algorithms, graph pattern mining and subgraph matching, dynamic and streaming graphs, graph databases and query processing, GNN systems, and graph accelerators. Graph-based vector search is in [section 5](5-High-Perf-DataSys.md). Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Graph analytics frameworks, parallel / GPU / distributed graph algorithms, graph pattern mining and subgraph matching, dynamic and streaming graphs, graph databases and query processing, GNN systems, and graph accelerators. Graph-based vector search is in [section 5](5-High-Perf-DataSys.md). Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -77,39 +77,40 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**140** papers from 2025 on.
+**141** papers: 140 from 2025 on, plus 1 award winner from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| OSDI | — | 2 | — | 2 |
-| ASPLOS | 3 | 2 | — | 5 |
-| SIGMOD | 19 | 21 | 7 | 47 |
-| VLDB | 20 | 21 | 3 | 44 |
-| MLSys | — | 1 | — | 1 |
-| ISCA | 2 | 1 | — | 3 |
-| MICRO | 2 | 3 | — | 5 |
-| HPCA | 7 | 2 | — | 9 |
-| SC | 12 | 1 | — | 13 |
-| PPoPP | 4 | 7 | — | 11 |
+| Venue | 2023 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|
+| OSDI | — | — | 2 | — | 2 |
+| ASPLOS | — | 3 | 2 | — | 5 |
+| SIGMOD | — | 19 | 21 | 7 | 47 |
+| VLDB | — | 20 | 21 | 3 | 44 |
+| MLSys | — | — | 1 | — | 1 |
+| ISCA | — | 2 | 1 | — | 3 |
+| MICRO | — | 2 | 3 | — | 5 |
+| HPCA | — | 7 | 2 | — | 9 |
+| SC | — | 12 | 1 | — | 13 |
+| PPoPP | 1 | 4 | 7 | — | 12 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 8 | 10 | 2 | 20 |
-| [Graph Algorithms & Mining: Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) | 10 | 12 | 3 | 25 |
-| [Graph Algorithms & Mining: Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) | 3 | 1 | 1 | 5 |
-| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 10 | 7 | 0 | 17 |
-| [Graph Systems: Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) | 7 | 4 | 0 | 11 |
-| [Graph Systems: Graph Databases & Query Processing](#graph-databases--query-processing) | 7 | 4 | 0 | 11 |
-| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 8 | 8 | 2 | 18 |
-| [GNN Systems: Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) | 6 | 8 | 1 | 15 |
-| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 5 | 6 | 1 | 12 |
-| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 5 | 1 | 0 | 6 |
+| Sub-topic | 2023 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|
+| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 1 | 8 | 10 | 2 | 21 |
+| [Graph Algorithms & Mining: Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) | 0 | 10 | 12 | 3 | 25 |
+| [Graph Algorithms & Mining: Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) | 0 | 3 | 1 | 1 | 5 |
+| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 0 | 10 | 7 | 0 | 17 |
+| [Graph Systems: Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) | 0 | 7 | 4 | 0 | 11 |
+| [Graph Systems: Graph Databases & Query Processing](#graph-databases--query-processing) | 0 | 7 | 4 | 0 | 11 |
+| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 0 | 8 | 8 | 2 | 18 |
+| [GNN Systems: Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) | 0 | 6 | 8 | 1 | 15 |
+| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 0 | 5 | 6 | 1 | 12 |
+| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 0 | 5 | 1 | 0 | 6 |
 
 ### Graph Algorithms & Mining
 
@@ -139,7 +140,7 @@ _Parallel/GPU/multicore shortest paths, matching, connectivity and cohesive-subg
 
 **PPoPP 2026**
 
-- ⭐ **ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities** [[paper]](https://doi.org/10.1145/3774934.3786461)
+- ⭐ **ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities** [[paper]](https://doi.org/10.1145/3774934.3786461) <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
 - **Root-Down Exposure for Maximal Clique Enumeration on GPUs** [[paper]](https://doi.org/10.1145/3774934.3786449)
 
 **SIGMOD 2025**
@@ -161,6 +162,10 @@ _Parallel/GPU/multicore shortest paths, matching, connectivity and cohesive-subg
 
 - ⭐ **BerryBees: Breadth First Search by Bit-Tensor-Cores** [[paper]](https://doi.org/10.1145/3710848.3710859) 🏆 *Distinguished Paper*
 - **Triangle Counting on Tensor Cores** [[paper]](https://doi.org/10.1145/3710848.3710855)
+
+**PPoPP 2023**
+
+- ⭐ **Provably Fast and Space-Efficient Parallel Biconnectivity** [[paper]](https://doi.org/10.1145/3572848.3577483) 🏆 *Best Paper* <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
 
 #### Graph Pattern Mining & Subgraph Matching
 
