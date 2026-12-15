@@ -314,7 +314,7 @@ def render_readme(counts):
     for s in range(1, 10):
         name, fname = (SECTIONS[s]["name"], SECTIONS[s]["file"]) if s in SECTIONS else (MIRROR["name"], MIRROR["file"])
         cell = "<br>".join(f"{i}. [{short(d)}]({d.get('link') or scholar(d['title'])}) ({d['venue']}{', ' + d['award'] if d.get('award') else ''})"
-                           for i, d in enumerate(top[s], 1))
+                           for i, d in enumerate(sorted(top[s], key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1))), 1))
         infl = [by_title[t] for t in (classics_cfg["from_influential"].get(s) or [])]
         infl_cell = ("**Influential:**<br>" + "<br>".join(f"• [{short(d)}]({d['link']}) ({d['venue']})" for d in infl) + "<br><br>"
                      if infl else "")
