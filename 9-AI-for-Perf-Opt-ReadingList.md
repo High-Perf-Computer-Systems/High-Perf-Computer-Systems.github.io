@@ -32,7 +32,7 @@ The ten papers selected for student presentations in this section. Citation coun
 - [Bao](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021] · 397 citations (Semantic Scholar)
 - [AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] · 2,806 citations (Semantic Scholar) §
 - [AlphaTensor](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022] · 820 citations (Semantic Scholar)
-- [AlphaDev](https://doi.org/10.1038/s41586-023-06004-9) [Nature 2023] · 305 citations (Semantic Scholar) §
+- [SWE-bench](https://arxiv.org/abs/2310.06770) [ICLR 2024] · 5,502 citations (Semantic Scholar) §
 - [OpenHands](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] · 1,681 citations §
 
 <a name="readme-index"></a>

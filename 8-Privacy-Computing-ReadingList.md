@@ -22,7 +22,7 @@ The ten papers selected for student presentations in this section. Citation coun
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
 - [Path ORAM](https://doi.org/10.1145/2508859.2516660) [CCS 2013] · 1,188 citations (Semantic Scholar) §
-- [Haven](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/baumann) [OSDI 2014] · 900 citations (Semantic Scholar) §
+- [SCONE](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov) [OSDI 2016] §
 - [Gazelle](https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar) [USENIX Security 2018] · 1,213 citations (Semantic Scholar) §
 - [CHET](https://doi.org/10.1145/3314221.3314628) [PLDI 2019] · 319 citations (Semantic Scholar)
 - [HEAX](https://doi.org/10.1145/3373376.3378523) [ASPLOS 2020] · 307 citations (Semantic Scholar)
