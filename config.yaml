@@ -793,29 +793,29 @@ sections:
       weak: [\blearn(ed|ing)\b, '\bLLMs?\b', '\bagents?\b', tuning, predict, \bAI\b]
       exclude: [\bfuzz, \bverif]
     subtopics:
-    - name: LLM Kernel and Code Generation/Optimization
-      group: Code and Compiler Optimization
-      description: LLMs and agents that generate, optimize or verify GPU/accelerator kernels, parallel code and DB engine code.
-    - name: Tensor-Program Search and Compiler Autotuning
-      group: Code and Compiler Optimization
-      description: Search-, learning- and superoptimization-based tensor program tuning, compiler autotuning and auto-schedulers.
-    - name: Learned Performance and Cost Models
-      group: Code and Compiler Optimization
-      description: ML/analytical-hybrid models predicting CPU, GPU, accelerator and system performance; ML-for-systems generalizability.
     - name: Database Knob and Configuration Tuning
-      group: Learned Data Systems
+      group: AI for Databases
       description: BO/RL/LLM-based knob, configuration and parameter tuning for DBMSs, engines and indexes.
     - name: Learned Query Optimization and Rewriting
-      group: Learned Data Systems
+      group: AI for Databases
       description: Learned cost models, plan steering, LLM query rewriting, index advisors and their evaluation.
     - name: Learned Indexes and Learned Data Structures
-      group: Learned Data Systems
+      group: AI for Databases
       description: Learned indexes, LSM/buffer-management learning and robustness of learned components.
+    - name: LLM Kernel and Code Generation/Optimization
+      group: AI for Code Optimization
+      description: LLMs and agents that generate, optimize or verify GPU/accelerator kernels, parallel code and DB engine code.
+    - name: Tensor-Program Search and Compiler Autotuning
+      group: AI for Code Optimization
+      description: Search-, learning- and superoptimization-based tensor program tuning, compiler autotuning and auto-schedulers.
+    - name: Learned Performance and Cost Models
+      group: AI for Performance Modeling and Tuning
+      description: ML/analytical-hybrid models predicting CPU, GPU, accelerator and system performance; ML-for-systems generalizability.
     - name: ML-Driven Resource Management, Tuning and AIOps Agents
-      group: ML for Systems and Hardware
+      group: AI for Performance Modeling and Tuning
       description: RL/ML for cloud resource allocation, OS/storage/network tuning, congestion control, consensus adaptation and AI ops agents.
     - name: ML for Architecture and Hardware Design
-      group: ML for Systems and Hardware
+      group: AI for Performance Modeling and Tuning
       description: ML-guided prefetching/memory management, LLM/ML hardware design, EDA, PPA prediction and design-space exploration.
     classify:
     - subtopic: ML for Architecture and Hardware Design
