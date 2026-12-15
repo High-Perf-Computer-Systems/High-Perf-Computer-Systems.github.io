@@ -2015,7 +2015,7 @@
   venue: SIGMOD
   year: 2026
   sections:
-    9: Learned Indexes and Learned Data Structures
+    9: Learned Query Optimization and Rewriting
   url: https://doi.org/10.1145/3749183
   gs: 5
   s2: 0
@@ -2041,15 +2041,6 @@
     9: Database Knob and Configuration Tuning
   url: https://doi.org/10.1145/3786704
   s2: 6
-
-- title: 'Understanding and Detecting Query Performance Regression in Practical Index Tuning: [Experiments & Analysis]'
-  venue: SIGMOD
-  year: 2026
-  sections:
-    9: Learned Query Optimization and Rewriting
-  url: https://doi.org/10.1145/3769839
-  gs: 7
-  s2: 3
 
 - title: 'Understanding Robustness Issues of Updatable Learned Indexes: [Experiments & Analysis]'
   venue: SIGMOD
@@ -2162,15 +2153,6 @@
   url: https://www.vldb.org/pvldb/vol19/p1319-zhou.pdf
   gs: 17
   s2: 12
-
-- title: 'DBCooker: A Database Kernel-Specialized Coding Agent Harness'
-  venue: VLDB
-  year: 2026
-  sections:
-    9: LLM Kernel and Code Generation/Optimization
-  url: https://www.vldb.org/pvldb/vol19/p4842-zhou.pdf
-  gs: 1
-  s2: 1
 
 - title: 'Demonstrating GenDB: Instance-Optimized and Customized Query Processing Code Generation via LLM Agents'
   venue: VLDB
@@ -3047,15 +3029,6 @@
   url: https://proceedings.mlsys.org/paper_files/paper/2026/hash/e01c431bbb83153632c0dcfaf8ccda0a-Abstract-Conference.html
   gs: 4
   s2: 5
-
-- title: 'VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation'
-  venue: MLSys
-  year: 2026
-  sections:
-    9: ML for Architecture and Hardware Design
-  url: https://proceedings.mlsys.org/paper_files/paper/2026/hash/cc8c6b9d89f7a898a29f58869b238e46-Abstract-Conference.html
-  gs: 22
-  s2: 23
 
 - title: 'Virtual Machine NUMA Placement at Scale: Learning the Norm, Shielding the Tail'
   venue: MLSys
@@ -4212,13 +4185,6 @@
   url: https://www.computer.org/csdl/proceedings-article/sc/2026/478900a198/2lkuznnZS7e
   gs: 0
 
-- title: 'From Alert Fatigue to Root Cause: Causal Failure Cascade Discovery in HPC System'
-  venue: SC
-  year: 2026
-  sections:
-    9: ML-Driven Resource Management, Tuning and AIOps Agents
-  gs: 0
-
 - title: 'FSZ: Breaking the Prediction-Throughput Trade-off in GPU Lossy Compression'
   venue: SC
   year: 2026
@@ -4681,15 +4647,6 @@
     6: Dense Linear Algebra, Solvers and Mixed Precision
   url: https://doi.org/10.1145/3808333
   s2: 0
-
-- title: 'TreeCoder: Systematic Exploration and Optimisation of Decoding and Constraints for LLM Code Generation'
-  venue: PLDI
-  year: 2026
-  sections:
-    9: LLM Kernel and Code Generation/Optimization
-  url: https://doi.org/10.1145/3808347
-  gs: 9
-  s2: 6
 
 - title: Verification of Recursively Defined Quantum Circuits
   venue: PLDI
