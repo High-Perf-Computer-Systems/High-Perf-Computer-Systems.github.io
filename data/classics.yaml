@@ -1,19 +1,16 @@
 # Classic background per section: titles picked from data/top10.yaml `influential`,
 # plus section-specific extras (rendered as a list, oldest first).
-# short_names: sections whose Classic background shows short names instead of full titles.
-
-short_names: [4]
 
 from_influential:
-  1: [Wait-Free Synchronization, Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors, 'Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms']
-  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language, 'MapReduce: Simplified Data Processing on Large Clusters']
-  3: [Dark Silicon and the End of Multicore Scaling, Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA, 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU']
+  1: [Wait-Free Synchronization, Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors, 'Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms', 'Transactional Memory: Architectural Support for Lock-Free Data Structures', In Search of an Understandable Consensus Algorithm (Raft)]
+  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language, 'MapReduce: Simplified Data Processing on Large Clusters', 'Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing (Spark)', A Bridging Model for Parallel Computation (BSP)]
+  3: [Dark Silicon and the End of Multicore Scaling, Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA, 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU', 'Roofline: An Insightful Visual Performance Model for Multicore Architectures', 'Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines']
   4: ['PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs', 'Ligra: A Lightweight Graph Processing Framework for Shared Memory', A Lightweight Infrastructure for Graph Analytics, Scalable GPU Graph Traversal, Direction-Optimizing Breadth-First Search]
-  5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node']
-  6: [Benchmarking GPUs to Tune Dense Linear Algebra, Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
+  5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node', Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs (HNSW), Product Quantization for Nearest Neighbor Search]
+  6: [Benchmarking GPUs to Tune Dense Linear Algebra, Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms, Anatomy of High-Performance Matrix Multiplication, The Design and Implementation of FFTW3]
   7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library', Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM), 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness']
-  8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
-  9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
+  8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture', 'Path ORAM: An Extremely Simple Oblivious RAM Protocol', Shielding Applications from an Untrusted Cloud with Haven]
+  9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents', Learning to Optimize Tensor Programs (AutoTVM), Faster Sorting Algorithms Discovered Using Deep Reinforcement Learning (AlphaDev)]
 extra:
   4:
   - title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
@@ -29,6 +26,7 @@ extra:
   - title: Scaling Distributed Machine Learning with the Parameter Server
     venue: OSDI 2014
     link: https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu
+    short: Parameter Server
     s2: 2064
   - title: 'TensorFlow: A System for Large-Scale Machine Learning'
     venue: OSDI 2016
@@ -49,6 +47,7 @@ extra:
   - title: In-Datacenter Performance Analysis of a Tensor Processing Unit
     venue: ISCA 2017
     link: https://doi.org/10.1145/3079856.3080246
+    short: TPU
     s2: 5705
   - title: Mixed Precision Training
     venue: ICLR 2018
@@ -73,6 +72,7 @@ extra:
   - title: Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM
     venue: SC 2021
     link: https://doi.org/10.1145/3458817.3476209
+    short: Megatron-LM
     s2: 1577
   - title: 'Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity'
     venue: JMLR 2022
@@ -106,6 +106,7 @@ extra:
   - title: A Graph Placement Methodology for Fast Chip Design
     venue: Nature 2021
     link: https://doi.org/10.1038/s41586-021-03544-w
+    short: AlphaChip
     s2: 898
   - title: Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)
     venue: SIGMOD 2017
@@ -131,6 +132,7 @@ extra:
   - title: Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-centric Optimization with GPUs
     venue: TCHES 2021
     link: https://doi.org/10.46586/tches.v2021.i4.114-148
+    short: 100x Faster Bootstrapping
     s2: 247
   - title: 'CraterLake: A Hardware Accelerator for Efficient Unbounded Computation on Encrypted Data'
     venue: ISCA 2022
