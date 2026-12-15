@@ -1873,15 +1873,6 @@
     2: Hybrid Parallelism Planning and Device Placement
   url: https://www.vldb.org/pvldb/vol18/p2240-bourgeois.pdf
 
-- title: 'Esc: An Early-Stopping Checker for Budget-aware Index Tuning'
-  venue: VLDB
-  year: 2025
-  sections:
-    9: Learned Query Optimization and Rewriting
-  url: https://www.vldb.org/pvldb/vol18/p1278-wu.pdf
-  gs: 9
-  s2: 8
-
 - title: 'Falcon: Advancing Asynchronous BFT Consensus for Lower Latency and Enhanced Throughput'
   venue: VLDB
   year: 2025
@@ -1924,30 +1915,12 @@
     4: Graph Processing Frameworks & Partitioning
   url: https://www.vldb.org/pvldb/vol18/p4255-gan.pdf
 
-- title: 'GRewriter: Practical Query Rewriting with Automatic Rule Set Expansion in GaussDB'
-  venue: VLDB
-  year: 2025
-  sections:
-    9: Learned Query Optimization and Rewriting
-  url: https://www.vldb.org/pvldb/vol18/p4991-jiang.pdf
-  gs: 4
-  s2: 3
-
 - title: 'Heta: Distributed Training of Heterogeneous Graph Neural Networks'
   venue: VLDB
   year: 2025
   sections:
     4: Distributed & Large-Scale GNN Training
   url: https://www.vldb.org/pvldb/vol18/p2790-zhong.pdf
-
-- title: 'Hint-QPT: Hints for Robust Query Performance Tuning'
-  venue: VLDB
-  year: 2025
-  sections:
-    9: Learned Query Optimization and Rewriting
-  url: https://www.vldb.org/pvldb/vol18/p5327-xiu.pdf
-  gs: 7
-  s2: 4
 
 - title: 'HoliPaxos: Towards More Predictable Performance in State Machine Replication'
   venue: VLDB
@@ -2223,15 +2196,6 @@
     2: Parallel Algorithms and Data Structures
     4: Parallel Graph Algorithms
   url: https://www.vldb.org/pvldb/vol18/p3339-fan.pdf
-
-- title: 'AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds'
-  venue: MLSys
-  year: 2025
-  sections:
-    9: ML-Driven Resource Management, Tuning and AIOps Agents
-  url: https://openreview.net/forum?id=3EXBLwGxtq
-  gs: 207
-  s2: 137
 
 - title: 'APOLLO: SGD-like Memory, AdamW-level Performance'
   venue: MLSys
@@ -4250,15 +4214,6 @@
   sections:
     6: Quantum Compilers and Programming
   url: https://doi.org/10.1145/3729269
-
-- title: 'MISAAL: Synthesis-Based Automatic Generation of Efficient and Retargetable Semantics-Driven Optimizations'
-  venue: PLDI
-  year: 2025
-  sections:
-    9: Tensor-Program Search and Compiler Autotuning
-  url: https://doi.org/10.1145/3729301
-  gs: 11
-  s2: 6
 
 - title: 'QVM: Quantum Gate Virtualization Machine'
   venue: PLDI
