@@ -56,10 +56,10 @@ By the end of the course, students should be able to:
 - Machine learning systems
 - High-performance privacy-preserving computing
 
-### Emerging Research Directions
-- AI for performance optimization
-- Automated code generation and performance tuning
-- Performance modeling and feedback-driven optimization
+### AI for Performance Optimization
+- AI for databases
+- AI for code optimization
+- AI for performance modeling and tuning
 
 <!--
 ## Tentative Weekly Schedule
