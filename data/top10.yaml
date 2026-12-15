@@ -408,10 +408,10 @@ sections:
     venue: SOSP 2023
     link: https://doi.org/10.1145/3600006.3613165
     gs: 10972
-  - title: 'GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers'
-    venue: ICLR 2023
-    link: https://arxiv.org/abs/2210.17323
-    gs: 3806
+  - title: 'QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving'
+    venue: MLSys 2025
+    link: https://openreview.net/forum?id=1FfmStySS1
+    gs: 363
   - title: Efficient Streaming Language Models with Attention Sinks (StreamingLLM)
     venue: ICLR 2024
     link: https://arxiv.org/abs/2309.17453
