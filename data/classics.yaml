@@ -76,15 +76,9 @@ extra:
   - title: Evaluating Large Language Models Trained on Code (Codex)
     venue: arXiv 2021
     link: https://arxiv.org/abs/2107.03374
-  - title: Competition-Level Code Generation with AlphaCode
-    venue: Science 2022
-    link: https://doi.org/10.1126/science.abq1158
   - title: Resource Management with Deep Reinforcement Learning (DeepRM)
     venue: HotNets 2016
     link: https://doi.org/10.1145/3005745.3005750
-  - title: The Case for Learned Index Structures
-    venue: SIGMOD 2018
-    link: https://doi.org/10.1145/3183713.3196909
   - title: Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)
     venue: Nature 2022
     link: https://doi.org/10.1038/s41586-022-05172-4

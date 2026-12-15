@@ -31,8 +31,11 @@ def test_top10_and_classics():
     top = load_yaml("top10.yaml")
     assert all(len(v) == 10 for v in top["sections"].values())
     titles = {d["title"] for d in top["influential"]}
-    for s, picks in load_yaml("classics.yaml")["from_influential"].items():
+    classics = load_yaml("classics.yaml")
+    for s, picks in classics["from_influential"].items():
         assert set(picks or []) <= titles, s
+        extra = {d["title"] for d in (classics.get("extra") or {}).get(s) or []}
+        assert not extra & set(picks or []), s  # an influential pick must not repeat as an extra
 
 
 def test_classifier_rules():
