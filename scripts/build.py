@@ -225,7 +225,7 @@ def render(sec):
           f"## Coverage notes (last checked {DATE})", "", *coverage(rows), "", "## Paper list", ""]
     vc = collections.Counter((p["venue"], str(p["year"])) for p in rows)
     k_early = sum(1 for p in rows if p["year"] < START)
-    total = (f"**{len(rows)}** papers: {len(rows) - k_early} from {START} on, plus {k_early} award winners from {START - 2}–{START - 1}."
+    total = (f"**{len(rows)}** papers: {len(rows) - k_early} from {START} on, plus {k_early} award winner{'s' if k_early != 1 else ''} from {START - 2}–{START - 1}."
              if k_early else f"**{len(rows)}** papers from {years[0]} on.")
     L += [total, "", "| Venue | " + " | ".join(years) + " | Total |", "|---" * (len(years) + 2) + "|"]
     for ven in VORDER:
@@ -305,7 +305,7 @@ def render_mirror():
 
 def early_note(sec):
     k = sum(1 for p in members.get(sec, []) if p["year"] < START)
-    return f"<br>(incl. {k} award winners from {START - 2}–{START - 1})" if k else ""
+    return f"<br>(incl. {k} award winner{'s' if k != 1 else ''} from {START - 2}–{START - 1})" if k else ""
 
 
 def render_readme(counts):

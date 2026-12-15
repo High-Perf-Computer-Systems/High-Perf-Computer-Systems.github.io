@@ -11,7 +11,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 1 | [λ-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://doi.org/10.1145/3709652) | SIGMOD 2025 | 78 |  |
 | 2 | [LLM-R2: A Large Language Model Enhanced Rule-based Rewrite System for Boosting Query Efficiency](https://www.vldb.org/pvldb/vol18/p53-yuan.pdf) | VLDB 2025 | 96 |  |
 | 3 | [KernelBench: Can LLMs Write Efficient GPU Kernels?](https://arxiv.org/abs/2502.10517) | ICML 2025 | 386 |  |
-| 4 | [PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization](https://arxiv.org/abs/2607.19653) | arXiv 2026 | – |  |
+| 4 | [PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization](https://arxiv.org/abs/2607.19653) | arXiv 2026 | 12 |  |
 | 5 | [PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction](https://doi.org/10.1109/ISCA66397.2026.00126) | ISCA 2026 | 9 |  |
 | 6 | [PF-LLM: Large Language Model Hinted Hardware Prefetching](https://doi.org/10.1145/3779212.3790202) | ASPLOS 2026 | 6 | Best Paper |
 | 7 | [AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html) | MLSys 2026 | 40 |  |
@@ -21,18 +21,18 @@ The ten papers selected for student presentations in this section. Citation coun
 
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [DeepRM](https://doi.org/10.1145/3005745.3005750) [HotNets 2016] · 1,546 citations (Semantic Scholar)
-- [OtterTune](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017] · 756 citations (Semantic Scholar)
-- [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018] · 1,371 citations (Semantic Scholar) §
-- [AutoTVM](https://arxiv.org/abs/1805.08166) [NeurIPS 2018] · 548 citations (Semantic Scholar) §
-- [Decima](https://doi.org/10.1145/3341302.3342080) [SIGCOMM 2019] · 930 citations (Semantic Scholar)
-- [Neo](https://doi.org/10.14778/3342263.3342644) [VLDB 2019] · 587 citations (Semantic Scholar)
-- [Codex](https://arxiv.org/abs/2107.03374) [arXiv 2021] · 13,422 citations (Semantic Scholar)
-- [AlphaChip](https://doi.org/10.1038/s41586-021-03544-w) [Nature 2021] · 898 citations (Semantic Scholar)
-- [Bao](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021] · 397 citations (Semantic Scholar)
-- [AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] · 2,806 citations (Semantic Scholar) §
-- [AlphaTensor](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022] · 820 citations (Semantic Scholar)
-- [SWE-bench](https://arxiv.org/abs/2310.06770) [ICLR 2024] · 5,502 citations (Semantic Scholar) §
+- [DeepRM](https://doi.org/10.1145/3005745.3005750) [HotNets 2016] · 2,391 citations
+- [OtterTune](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017] · 1,042 citations
+- [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018] · 1,914 citations §
+- [AutoTVM](https://arxiv.org/abs/1805.08166) [NeurIPS 2018] · 749 citations §
+- [Decima](https://doi.org/10.1145/3341302.3342080) [SIGCOMM 2019] · 1,311 citations
+- [Neo](https://doi.org/10.14778/3342263.3342644) [VLDB 2019] · 837 citations
+- [Codex](https://arxiv.org/abs/2107.03374) [arXiv 2021] · 13,618 citations
+- [AlphaChip](https://doi.org/10.1038/s41586-021-03544-w) [Nature 2021] · 1,235 citations
+- [Bao](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021] · 623 citations
+- [AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] · 3,125 citations §
+- [AlphaTensor](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022] · 1,326 citations
+- [SWE-bench](https://arxiv.org/abs/2310.06770) [ICLR 2024] · 6,859 citations §
 - [OpenHands](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] · 1,681 citations §
 
 <a name="readme-index"></a>

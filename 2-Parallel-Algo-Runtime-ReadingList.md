@@ -15,11 +15,11 @@ The ten papers selected for student presentations in this section. Citation coun
 | 5 | [Rethinking Thread Scheduling under Oversubscription: A User-Space Framework for Coordinating Multi-runtime and Multi-process Workloads](https://doi.org/10.1145/3774934.3786451) | PPoPP 2026 | 2 | Best Paper Nominee |
 | 6 | [Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training](https://www.usenix.org/conference/osdi26/presentation/chen-luofan) | OSDI 2026 | 3 | Best Paper |
 | 7 | [GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores](https://doi.org/10.1145/3712285.3759861) | SC 2025 | 2 | Best Paper Finalist |
-| 8 | [Provably Fast and Space-Efficient Parallel Biconnectivity](https://doi.org/10.1145/3572848.3577483) | PPoPP 2023 | 17 | Best Paper |
+| 8 | [ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities](https://doi.org/10.1145/3774934.3786461) | PPoPP 2026 | 0 |  |
 | 9 | [X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms](https://doi.org/10.1145/3712285.3759886) | SC 2025 | 18 | Best Student Paper |
 | 10 | [UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees](https://doi.org/10.1145/3774934.3786431) | PPoPP 2026 | 2 | Best Paper Nominee |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999] · 1,977 citations; [Cilk-5](https://doi.org/10.1145/277652.277725) [PLDI 1998] · 1,526 citations; [MapReduce](https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters) [OSDI 2004] · 27,055 citations (Semantic Scholar); [Spark](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia) [NSDI 2012] · 4,974 citations (Semantic Scholar); [BSP](https://doi.org/10.1145/79173.79181) [CACM 1990] · 4,333 citations (Semantic Scholar).
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999] · 1,977 citations; [Cilk-5](https://doi.org/10.1145/277652.277725) [PLDI 1998] · 1,526 citations; [MapReduce](https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters) [OSDI 2004] · 14,354 citations; [Spark](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia) [NSDI 2012] · 6,917 citations; [BSP](https://doi.org/10.1145/79173.79181) [CACM 1990] · 5,723 citations.
 
 <a name="readme-index"></a>
 
@@ -42,9 +42,9 @@ The ten papers selected for student presentations in this section. Citation coun
     - [Cold Starts and Function Runtimes](#cold-starts-and-function-runtimes) (8)
     - [Serverless Resource Management and Workflows](#serverless-resource-management-and-workflows) (7)
     - [Serverless GPU, LLM and Stateful Computing](#serverless-gpu-llm-and-stateful-computing) (9)
-  - [Parallel Algorithms and Task Runtimes](#parallel-algorithms-and-task-runtimes) (32)
+  - [Parallel Algorithms and Task Runtimes](#parallel-algorithms-and-task-runtimes) (33)
     - [Work Stealing and Task-Based Runtimes](#work-stealing-and-task-based-runtimes) (9)
-    - [Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) (15)
+    - [Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) (16)
     - [Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) (8)
 
 ## How this list is organized
@@ -83,7 +83,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**150** papers: 146 from 2025 on, plus 4 award winners from 2023–2024.
+**151** papers: 147 from 2025 on, plus 4 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
@@ -98,7 +98,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | MICRO | — | — | 2 | 1 | — | 3 |
 | HPCA | — | — | 2 | 4 | — | 6 |
 | SC | — | — | 10 | — | — | 10 |
-| PPoPP | 1 | — | 5 | 7 | — | 13 |
+| PPoPP | 1 | — | 5 | 8 | — | 14 |
 | PLDI | — | — | 2 | 2 | — | 4 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
@@ -114,7 +114,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | [Serverless Runtimes: Serverless Resource Management and Workflows](#serverless-resource-management-and-workflows) | 0 | 0 | 4 | 3 | 0 | 7 |
 | [Serverless Runtimes: Serverless GPU, LLM and Stateful Computing](#serverless-gpu-llm-and-stateful-computing) | 0 | 0 | 5 | 4 | 0 | 9 |
 | [Parallel Algorithms and Task Runtimes: Work Stealing and Task-Based Runtimes](#work-stealing-and-task-based-runtimes) | 0 | 0 | 6 | 3 | 0 | 9 |
-| [Parallel Algorithms and Task Runtimes: Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) | 1 | 0 | 5 | 9 | 0 | 15 |
+| [Parallel Algorithms and Task Runtimes: Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) | 1 | 0 | 5 | 10 | 0 | 16 |
 | [Parallel Algorithms and Task Runtimes: Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) | 1 | 0 | 6 | 1 | 0 | 8 |
 
 ### Distributed Training Parallelism
@@ -598,6 +598,7 @@ _Parallel algorithms and data structures: sorting, trees, matching, joins, parsi
 
 - **Parallel Dynamic Spatial Indexes** [[paper]](https://doi.org/10.1145/3774934.3786412)
 - **ParDiff: Efficiently Parallelizing Reverse-Mode Automatic Differentiation with Direct Indexing** [[paper]](https://doi.org/10.1145/3774934.3786418)
+- ⭐ **ROME: Maximizing GPU Efficiency for All-Pairs Shortest Path via Taming Fine-Grained Irregularities** [[paper]](https://doi.org/10.1145/3774934.3786461) <sub>Also in: [4. High-Performance Graph Processing](4-Graph-Processing-ReadingList.md)</sub>
 - ⭐ **UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees** [[paper]](https://doi.org/10.1145/3774934.3786431) 🏆 *Best Paper Nominee* <sub>Also in: [4. High-Performance Graph Processing](4-Graph-Processing-ReadingList.md)</sub>
 
 **SIGMOD 2025**
@@ -616,7 +617,7 @@ _Parallel algorithms and data structures: sorting, trees, matching, joins, parsi
 
 **PPoPP 2023**
 
-- ⭐ **Provably Fast and Space-Efficient Parallel Biconnectivity** [[paper]](https://doi.org/10.1145/3572848.3577483) 🏆 *Best Paper*
+- ⭐ **Provably Fast and Space-Efficient Parallel Biconnectivity** [[paper]](https://doi.org/10.1145/3572848.3577483) 🏆 *Best Paper* <sub>Also in: [4. High-Performance Graph Processing](4-Graph-Processing-ReadingList.md)</sub>
 
 #### Parallel Execution Models and Deterministic Runtimes
 

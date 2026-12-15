@@ -21,26 +21,26 @@ The ten papers selected for student presentations in this section. Citation coun
 
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [DistBelief](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012] · 4,383 citations (Semantic Scholar)
+- [DistBelief](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012] · 6,000 citations
 - [Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014] · 2,064 citations (Semantic Scholar)
-- [TensorFlow](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016] · 19,676 citations (Semantic Scholar)
-- [Deep Compression](https://arxiv.org/abs/1510.00149) [ICLR 2016] · 11,005 citations (Semantic Scholar)
-- [EIE](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016] · 2,675 citations (Semantic Scholar)
-- [Eyeriss](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016] · 1,724 citations (Semantic Scholar)
-- [TPU](https://doi.org/10.1145/3079856.3080246) [ISCA 2017] · 5,705 citations (Semantic Scholar)
+- [TensorFlow](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016] · 45,070 citations
+- [Deep Compression](https://arxiv.org/abs/1510.00149) [ICLR 2016] · 15,499 citations
+- [EIE](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016] · 3,925 citations
+- [Eyeriss](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016] · 2,466 citations
+- [TPU](https://doi.org/10.1145/3079856.3080246) [ISCA 2017] · 8,131 citations
 - [TVM](https://www.usenix.org/conference/osdi18/presentation/chen) [OSDI 2018] · 2,403 citations §
-- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018] · 2,831 citations (Semantic Scholar)
-- [Ray](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018] · 1,914 citations (Semantic Scholar)
-- [PyTorch](https://arxiv.org/abs/1912.01703) [NeurIPS 2019] · 59,544 citations (Semantic Scholar) §
-- [GPipe](https://arxiv.org/abs/1811.06965) [NeurIPS 2019] · 2,452 citations (Semantic Scholar)
+- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018] · 3,960 citations
+- [Ray](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018] · 2,719 citations
+- [PyTorch](https://arxiv.org/abs/1912.01703) [NeurIPS 2019] · 84,012 citations §
+- [GPipe](https://arxiv.org/abs/1811.06965) [NeurIPS 2019] · 3,157 citations
 - [ZeRO](https://arxiv.org/abs/1910.02054) [SC 2020] · 2,348 citations §
 - [ZeRO-Infinity](https://doi.org/10.1145/3458817.3476205) [SC 2021] · 613 citations
-- [GShard](https://arxiv.org/abs/2006.16668) [ICLR 2021] · 2,724 citations (Semantic Scholar)
-- [Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021] · 1,577 citations (Semantic Scholar)
-- [FlashAttention](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar) §
-- [Switch Transformers](https://arxiv.org/abs/2101.03961) [JMLR 2022] · 5,729 citations (Semantic Scholar)
-- [LLM.int8()](https://arxiv.org/abs/2208.07339) [NeurIPS 2022] · 1,541 citations (Semantic Scholar)
-- [Orca](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 1,204 citations (Semantic Scholar)
+- [GShard](https://arxiv.org/abs/2006.16668) [ICLR 2021] · 3,361 citations
+- [Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021] · 2,163 citations
+- [FlashAttention](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 7,670 citations §
+- [Switch Transformers](https://arxiv.org/abs/2101.03961) [JMLR 2022] · 7,384 citations
+- [LLM.int8()](https://arxiv.org/abs/2208.07339) [NeurIPS 2022] · 3,330 citations
+- [Orca](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 2,116 citations
 - [vLLM](https://doi.org/10.1145/3600006.3613165) [SOSP 2023] · 10,972 citations §
 
 <a name="readme-index"></a>

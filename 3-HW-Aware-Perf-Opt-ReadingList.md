@@ -11,7 +11,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 1 | [Pond: CXL-Based Memory Pooling Systems for Cloud Platforms](https://doi.org/10.1145/3575693.3578835) | ASPLOS 2023 | 778 | Distinguished Paper |
 | 2 | [CATWILD: Compiler Autotuning for TPU workloads in the Wild](https://proceedings.mlsys.org/paper_files/paper/2026/hash/2093ed77c549eda95bd6f7212b735b43-Abstract-Conference.html) | MLSys 2026 | 3 |  |
 | 3 | [XSched: Preemptive Scheduling for Diverse XPUs](https://www.usenix.org/conference/osdi25/presentation/shen-weihang) | OSDI 2025 | 42 |  |
-| 4 | [Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases](https://doi.org/10.1145/3722212.3724460) | SIGMOD 2025 | – | Best Industry Paper |
+| 4 | [Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases](https://doi.org/10.1145/3722212.3724460) | SIGMOD 2025 | 60 | Best Industry Paper |
 | 5 | [Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization](https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf) | VLDB 2026 | 0 | Best Research Paper Honorable Mention |
 | 6 | [CoddSpeed: Hardware Accelerated Query Processing in Microsoft Fabric](https://doi.org/10.1145/3788853.3803077) | SIGMOD 2026 | 15 | Best Industry Paper |
 | 7 | [PACT: A Criticality-First Design for Tiered Memory](https://doi.org/10.1145/3779212.3790198) | ASPLOS 2026 | 11 | Best Paper Honorable Mention |
@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [How to Copy Memory? Coordinated Asynchronous Copy as a First-Class OS Service](https://doi.org/10.1145/3731569.3764800) | SOSP 2025 | 12 | Best Paper |
 | 10 | [CounterPoint: Using Hardware Event Counters to Refute and Refine Microarchitectural Assumptions](https://doi.org/10.1145/3779212.3790145) | ASPLOS 2026 | 2 | Best Paper |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Dark Silicon](https://doi.org/10.1145/2000064.2000108) [ISCA 2011] · 2,261 citations; [Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA](https://doi.org/10.1145/1345206.1345220) [PPoPP 2008] · 1,030 citations (Semantic Scholar); [Debunking the 100X GPU vs. CPU Myth](https://doi.org/10.1145/1815961.1816021) [ISCA 2010] · 866 citations; [Roofline](https://doi.org/10.1145/1498765.1498785) [CACM 2009] · 1,709 citations (Semantic Scholar); [Halide](https://doi.org/10.1145/2491956.2462176) [PLDI 2013] · 1,545 citations (Semantic Scholar).
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Dark Silicon](https://doi.org/10.1145/2000064.2000108) [ISCA 2011] · 2,261 citations; [Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA](https://doi.org/10.1145/1345206.1345220) [PPoPP 2008] · 1,326 citations; [Debunking the 100X GPU vs. CPU Myth](https://doi.org/10.1145/1815961.1816021) [ISCA 2010] · 866 citations; [Roofline](https://doi.org/10.1145/1498765.1498785) [CACM 2009] · 4,565 citations; [Halide](https://doi.org/10.1145/2491956.2462176) [PLDI 2013] · 2,168 citations.
 
 <a name="readme-index"></a>
 
