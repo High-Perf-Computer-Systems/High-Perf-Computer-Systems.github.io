@@ -126,14 +126,15 @@ def top_block(sec):
     by_title = {d["title"]: d for d in influential}
     cl = [by_title[t] for t in (classics_cfg["from_influential"].get(sec) or [])]
     ex = (classics_cfg.get("extra") or {}).get(sec) or []
+    name = short if sec in (classics_cfg.get("short_names") or []) else (lambda d: d["title"])
     if not ex:
         out += ["", "**Classic background** (also listed as influential papers in the [course README](README.md)): " +
-                "; ".join(f"[{d['title']}]({d['link']}) [{d['venue']}]" for d in cl) + ".", ""]
+                "; ".join(f"[{name(d)}]({d['link']}) [{d['venue']}]" for d in cl) + ".", ""]
     else:
         out += ["", "**Classic background.** Foundational papers to know before reading this section, oldest first." +
                 (" Papers marked § are also listed as influential papers in the [course README](README.md)." if cl else ""), ""]
         allc = sorted([dict(d, s0=True) for d in cl] + ex, key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1)))
-        out += [f"- [{d['title']}]({d['link']}) [{d['venue']}]{' §' if d.get('s0') else ''}" for d in allc] + [""]
+        out += [f"- [{name(d)}]({d['link']}) [{d['venue']}]{' §' if d.get('s0') else ''}" for d in allc] + [""]
     return out
 
 
@@ -184,7 +185,8 @@ def render(sec):
     for g in groups:
         L.append(f"  - [{g}](#{anchor(g)}) ({sum(len(bysub[n]) for gg, n, _ in subs if gg == g)})")
         L += [f"    - [{n}](#{anchor(n)}) ({len(bysub[n])})" for gg, n, _ in subs if gg == g]
-    scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}, plus best-paper winners from {START - 2}–{START - 1}"
+    scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}" + (
+        f", plus best-paper winners from {START - 2}–{START - 1}" if any(p["year"] < START for p in rows) else "")
     if ranked and cap:
         scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational papers are listed under Classic background above."
     elif ranked:

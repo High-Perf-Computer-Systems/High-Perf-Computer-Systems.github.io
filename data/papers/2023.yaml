@@ -110,14 +110,6 @@
   url: https://doi.org/10.1145/3582016.3582034
   s2: 35
 
-- title: 'The LDBC Social Network Benchmark: Business Intelligence Workload'
-  venue: VLDB
-  year: 2023
-  sections:
-    4: Graph Databases & Query Processing
-  url: https://doi.org/10.14778/3574245.3574270
-  s2: 110
-
 - title: Efficiently Scaling Transformer Inference
   venue: MLSys
   year: 2023

@@ -21,14 +21,17 @@ influential:
   venue: JACM 1999
   link: https://doi.org/10.1145/324133.324234
   gs: 1977
+  short: Work Stealing
 - title: The Implementation of the Cilk-5 Multithreaded Language
   venue: PLDI 1998
   link: https://doi.org/10.1145/277652.277725
   gs: 1526
+  short: Cilk-5
 - title: Dark Silicon and the End of Multicore Scaling
   venue: ISCA 2011
   link: https://doi.org/10.1145/2000064.2000108
   gs: 2261
+  short: Dark Silicon
 - title: Benchmarking GPUs to Tune Dense Linear Algebra
   venue: SC 2008
   link: https://doi.org/10.1109/SC.2008.5214359
@@ -55,10 +58,6 @@ influential:
   venue: PPoPP 2012
   link: https://doi.org/10.1145/2145816.2145832
   gs: 609
-- title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
-  venue: PPoPP 2016
-  link: https://doi.org/10.1145/2851141.2851145
-  short: Gunrock
 - title: Direction-Optimizing Breadth-First Search
   venue: SC 2012
   link: https://doi.org/10.1109/SC.2012.50
