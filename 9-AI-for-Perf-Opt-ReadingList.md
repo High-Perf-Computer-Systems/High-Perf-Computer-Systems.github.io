@@ -40,21 +40,21 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Code and Compiler Optimization](#code-and-compiler-optimization) (37)
+  - [Code and Compiler Optimization](#code-and-compiler-optimization) (38)
     - [LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) (14)
     - [Tensor-Program Search and Compiler Autotuning](#tensor-program-search-and-compiler-autotuning) (11)
-    - [Learned Performance and Cost Models](#learned-performance-and-cost-models) (12)
+    - [Learned Performance and Cost Models](#learned-performance-and-cost-models) (13)
   - [Learned Data Systems](#learned-data-systems) (53)
     - [Database Knob and Configuration Tuning](#database-knob-and-configuration-tuning) (17)
     - [Learned Query Optimization and Rewriting](#learned-query-optimization-and-rewriting) (21)
     - [Learned Indexes and Learned Data Structures](#learned-indexes-and-learned-data-structures) (15)
-  - [ML for Systems and Hardware](#ml-for-systems-and-hardware) (26)
-    - [ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) (17)
+  - [ML for Systems and Hardware](#ml-for-systems-and-hardware) (29)
+    - [ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) (20)
     - [ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) (9)
 
 ## How this list is organized
 
-**Scope.** LLMs and agents that generate or optimize code and kernels, ML-based compilers and autotuning, learned cost and performance models, learned database components (query optimization, knob tuning, learned indexes), ML-driven resource management, and ML for hardware design. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Foundational pre-2025 papers are listed under Classic background above.
+**Scope.** LLMs and agents that generate or optimize code and kernels, ML-based compilers and autotuning, learned cost and performance models, learned database components (query optimization, knob tuning, learned indexes), ML-driven resource management, and ML for hardware design. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Foundational pre-2025 papers are listed under Classic background above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -76,39 +76,40 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**116** papers from 2025 on.
+**120** papers: 116 from 2025 on, plus 4 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| SOSP | — | 2 | — | 2 |
-| OSDI | 2 | 1 | — | 3 |
-| NSDI | 2 | 1 | — | 3 |
-| ASPLOS | 6 | 2 | — | 8 |
-| SIGMOD | 9 | 17 | 3 | 29 |
-| VLDB | 15 | 16 | 2 | 33 |
-| MLSys | 3 | 10 | — | 13 |
-| ISCA | 3 | 3 | — | 6 |
-| MICRO | 3 | 4 | — | 7 |
-| HPCA | 1 | 3 | — | 4 |
-| SC | 3 | 1 | — | 4 |
-| PLDI | 2 | 2 | — | 4 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | — | — | — | 2 | — | 2 |
+| OSDI | — | — | 2 | 1 | — | 3 |
+| NSDI | 2 | 1 | 2 | 1 | — | 6 |
+| ASPLOS | — | — | 6 | 2 | — | 8 |
+| SIGMOD | — | — | 9 | 17 | 3 | 29 |
+| VLDB | — | — | 15 | 16 | 2 | 33 |
+| MLSys | 1 | — | 3 | 10 | — | 14 |
+| ISCA | — | — | 3 | 3 | — | 6 |
+| MICRO | — | — | 3 | 4 | — | 7 |
+| HPCA | — | — | 1 | 3 | — | 4 |
+| SC | — | — | 3 | 1 | — | 4 |
+| PLDI | — | — | 2 | 2 | — | 4 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Code and Compiler Optimization: LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) | 2 | 12 | 0 | 14 |
-| [Code and Compiler Optimization: Tensor-Program Search and Compiler Autotuning](#tensor-program-search-and-compiler-autotuning) | 7 | 4 | 0 | 11 |
-| [Code and Compiler Optimization: Learned Performance and Cost Models](#learned-performance-and-cost-models) | 7 | 5 | 0 | 12 |
-| [Learned Data Systems: Database Knob and Configuration Tuning](#database-knob-and-configuration-tuning) | 7 | 8 | 2 | 17 |
-| [Learned Data Systems: Learned Query Optimization and Rewriting](#learned-query-optimization-and-rewriting) | 11 | 8 | 2 | 21 |
-| [Learned Data Systems: Learned Indexes and Learned Data Structures](#learned-indexes-and-learned-data-structures) | 4 | 10 | 1 | 15 |
-| [ML for Systems and Hardware: ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) | 9 | 8 | 0 | 17 |
-| [ML for Systems and Hardware: ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) | 2 | 7 | 0 | 9 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Code and Compiler Optimization: LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) | 0 | 0 | 2 | 12 | 0 | 14 |
+| [Code and Compiler Optimization: Tensor-Program Search and Compiler Autotuning](#tensor-program-search-and-compiler-autotuning) | 0 | 0 | 7 | 4 | 0 | 11 |
+| [Code and Compiler Optimization: Learned Performance and Cost Models](#learned-performance-and-cost-models) | 1 | 0 | 7 | 5 | 0 | 13 |
+| [Learned Data Systems: Database Knob and Configuration Tuning](#database-knob-and-configuration-tuning) | 0 | 0 | 7 | 8 | 2 | 17 |
+| [Learned Data Systems: Learned Query Optimization and Rewriting](#learned-query-optimization-and-rewriting) | 0 | 0 | 11 | 8 | 2 | 21 |
+| [Learned Data Systems: Learned Indexes and Learned Data Structures](#learned-indexes-and-learned-data-structures) | 0 | 0 | 4 | 10 | 1 | 15 |
+| [ML for Systems and Hardware: ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) | 2 | 1 | 9 | 8 | 0 | 20 |
+| [ML for Systems and Hardware: ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) | 0 | 0 | 2 | 7 | 0 | 9 |
 
 ### Code and Compiler Optimization
 
@@ -152,6 +153,7 @@ _Search-, learning- and superoptimization-based tensor program tuning, compiler 
 _ML/analytical-hybrid models predicting CPU, GPU, accelerator and system performance; ML-for-systems generalizability._
 
 1. ⭐ **PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00126) · 9 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **CausalSim: A Causal Framework for Unbiased Trace-Driven Simulation** [NSDI 2023] [[search]](https://scholar.google.com/scholar?q=%22CausalSim%3A%20A%20Causal%20Framework%20for%20Unbiased%20Trace-Driven%20Simulation%22) · 51 citations (Semantic Scholar) 🏆 *Best Paper*
 1. **The Importance of Generalizability in Machine Learning for Systems** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00131) · 27 citations
 1. **Concorde: Fast and Accurate CPU Performance Modeling with Compositional Analytical-ML Fusion** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731037) · 24 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **T3: Accurate and Fast Performance Prediction for Relational Database Systems With Compiled Decision Trees** [SIGMOD 2025] [[paper]](https://doi.org/10.1145/3725364) · 16 citations
@@ -244,6 +246,9 @@ _Learned indexes, LSM/buffer-management learning and robustness of learned compo
 
 _RL/ML for cloud resource allocation, OS/storage/network tuning, congestion control, consensus adaptation and AI ops agents._
 
+1. **Autothrottle: A Practical Bi-Level Approach to Resource Management for SLO-Targeted Microservices** [NSDI 2024] [[search]](https://scholar.google.com/scholar?q=%22Autothrottle%3A%20A%20Practical%20Bi-Level%20Approach%20to%20Resource%20Management%20for%20SLO-Targeted%20Microservices%22) · 84 citations (Semantic Scholar) 🏆 *Outstanding Paper*
+1. **DOTE: Rethinking (Predictive) WAN Traffic Engineering** [NSDI 2023] [[search]](https://scholar.google.com/scholar?q=%22DOTE%3A%20Rethinking%20%28Predictive%29%20WAN%20Traffic%20Engineering%22) · 87 citations (Semantic Scholar) 🏆 *Best Paper*
+1. **Virtual Machine Allocation with Lifetime Predictions** [MLSys 2023] [[search]](https://scholar.google.com/scholar?q=%22Virtual%20Machine%20Allocation%20with%20Lifetime%20Predictions%22) · 25 citations (Semantic Scholar) 🏆 *Outstanding Paper*
 1. **AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds** [MLSys 2025] [[paper]](https://openreview.net/forum?id=3EXBLwGxtq) · 207 citations
 1. **LAVA: Lifetime-Aware VM Allocation with Learned Distributions and Adaptation to Mispredictions** [MLSys 2025] [[paper]](https://openreview.net/forum?id=9vyyfVNW1E) · 7 citations 🏆 *Outstanding Paper Honorable Mention*
 1. **BFTBrain: Adaptive BFT Consensus with Reinforcement Learning** [NSDI 2025] [[paper]](https://www.usenix.org/conference/nsdi25/presentation/wu-chenyuan) · 40 citations <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>

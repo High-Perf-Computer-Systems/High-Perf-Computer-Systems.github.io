@@ -16,8 +16,8 @@ The ten papers selected for student presentations in this section. Citation coun
 | 6 | [Teaching the Old Dog New Tricks: Building Efficient Data Pipelines for Large-Scale LLM Pre-Training](https://www.usenix.org/conference/osdi26/presentation/chen-luofan) | OSDI 2026 | 3 | Best Paper |
 | 7 | [GreenMix: Energy-Efficient Serverless Computing via Randomized Sketching on Asymmetric Multi-Cores](https://doi.org/10.1145/3712285.3759861) | SC 2025 | 2 | Best Paper Finalist |
 | 8 | [Provably Fast and Space-Efficient Parallel Biconnectivity](https://doi.org/10.1145/3572848.3577483) | PPoPP 2023 | 17 | Best Paper |
-| 9 | [OpenCilk: A Modular and Extensible Software Infrastructure for Fast Task-Parallel Code](https://doi.org/10.1145/3572848.3577509) | PPoPP 2023 | 55 |  |
-| 10 | [Parallel Integer Sort: Theory and Practice](https://doi.org/10.1145/3627535.3638483) | PPoPP 2024 | 18 |  |
+| 9 | [X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms](https://doi.org/10.1145/3712285.3759886) | SC 2025 | 18 | Best Student Paper |
+| 10 | [UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees](https://doi.org/10.1145/3774934.3786431) | PPoPP 2026 | 2 | Best Paper Nominee |
 
 **Classic background** (from section 0, Influential Papers, in the [course README](README.md)): [Scheduling Multithreaded Computations by Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999]; [The Implementation of the Cilk-5 Multithreaded Language](https://doi.org/10.1145/277652.277725) [PLDI 1998]; [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://doi.org/10.1109/SC41405.2020.00024) [SC 2020]; [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021].
 
@@ -29,27 +29,27 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Distributed Training Parallelism](#distributed-training-parallelism) (46)
+  - [Distributed Training Parallelism](#distributed-training-parallelism) (47)
     - [Pipeline, Sequence and Context Parallelism](#pipeline-sequence-and-context-parallelism) (21)
-    - [Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) (11)
+    - [Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) (12)
     - [Stragglers, Elasticity and Fault Tolerance in Training](#stragglers-elasticity-and-fault-tolerance-in-training) (14)
-  - [Cluster and Cloud Scheduling](#cluster-and-cloud-scheduling) (45)
-    - [GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) (11)
-    - [Cloud Resource Management and VM/Container Scheduling](#cloud-resource-management-and-vmcontainer-scheduling) (11)
+  - [Cluster and Cloud Scheduling](#cluster-and-cloud-scheduling) (47)
+    - [GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) (12)
+    - [Cloud Resource Management and VM/Container Scheduling](#cloud-resource-management-and-vmcontainer-scheduling) (12)
     - [Elastic Data-Processing Runtimes and Workflow Scheduling](#elastic-data-processing-runtimes-and-workflow-scheduling) (10)
     - [Thread, Kernel and Preemptive Scheduling](#thread-kernel-and-preemptive-scheduling) (13)
   - [Serverless Runtimes](#serverless-runtimes) (24)
     - [Cold Starts and Function Runtimes](#cold-starts-and-function-runtimes) (8)
     - [Serverless Resource Management and Workflows](#serverless-resource-management-and-workflows) (7)
     - [Serverless GPU, LLM and Stateful Computing](#serverless-gpu-llm-and-stateful-computing) (9)
-  - [Parallel Algorithms and Task Runtimes](#parallel-algorithms-and-task-runtimes) (30)
+  - [Parallel Algorithms and Task Runtimes](#parallel-algorithms-and-task-runtimes) (32)
     - [Work Stealing and Task-Based Runtimes](#work-stealing-and-task-based-runtimes) (9)
-    - [Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) (14)
-    - [Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) (7)
+    - [Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) (15)
+    - [Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) (8)
 
 ## How this list is organized
 
-**Scope.** Parallel algorithms and data structures, work stealing and task runtimes, scheduling and load balancing (threads, kernels, clusters, GPUs), serverless runtimes, and parallelism strategies, elasticity and straggler handling for distributed training. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Parallel algorithms and data structures, work stealing and task runtimes, scheduling and load balancing (threads, kernels, clusters, GPUs), serverless runtimes, and parallelism strategies, elasticity and straggler handling for distributed training. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -76,45 +76,46 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**145** papers from 2025 on.
+**150** papers: 146 from 2025 on, plus 4 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| SOSP | 7 | 3 | — | 10 |
-| OSDI | 6 | 13 | — | 19 |
-| NSDI | 5 | 7 | — | 12 |
-| ASPLOS | 15 | 6 | — | 21 |
-| SIGMOD | 9 | 2 | 1 | 12 |
-| VLDB | 8 | 8 | 1 | 17 |
-| MLSys | 5 | 11 | — | 16 |
-| ISCA | 3 | 1 | — | 4 |
-| MICRO | 2 | 1 | — | 3 |
-| HPCA | 2 | 4 | — | 6 |
-| SC | 9 | — | — | 9 |
-| PPoPP | 5 | 7 | — | 12 |
-| PLDI | 2 | 2 | — | 4 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | — | — | 7 | 3 | — | 10 |
+| OSDI | — | — | 6 | 13 | — | 19 |
+| NSDI | — | 1 | 5 | 7 | — | 13 |
+| ASPLOS | 2 | — | 15 | 6 | — | 23 |
+| SIGMOD | — | — | 9 | 2 | 1 | 12 |
+| VLDB | — | — | 8 | 8 | 1 | 17 |
+| MLSys | — | — | 5 | 11 | — | 16 |
+| ISCA | — | — | 3 | 1 | — | 4 |
+| MICRO | — | — | 2 | 1 | — | 3 |
+| HPCA | — | — | 2 | 4 | — | 6 |
+| SC | — | — | 10 | — | — | 10 |
+| PPoPP | 1 | — | 5 | 7 | — | 13 |
+| PLDI | — | — | 2 | 2 | — | 4 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Distributed Training Parallelism: Pipeline, Sequence and Context Parallelism](#pipeline-sequence-and-context-parallelism) | 16 | 5 | 0 | 21 |
-| [Distributed Training Parallelism: Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) | 5 | 6 | 0 | 11 |
-| [Distributed Training Parallelism: Stragglers, Elasticity and Fault Tolerance in Training](#stragglers-elasticity-and-fault-tolerance-in-training) | 6 | 8 | 0 | 14 |
-| [Cluster and Cloud Scheduling: GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) | 5 | 6 | 0 | 11 |
-| [Cluster and Cloud Scheduling: Cloud Resource Management and VM/Container Scheduling](#cloud-resource-management-and-vmcontainer-scheduling) | 6 | 4 | 1 | 11 |
-| [Cluster and Cloud Scheduling: Elastic Data-Processing Runtimes and Workflow Scheduling](#elastic-data-processing-runtimes-and-workflow-scheduling) | 5 | 5 | 0 | 10 |
-| [Cluster and Cloud Scheduling: Thread, Kernel and Preemptive Scheduling](#thread-kernel-and-preemptive-scheduling) | 5 | 7 | 1 | 13 |
-| [Serverless Runtimes: Cold Starts and Function Runtimes](#cold-starts-and-function-runtimes) | 4 | 4 | 0 | 8 |
-| [Serverless Runtimes: Serverless Resource Management and Workflows](#serverless-resource-management-and-workflows) | 4 | 3 | 0 | 7 |
-| [Serverless Runtimes: Serverless GPU, LLM and Stateful Computing](#serverless-gpu-llm-and-stateful-computing) | 5 | 4 | 0 | 9 |
-| [Parallel Algorithms and Task Runtimes: Work Stealing and Task-Based Runtimes](#work-stealing-and-task-based-runtimes) | 6 | 3 | 0 | 9 |
-| [Parallel Algorithms and Task Runtimes: Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) | 5 | 9 | 0 | 14 |
-| [Parallel Algorithms and Task Runtimes: Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) | 6 | 1 | 0 | 7 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Distributed Training Parallelism: Pipeline, Sequence and Context Parallelism](#pipeline-sequence-and-context-parallelism) | 0 | 0 | 16 | 5 | 0 | 21 |
+| [Distributed Training Parallelism: Hybrid Parallelism Planning and Device Placement](#hybrid-parallelism-planning-and-device-placement) | 0 | 0 | 6 | 6 | 0 | 12 |
+| [Distributed Training Parallelism: Stragglers, Elasticity and Fault Tolerance in Training](#stragglers-elasticity-and-fault-tolerance-in-training) | 0 | 0 | 6 | 8 | 0 | 14 |
+| [Cluster and Cloud Scheduling: GPU and ML Cluster Scheduling](#gpu-and-ml-cluster-scheduling) | 1 | 0 | 5 | 6 | 0 | 12 |
+| [Cluster and Cloud Scheduling: Cloud Resource Management and VM/Container Scheduling](#cloud-resource-management-and-vmcontainer-scheduling) | 0 | 1 | 6 | 4 | 1 | 12 |
+| [Cluster and Cloud Scheduling: Elastic Data-Processing Runtimes and Workflow Scheduling](#elastic-data-processing-runtimes-and-workflow-scheduling) | 0 | 0 | 5 | 5 | 0 | 10 |
+| [Cluster and Cloud Scheduling: Thread, Kernel and Preemptive Scheduling](#thread-kernel-and-preemptive-scheduling) | 0 | 0 | 5 | 7 | 1 | 13 |
+| [Serverless Runtimes: Cold Starts and Function Runtimes](#cold-starts-and-function-runtimes) | 0 | 0 | 4 | 4 | 0 | 8 |
+| [Serverless Runtimes: Serverless Resource Management and Workflows](#serverless-resource-management-and-workflows) | 0 | 0 | 4 | 3 | 0 | 7 |
+| [Serverless Runtimes: Serverless GPU, LLM and Stateful Computing](#serverless-gpu-llm-and-stateful-computing) | 0 | 0 | 5 | 4 | 0 | 9 |
+| [Parallel Algorithms and Task Runtimes: Work Stealing and Task-Based Runtimes](#work-stealing-and-task-based-runtimes) | 0 | 0 | 6 | 3 | 0 | 9 |
+| [Parallel Algorithms and Task Runtimes: Parallel Algorithms and Data Structures](#parallel-algorithms-and-data-structures) | 1 | 0 | 5 | 9 | 0 | 15 |
+| [Parallel Algorithms and Task Runtimes: Parallel Execution Models and Deterministic Runtimes](#parallel-execution-models-and-deterministic-runtimes) | 1 | 0 | 6 | 1 | 0 | 8 |
 
 ### Distributed Training Parallelism
 
@@ -171,7 +172,7 @@ _Pipeline, sequence/context and tensor parallel schemes and schedules for traini
 
 **SC 2025**
 
-- **RingX: Scalable Parallel Attention for Long-Context Learning on HPC** [[paper]](https://doi.org/10.1145/3712285.3759859) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+- **RingX: Scalable Parallel Attention for Long-Context Learning on HPC** [[paper]](https://doi.org/10.1145/3712285.3759859)
 - **SlimPipe: Memory-Thrifty and Efficient Pipeline Parallelism for Long-Context LLM Training** [[paper]](https://doi.org/10.1145/3712285.3759855) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **UltraAttn: Efficiently Parallelizing Attention through Hierarchical Context-Tiling** [[paper]](https://doi.org/10.1145/3712285.3759894) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
@@ -216,6 +217,7 @@ _Planning, search and placement of hybrid parallel strategies across devices and
 
 - **Balanced and Elastic End-to-end Training of Dynamic LLMs** [[paper]](https://doi.org/10.1145/3712285.3759775)
 - **Hypertron: Efficiently Scaling Large Models by Exploring High-Dimensional Parallelization Space** [[paper]](https://doi.org/10.1145/3712285.3759783)
+- ⭐ **X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms** [[paper]](https://doi.org/10.1145/3712285.3759886) 🏆 *Best Student Paper* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 #### Stragglers, Elasticity and Fault Tolerance in Training
 
@@ -313,6 +315,10 @@ _Scheduling, sharing and multiplexing of GPUs and ML jobs in clusters_
 - **Rubick: Exploiting Job Reconfigurability for Deep Learning Cluster Scheduling** [[paper]](https://openreview.net/forum?id=tuziIJjRj5)
 - **Venn: Resource Management For Collaborative Learning Jobs** [[paper]](https://openreview.net/forum?id=nZq15gpyNO)
 
+**ASPLOS 2023**
+
+- **Lucid: A Non-Intrusive, Scalable and Interpretable Scheduler for Deep Learning Training Jobs** [[paper]](https://doi.org/10.1145/3575693.3575705) 🏆 *Distinguished Paper*
+
 #### Cloud Resource Management and VM/Container Scheduling
 
 _VM, container and datacenter resource allocation, placement and load shifting_
@@ -349,6 +355,10 @@ _VM, container and datacenter resource allocation, placement and load shifting_
 **ASPLOS 2025**
 
 - **Embracing Imbalance: Dynamic Load Shifting among Microservice Containers in Shared Clusters** [[paper]](https://doi.org/10.1145/3676641.3716255)
+
+**NSDI 2024**
+
+- **Can't Be Late: Optimizing Spot Instance Savings under Deadlines** [[search]](https://scholar.google.com/scholar?q=%22Can%27t%20Be%20Late%3A%20Optimizing%20Spot%20Instance%20Savings%20under%20Deadlines%22) 🏆 *Outstanding Paper*
 
 #### Elastic Data-Processing Runtimes and Workflow Scheduling
 
@@ -604,6 +614,10 @@ _Parallel algorithms and data structures: sorting, trees, matching, joins, parsi
 
 - **Minimizing speculation overhead in a parallel recognizer for regular texts** [[paper]](https://doi.org/10.1145/3710848.3710866)
 
+**PPoPP 2023**
+
+- ⭐ **Provably Fast and Space-Efficient Parallel Biconnectivity** [[paper]](https://doi.org/10.1145/3572848.3577483) 🏆 *Best Paper*
+
 #### Parallel Execution Models and Deterministic Runtimes
 
 _Deterministic and parallel execution models, parallelizing compilers, parallel smart contracts_
@@ -633,5 +647,9 @@ _Deterministic and parallel execution models, parallelizing compilers, parallel 
 **PLDI 2025**
 
 - **Functional Meaning for Parallel Streaming** [[paper]](https://doi.org/10.1145/3729299)
+
+**ASPLOS 2023**
+
+- **RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning** [[paper]](https://doi.org/10.1145/3582016.3582034) 🏆 *Distinguished Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>

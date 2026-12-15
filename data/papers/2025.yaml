@@ -276,6 +276,13 @@
     2: Cold Starts and Function Runtimes
   url: https://doi.org/10.1145/3731569.3764803
 
+- title: 'Basilisk: Using Provenance Invariants to Automate Proofs of Undecidable Protocols'
+  venue: OSDI
+  year: 2025
+  sections:
+    1: Consensus, Replication and Linearizability
+  s2: 15
+
 - title: Bayesian Code Diffusion for Efficient Automatic Deep Learning Program Optimization
   venue: OSDI
   year: 2025
@@ -1630,6 +1637,8 @@
   year: 2025
   sections:
     3: Memory Disaggregation and Far Memory
+  url: https://doi.org/10.1145/3722212.3724460
+  s2: 46
 
 - title: Using Process Calculus for Optimizing Data and Computation Sharing in Complex Stateful Parallel Computations
   venue: SIGMOD
@@ -2948,6 +2957,7 @@
   venue: MICRO
   year: 2025
   sections:
+    6: Scientific Data Compression
     7: Quantization, Sparsity & Model Compression
   url: https://doi.org/10.1145/3725843.3756078
   gs: 20
@@ -3951,6 +3961,7 @@
   venue: SC
   year: 2025
   sections:
+    2: Hybrid Parallelism Planning and Device Placement
     7: LLM, MoE & Multimodal Training Systems
   url: https://doi.org/10.1145/3712285.3759886
   gs: 18
@@ -4189,6 +4200,14 @@
   url: https://doi.org/10.1145/3710848.3710869
   gs: 16
   s2: 11
+
+- title: 'AWDIT: An Optimal Weak Database Isolation Tester'
+  venue: PLDI
+  year: 2025
+  sections:
+    1: Concurrency Correctness and Testing
+  url: https://doi.org/10.1145/3742465
+  s2: 15
 
 - title: 'DR.FIX: Automatically Fixing Data Races at Industry Scale'
   venue: PLDI

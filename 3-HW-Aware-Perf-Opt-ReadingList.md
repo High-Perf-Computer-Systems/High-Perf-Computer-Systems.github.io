@@ -8,10 +8,10 @@ The ten papers selected for student presentations in this section. Citation coun
 
 | # | Paper | Venue | Citations | Award |
 |---:|---|---|---:|---|
-| 1 | [Pond: CXL-Based Memory Pooling Systems for Cloud Platforms](https://doi.org/10.1145/3575693.3578835) | ASPLOS 2023 | 778 |  |
+| 1 | [Pond: CXL-Based Memory Pooling Systems for Cloud Platforms](https://doi.org/10.1145/3575693.3578835) | ASPLOS 2023 | 778 | Distinguished Paper |
 | 2 | [TPP: Transparent Page Placement for CXL-Enabled Tiered-Memory](https://doi.org/10.1145/3582016.3582063) | ASPLOS 2023 | 590 |  |
 | 3 | [XSched: Preemptive Scheduling for Diverse XPUs](https://www.usenix.org/conference/osdi25/presentation/shen-weihang) | OSDI 2025 | 42 |  |
-| 4 | [Demystifying CXL Memory with Genuine CXL-Ready Systems and Devices](https://doi.org/10.1145/3613424.3614256) | MICRO 2023 | 370 |  |
+| 4 | [Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases](https://doi.org/10.1145/3722212.3724460) | SIGMOD 2025 | – | Best Industry Paper |
 | 5 | [Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization](https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf) | VLDB 2026 | 0 | Best Research Paper Honorable Mention |
 | 6 | [CoddSpeed: Hardware Accelerated Query Processing in Microsoft Fabric](https://doi.org/10.1145/3788853.3803077) | SIGMOD 2026 | 15 | Best Industry Paper |
 | 7 | [PACT: A Criticality-First Design for Tiered Memory](https://doi.org/10.1145/3779212.3790198) | ASPLOS 2026 | 11 | Best Paper Honorable Mention |
@@ -29,25 +29,25 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Memory Hierarchy](#memory-hierarchy) (61)
-    - [CXL, Tiered Memory and NUMA](#cxl-tiered-memory-and-numa) (25)
-    - [Memory Disaggregation and Far Memory](#memory-disaggregation-and-far-memory) (17)
-    - [Caches, Prefetching and Address Translation](#caches-prefetching-and-address-translation) (19)
-  - [GPUs](#gpus) (39)
+  - [Memory Hierarchy](#memory-hierarchy) (65)
+    - [CXL, Tiered Memory and NUMA](#cxl-tiered-memory-and-numa) (26)
+    - [Memory Disaggregation and Far Memory](#memory-disaggregation-and-far-memory) (18)
+    - [Caches, Prefetching and Address Translation](#caches-prefetching-and-address-translation) (21)
+  - [GPUs](#gpus) (40)
     - [GPU Memory Management and Address Translation](#gpu-memory-management-and-address-translation) (14)
-    - [GPU Software Optimization, Sharing and Kernels](#gpu-software-optimization-sharing-and-kernels) (25)
-  - [Accelerators](#accelerators) (37)
-    - [Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators](#software-optimization-for-tpus-npus-dpus-fpgas-and-other-accelerators) (37)
-  - [Near-Data Computing and Storage](#near-data-computing-and-storage) (26)
-    - [Software for Processing-in-Memory and Near-Memory Computing](#software-for-processing-in-memory-and-near-memory-computing) (10)
-    - [Storage Hierarchy and I/O Performance](#storage-hierarchy-and-io-performance) (16)
-  - [Cross-Stack Optimization](#cross-stack-optimization) (33)
-    - [Heterogeneous Systems and Compiler/Runtime Support](#heterogeneous-systems-and-compilerruntime-support) (9)
-    - [Profiling, Performance Modeling and Simulation](#profiling-performance-modeling-and-simulation) (24)
+    - [GPU Software Optimization, Sharing and Kernels](#gpu-software-optimization-sharing-and-kernels) (26)
+  - [Accelerators](#accelerators) (39)
+    - [Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators](#software-optimization-for-tpus-npus-dpus-fpgas-and-other-accelerators) (39)
+  - [Near-Data Computing and Storage](#near-data-computing-and-storage) (29)
+    - [Software for Processing-in-Memory and Near-Memory Computing](#software-for-processing-in-memory-and-near-memory-computing) (11)
+    - [Storage Hierarchy and I/O Performance](#storage-hierarchy-and-io-performance) (18)
+  - [Cross-Stack Optimization](#cross-stack-optimization) (38)
+    - [Heterogeneous Systems and Compiler/Runtime Support](#heterogeneous-systems-and-compilerruntime-support) (10)
+    - [Profiling, Performance Modeling and Simulation](#profiling-performance-modeling-and-simulation) (28)
 
 ## How this list is organized
 
-**Scope.** Algorithm, system-software and compiler optimizations that exploit the hardware: the memory hierarchy (caches, prefetching, CXL / tiered / disaggregated memory, NUMA), GPUs, TPUs/NPUs, DPUs/SmartNICs, FPGAs and other accelerators, processing-in/near-memory, and storage, plus profiling and performance modeling. New hardware architectures and accelerator designs are out of scope. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys. Older influential papers appear only in the top-10 table above.
+**Scope.** Algorithm, system-software and compiler optimizations that exploit the hardware: the memory hierarchy (caches, prefetching, CXL / tiered / disaggregated memory, NUMA), GPUs, TPUs/NPUs, DPUs/SmartNICs, FPGAs and other accelerators, processing-in/near-memory, and storage, plus profiling and performance modeling. New hardware architectures and accelerator designs are out of scope. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Older influential papers appear only in the top-10 table above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -71,42 +71,43 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
 - Papers were assigned to sub-topics from their titles, so a few may be misplaced. Corrections are welcome.
 
 ## Paper list
 
-**196** papers from 2025 on.
+**211** papers: 196 from 2025 on, plus 15 award winners from 2023–2024.
 
-| Venue | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| SOSP | 13 | 4 | — | 17 |
-| OSDI | 9 | 23 | — | 32 |
-| NSDI | 3 | 4 | — | 7 |
-| ASPLOS | 16 | 15 | — | 31 |
-| SIGMOD | 2 | 5 | 2 | 9 |
-| VLDB | 11 | 11 | — | 22 |
-| MLSys | — | 4 | — | 4 |
-| ISCA | 10 | 14 | — | 24 |
-| MICRO | 8 | 11 | — | 19 |
-| HPCA | 3 | 7 | — | 10 |
-| SC | 10 | — | — | 10 |
-| PPoPP | 3 | 4 | — | 7 |
-| PLDI | 1 | 3 | — | 4 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | 2 | 1 | 13 | 4 | — | 20 |
+| OSDI | 1 | 1 | 9 | 23 | — | 34 |
+| NSDI | — | — | 3 | 4 | — | 7 |
+| ASPLOS | 4 | 2 | 16 | 15 | — | 37 |
+| SIGMOD | — | 1 | 2 | 5 | 2 | 10 |
+| VLDB | — | — | 11 | 11 | — | 22 |
+| MLSys | — | — | — | 4 | — | 4 |
+| ISCA | 1 | — | 10 | 14 | — | 25 |
+| MICRO | — | — | 8 | 11 | — | 19 |
+| HPCA | — | 1 | 3 | 7 | — | 11 |
+| SC | — | 1 | 10 | — | — | 11 |
+| PPoPP | — | — | 3 | 4 | — | 7 |
+| PLDI | — | — | 1 | 3 | — | 4 |
 
-| Sub-topic | 2025 | 2026 | 2027 | Total |
-|---|---|---|---|---|
-| [Memory Hierarchy: CXL, Tiered Memory and NUMA](#cxl-tiered-memory-and-numa) | 11 | 14 | 0 | 25 |
-| [Memory Hierarchy: Memory Disaggregation and Far Memory](#memory-disaggregation-and-far-memory) | 8 | 9 | 0 | 17 |
-| [Memory Hierarchy: Caches, Prefetching and Address Translation](#caches-prefetching-and-address-translation) | 10 | 9 | 0 | 19 |
-| [GPUs: GPU Memory Management and Address Translation](#gpu-memory-management-and-address-translation) | 5 | 9 | 0 | 14 |
-| [GPUs: GPU Software Optimization, Sharing and Kernels](#gpu-software-optimization-sharing-and-kernels) | 10 | 14 | 1 | 25 |
-| [Accelerators: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators](#software-optimization-for-tpus-npus-dpus-fpgas-and-other-accelerators) | 18 | 18 | 1 | 37 |
-| [Near-Data Computing and Storage: Software for Processing-in-Memory and Near-Memory Computing](#software-for-processing-in-memory-and-near-memory-computing) | 5 | 5 | 0 | 10 |
-| [Near-Data Computing and Storage: Storage Hierarchy and I/O Performance](#storage-hierarchy-and-io-performance) | 6 | 10 | 0 | 16 |
-| [Cross-Stack Optimization: Heterogeneous Systems and Compiler/Runtime Support](#heterogeneous-systems-and-compilerruntime-support) | 3 | 6 | 0 | 9 |
-| [Cross-Stack Optimization: Profiling, Performance Modeling and Simulation](#profiling-performance-modeling-and-simulation) | 13 | 11 | 0 | 24 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Memory Hierarchy: CXL, Tiered Memory and NUMA](#cxl-tiered-memory-and-numa) | 1 | 0 | 11 | 14 | 0 | 26 |
+| [Memory Hierarchy: Memory Disaggregation and Far Memory](#memory-disaggregation-and-far-memory) | 0 | 1 | 8 | 9 | 0 | 18 |
+| [Memory Hierarchy: Caches, Prefetching and Address Translation](#caches-prefetching-and-address-translation) | 2 | 0 | 10 | 9 | 0 | 21 |
+| [GPUs: GPU Memory Management and Address Translation](#gpu-memory-management-and-address-translation) | 0 | 0 | 5 | 9 | 0 | 14 |
+| [GPUs: GPU Software Optimization, Sharing and Kernels](#gpu-software-optimization-sharing-and-kernels) | 0 | 1 | 10 | 14 | 1 | 26 |
+| [Accelerators: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators](#software-optimization-for-tpus-npus-dpus-fpgas-and-other-accelerators) | 1 | 1 | 18 | 18 | 1 | 39 |
+| [Near-Data Computing and Storage: Software for Processing-in-Memory and Near-Memory Computing](#software-for-processing-in-memory-and-near-memory-computing) | 0 | 1 | 5 | 5 | 0 | 11 |
+| [Near-Data Computing and Storage: Storage Hierarchy and I/O Performance](#storage-hierarchy-and-io-performance) | 2 | 0 | 6 | 10 | 0 | 18 |
+| [Cross-Stack Optimization: Heterogeneous Systems and Compiler/Runtime Support](#heterogeneous-systems-and-compilerruntime-support) | 1 | 0 | 3 | 6 | 0 | 10 |
+| [Cross-Stack Optimization: Profiling, Performance Modeling and Simulation](#profiling-performance-modeling-and-simulation) | 1 | 3 | 13 | 11 | 0 | 28 |
 
 ### Memory Hierarchy
 
@@ -182,6 +183,10 @@ _Page placement and migration, allocation and data sharing on CXL / tiered memor
 
 - **cMPI: Using CXL Memory Sharing for MPI One-Sided and Two-Sided Inter-Node Communications** [[paper]](https://doi.org/10.1145/3712285.3759816) <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 
+**ASPLOS 2023**
+
+- ⭐ **Pond: CXL-Based Memory Pooling Systems for Cloud Platforms** [[paper]](https://doi.org/10.1145/3575693.3578835) 🏆 *Distinguished Paper*
+
 #### Memory Disaggregation and Far Memory
 
 _Far-memory runtimes, paging, indexes, allocation and caching over RDMA/CXL disaggregated memory_
@@ -224,12 +229,16 @@ _Far-memory runtimes, paging, indexes, allocation and caching over RDMA/CXL disa
 
 **SIGMOD 2025**
 
-- **Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases** [[search]](https://scholar.google.com/scholar?q=%22Unlocking%20the%20Potential%20of%20CXL%20for%20Disaggregated%20Memory%20in%20Cloud-Native%20Databases%22) 🏆 *Best Industry Paper*
+- ⭐ **Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases** [[paper]](https://doi.org/10.1145/3722212.3724460) 🏆 *Best Industry Paper*
 
 **VLDB 2025**
 
 - **Cache Coherence Over Disaggregated Memory** [[paper]](https://www.vldb.org/pvldb/vol18/p2978-wang.pdf) <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 - **Outback: Fast and Communication-efficient Index for Key-Value Store on Disaggregated Memory** [[paper]](https://www.vldb.org/pvldb/vol18/p335-liu.pdf)
+
+**SIGMOD 2024**
+
+- **PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory** [[paper]](https://doi.org/10.1145/3626246.3653377) 🏆 *Best Industry Paper*
 
 #### Caches, Prefetching and Address Translation
 
@@ -293,6 +302,14 @@ _Software and OS-guided caching and prefetching, cache eviction algorithms, page
 **PPoPP 2025**
 
 - **Effectively Virtual Page Prefetching via Spatial-Temporal Patterns for Memory-intensive Cloud Applications** [[paper]](https://doi.org/10.1145/3710848.3710865)
+
+**ASPLOS 2023**
+
+- **Mosaic Pages: Big TLB Reach with Small Pages** [[paper]](https://doi.org/10.1145/3582016.3582021) 🏆 *Distinguished Paper*
+
+**ISCA 2023**
+
+- **Contiguitas: The Pursuit of Physical Memory Contiguity in Datacenters** [[search]](https://scholar.google.com/scholar?q=%22Contiguitas%3A%20The%20Pursuit%20of%20Physical%20Memory%20Contiguity%20in%20Datacenters%22) 🏆 *Best Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -379,7 +396,7 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 **PLDI 2026**
 
 - **Kuiper: Correct and Efficient GPU Programming with Dependent Types and Separation Logic** [[paper]](https://doi.org/10.1145/3808280)
-- **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper*
+- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 - **Neptune: Advanced ML Operator Fusion for Locality and Parallelism on GPUs** [[paper]](https://doi.org/10.1145/3808298) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 **SOSP 2025**
@@ -403,6 +420,10 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 
 - **EVeREST: An Effective and Versatile Runtime Energy Saving Tool for GPUs** [[paper]](https://doi.org/10.1145/3710848.3710875) 🏆 *Distinguished Paper*
 - **SGDRC: Software-Defined Dynamic Resource Control for Concurrent DNN Inference on NVIDIA GPUs** [[paper]](https://doi.org/10.1145/3710848.3710863)
+
+**ASPLOS 2024**
+
+- **ngAP: Non-blocking Large-scale Automata Processing on GPUs** [[paper]](https://doi.org/10.1145/3617232.3624848) 🏆 *Best Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -510,6 +531,14 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 - **ODOS-MPI: HPC-Friendly SmartNIC Offloading of Computation/Communication Kernels** [[paper]](https://doi.org/10.1145/3712285.3759808)
 
+**ASPLOS 2024**
+
+- **Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors** [[search]](https://scholar.google.com/scholar?q=%22Automatic%20Generation%20of%20Vectorizing%20Compilers%20for%20Customizable%20Digital%20Signal%20Processors%22) 🏆 *Best Paper*
+
+**ASPLOS 2023**
+
+- **eHDL: Turning eBPF/XDP Programs into Hardware Designs for the NIC** [[paper]](https://doi.org/10.1145/3582016.3582035) 🏆 *Distinguished Paper*
+
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
 ### Near-Data Computing and Storage
@@ -549,6 +578,10 @@ _PIM compilers, autotuning, allocators, scheduling and PIM-aware data structures
 **HPCA 2025**
 
 - **UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures** [[paper]](https://doi.org/10.1109/HPCA61900.2025.00054) 🏆 *Best Paper Honorable Mention*
+
+**HPCA 2024**
+
+- **Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology** [[paper]](https://doi.org/10.1109/HPCA57654.2024.00029) 🏆 *Best Paper*
 
 #### Storage Hierarchy and I/O Performance
 
@@ -601,6 +634,11 @@ _SSD write paths, CXL/memory-semantic SSDs, GPU-storage I/O stacks, tiered stora
 - **AGILE: Lightweight and Efficient Asynchronous GPU-SSD Integration** [[paper]](https://doi.org/10.1145/3712285.3759778)
 - **Phoenix: A Refactored I/O Stack for GPU Direct Storage without Phony Buffers** [[paper]](https://doi.org/10.1145/3712285.3759862)
 
+**SOSP 2023**
+
+- **Enabling High-Performance and Secure Userspace NVM File Systems with the Trio Architecture** [[paper]](https://doi.org/10.1145/3600006.3613171) 🏆 *Best Paper*
+- **TreeSLS: A Whole-system Persistent Microkernel with Tree-structured State Checkpoint on NVM** [[paper]](https://doi.org/10.1145/3600006.3613160) 🏆 *Best Paper*
+
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
 ### Cross-Stack Optimization
@@ -636,6 +674,10 @@ _CPU-GPU heterogeneous execution, superchip offloading, binary translation and c
 **PLDI 2025**
 
 - **Lightweight and Locality-Aware Composition of Black-Box Subroutines** [[paper]](https://doi.org/10.1145/3729292)
+
+**ASPLOS 2023**
+
+- **Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications** [[paper]](https://doi.org/10.1145/3575693.3575727) 🏆 *Distinguished Paper*
 
 #### Profiling, Performance Modeling and Simulation
 
@@ -698,5 +740,21 @@ _Profilers, tracing, analytical and ML performance models, simulators, power/ene
 
 - **Benchmark-driven Models for Energy Analysis and Attribution of GPU-Accelerated Supercomputing** [[paper]](https://doi.org/10.1145/3712285.3759815)
 - **Characterizing Performance, Power, and Energy of AMD CDNA3 GPU Family** [[paper]](https://doi.org/10.1145/3712285.3759768)
+
+**SOSP 2024**
+
+- **FBDetect: Catching Tiny Performance Regressions at Hyperscale through In-Production Monitoring** [[paper]](https://doi.org/10.1145/3694715.3695977) 🏆 *Best Paper*
+
+**OSDI 2024**
+
+- **ServiceLab: Preventing Tiny Performance Regressions at Hyperscale through Pre-Production Testing** [[search]](https://scholar.google.com/scholar?q=%22ServiceLab%3A%20Preventing%20Tiny%20Performance%20Regressions%20at%20Hyperscale%20through%20Pre-Production%20Testing%22) 🏆 *Best Paper*
+
+**SC 2024**
+
+- **LLAMP: Assessing Network Latency Tolerance of HPC Applications with Linear Programming** [[paper]](https://doi.org/10.1109/SC41406.2024.00070) 🏆 *Best Paper*
+
+**OSDI 2023**
+
+- **Triangulating Python Performance Issues with SCALENE** [[paper]](https://arxiv.org/abs/2212.07597) 🏆 *Best Paper*
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>

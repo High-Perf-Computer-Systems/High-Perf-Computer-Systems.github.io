@@ -21,6 +21,7 @@ RATIO = cfg["s2_to_scholar_ratio"]
 MIRROR = cfg["mirror"]
 META = load_yaml("meta.yaml", {}) or {}
 DATE = str(META.get("last_checked") or today().isoformat())
+START = cfg["start_year"]
 VENUES = cfg.get("venues_text") or (", ".join(VORDER[:-1]) + " and " + VORDER[-1])
 
 
@@ -139,13 +140,18 @@ def top_block(sec):
 def coverage(rows):
     have = collections.defaultdict(set)
     for p in papers:
-        have[p["venue"]].add(p["year"])
+        if p["year"] >= START:
+            have[p["venue"]].add(p["year"])
     eds = ", ".join(f"{v} {'–'.join(str(y) for y in sorted({min(have[v]), max(have[v])}))}" for v in VORDER if have[v])
     accepted = sorted({f"{p['venue']} {p['year']}" for p in papers if p.get("status") == "accepted"})
     lines = [f"- **Editions covered:** {eds}. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) "
              "and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet."]
     if accepted:
         lines.append(f"- **From program pages, not yet in DBLP:** {', '.join(accepted)}.")
+    early = sorted({p["year"] for p in rows if p["year"] < START})
+    if early:
+        lines.append(f"- **Earlier award winners:** best-paper (or equivalent top-award) winners from {early[0]}–{START - 1} at these venues "
+                     "are also included when they fit this section.")
     lines += ["- **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. "
               "Papers marked *auto-added* were placed automatically and have not been reviewed yet.",
               "- NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.",
@@ -178,7 +184,7 @@ def render(sec):
     for g in groups:
         L.append(f"  - [{g}](#{anchor(g)}) ({sum(len(bysub[n]) for gg, n, _ in subs if gg == g)})")
         L += [f"    - [{n}](#{anchor(n)}) ({len(bysub[n])})" for gg, n, _ in subs if gg == g]
-    scope_line = f"**Scope.** {scope} Papers from **2025 on** at {VENUES}"
+    scope_line = f"**Scope.** {scope} Papers from **{START} on** at {VENUES}, plus best-paper winners from {START - 2}–{START - 1}"
     if ranked and cap:
         scope_line += f", capped at the **{cap} highest-ranked** papers. Foundational pre-2025 papers are listed under Classic background above."
     elif ranked:
@@ -211,7 +217,10 @@ def render(sec):
           "nominee or Gordon Bell award (from the venues' award pages).", "",
           f"## Coverage notes (last checked {DATE})", "", *coverage(rows), "", "## Paper list", ""]
     vc = collections.Counter((p["venue"], str(p["year"])) for p in rows)
-    L += [f"**{len(rows)}** papers from {years[0]} on.", "", "| Venue | " + " | ".join(years) + " | Total |", "|---" * (len(years) + 2) + "|"]
+    k_early = sum(1 for p in rows if p["year"] < START)
+    total = (f"**{len(rows)}** papers: {len(rows) - k_early} from {START} on, plus {k_early} award winners from {START - 2}–{START - 1}."
+             if k_early else f"**{len(rows)}** papers from {years[0]} on.")
+    L += [total, "", "| Venue | " + " | ".join(years) + " | Total |", "|---" * (len(years) + 2) + "|"]
     for ven in VORDER:
         cs = [vc.get((ven, y), 0) for y in years]
         if sum(cs):
@@ -287,6 +296,11 @@ def render_mirror():
     return int(m.group(1)) if m else 0
 
 
+def early_note(sec):
+    k = sum(1 for p in members.get(sec, []) if p["year"] < START)
+    return f"<br>(incl. {k} award winners from {START - 2}–{START - 1})" if k else ""
+
+
 def render_readme(counts):
     T = ["| # | Section | Suggested papers | Reading list |", "|---:|---|---|---|"]
     cell0 = "<br>".join(f"{i}. [{short(d)}]({d['link']}) ({d['venue']})" for i, d in enumerate(influential, 1))
@@ -295,7 +309,7 @@ def render_readme(counts):
         name, fname = (SECTIONS[s]["name"], SECTIONS[s]["file"]) if s in SECTIONS else (MIRROR["name"], MIRROR["file"])
         cell = "<br>".join(f"{i}. [{short(d)}]({d.get('link') or scholar(d['title'])}) ({d['venue']}{', ' + d['award'] if d.get('award') else ''})"
                            for i, d in enumerate(top[s], 1))
-        T.append(f"| {s} | **{name}** | {cell} | [{fname}]({fname})<br>{counts.get(s)} papers, 2025–2027 |")
+        T.append(f"| {s} | **{name}** | {cell} | [{fname}]({fname})<br>{counts.get(s)} papers, 2025–2027{early_note(s)} |")
     path = ROOT / "README.md"
     rd = path.read_text()
     rd = re.sub(r"<!-- BEGIN SECTIONS -->.*?<!-- END SECTIONS -->",
