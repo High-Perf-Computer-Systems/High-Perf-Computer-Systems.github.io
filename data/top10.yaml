@@ -105,6 +105,23 @@ influential:
   link: https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html
   gs: 1681
   short: OpenHands
+- title: 'MapReduce: Simplified Data Processing on Large Clusters'
+  venue: OSDI 2004
+  link: https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters
+- title: Fully Homomorphic Encryption Using Ideal Lattices
+  venue: STOC 2009
+  link: https://doi.org/10.1145/1536414.1536440
+  short: Fully Homomorphic Encryption Using Ideal Lattices (Gentry)
+- title: 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture'
+  venue: ISCA 2021
+  link: https://doi.org/10.1109/ISCA52012.2021.00040
+- title: The Case for Learned Index Structures
+  venue: SIGMOD 2018
+  link: https://doi.org/10.1145/3183713.3196909
+- title: Competition-Level Code Generation with AlphaCode
+  venue: Science 2022
+  link: https://doi.org/10.1126/science.abq1158
+  short: AlphaCode
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'

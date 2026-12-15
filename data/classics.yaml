@@ -6,14 +6,14 @@ short_names: [4]
 
 from_influential:
   1: [Wait-Free Synchronization, Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors, 'Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms']
-  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language]
+  2: [Scheduling Multithreaded Computations by Work Stealing, The Implementation of the Cilk-5 Multithreaded Language, 'MapReduce: Simplified Data Processing on Large Clusters']
   3: [Dark Silicon and the End of Multicore Scaling, Benchmarking GPUs to Tune Dense Linear Algebra, 'Debunking the 100X GPU vs. CPU Myth: An Evaluation of Throughput Computing on CPU and GPU']
   4: ['PowerGraph: Distributed Graph-Parallel Computation on Natural Graphs', 'Ligra: A Lightweight Graph Processing Framework for Shared Memory', A Lightweight Infrastructure for Graph Analytics, Scalable GPU Graph Traversal, Direction-Optimizing Breadth-First Search]
   5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node']
   6: [Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
   7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning']
-  8: ['F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption']
-  9: ['OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
+  8: [Fully Homomorphic Encryption Using Ideal Lattices, 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
+  9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
 extra:
   4:
   - title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'

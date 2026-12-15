@@ -23,12 +23,14 @@ The ten papers selected for student presentations in this section. Citation coun
 
 - [Resource Management with Deep Reinforcement Learning (DeepRM)](https://doi.org/10.1145/3005745.3005750) [HotNets 2016]
 - [Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017]
+- [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018] §
 - [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018]
 - [Learning Scheduling Algorithms for Data Processing Clusters (Decima)](https://doi.org/10.1145/3341302.3342080) [SIGCOMM 2019]
 - [Neo: A Learned Query Optimizer](https://doi.org/10.14778/3342263.3342644) [VLDB 2019]
 - [Evaluating Large Language Models Trained on Code (Codex)](https://arxiv.org/abs/2107.03374) [arXiv 2021]
 - [A Graph Placement Methodology for Fast Chip Design](https://doi.org/10.1038/s41586-021-03544-w) [Nature 2021]
 - [Bao: Making Learned Query Optimization Practical](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021]
+- [Competition-Level Code Generation with AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] §
 - [Competition-Level Code Generation with AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022]
 - [Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022]
 - [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] §
