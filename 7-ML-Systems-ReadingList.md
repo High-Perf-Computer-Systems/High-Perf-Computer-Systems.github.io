@@ -9,7 +9,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | # | Paper | Venue | Citations | Award |
 |---:|---|---|---:|---|
 | 1 | [Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)](https://doi.org/10.1145/3600006.3613165) | SOSP 2023 | 10972 |  |
-| 2 | [GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers](https://arxiv.org/abs/2210.17323) | ICLR 2023 | 3806 |  |
+| 2 | [QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving](https://openreview.net/forum?id=1FfmStySS1) | MLSys 2025 | 363 |  |
 | 3 | [Efficient Streaming Language Models with Attention Sinks (StreamingLLM)](https://arxiv.org/abs/2309.17453) | ICLR 2024 | 3168 |  |
 | 4 | [AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration](https://arxiv.org/abs/2306.00978) | MLSys 2024 | 2300 | Best Paper |
 | 5 | [Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale MoE LLM Inference](https://doi.org/10.1109/ISCA66397.2026.00021) | ISCA 2026 | 9 | Best Paper |
@@ -357,9 +357,9 @@ _ML compilers, operator fusion, attention/GEMM kernel frameworks, compute-commun
 _Low-bit quantization, microscaling formats, sparsity, lossless compression of weights and KV for LLMs_
 
 1. ⭐ **AWQ: Activation-aware Weight Quantization for On-Device LLM Compression and Acceleration** [MLSys 2024] [[paper]](https://arxiv.org/abs/2306.00978) · 2360 citations (Semantic Scholar) 🏆 *Best Paper*
+1. ⭐ **QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving** [MLSys 2025] [[paper]](https://openreview.net/forum?id=1FfmStySS1) · 363 citations
 1. ⭐ **LLM.265: Video Codecs are Secretly Tensor Codecs** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756078) · 20 citations 🏆 *Best Paper* <sub>Also in: [6. Parallel Scientific Computing](6-Sci-Computing-ReadingList.md)</sub>
 1. **M2XFP: A Metadata-Augmented Microscaling Data Format for Efficient Low-bit Quantization** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790185) · 18 citations 🏆 *Best Paper Honorable Mention*
-1. **QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving** [MLSys 2025] [[paper]](https://openreview.net/forum?id=1FfmStySS1) · 363 citations
 1. **MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models** [PPoPP 2025] [[paper]](https://doi.org/10.1145/3710848.3710871) · 176 citations
 1. **LUT Tensor Core: A Software-Hardware Co-Design for LUT-Based Low-Bit LLM Inference** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731057) · 55 citations
 1. **MixLLM: LLM Quantization with Global Mixed-precision between Output-features and Highly-efficient System Design** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/a66caa1703fe34705a4368c3014c1966-Abstract-Conference.html) · 27 citations
