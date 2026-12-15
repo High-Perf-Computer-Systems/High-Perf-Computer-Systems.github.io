@@ -314,14 +314,14 @@ sections:
     venue: SIGMOD 2024
     link: https://doi.org/10.1145/3654970
     gs: 321
-  - title: 'SPFresh: Incremental In-Place Update for Billion-Scale Vector Search'
-    venue: SOSP 2023
-    link: https://doi.org/10.1145/3600006.3613166
-    gs: 218
-  - title: 'VBASE: Unifying Online Vector Similarity Search and Relational Queries via Relaxed Monotonicity'
-    venue: OSDI 2023
-    link: https://www.usenix.org/conference/osdi23/presentation/zhang-qianxi
-    gs: 196
+  - title: High-Throughput, Cost-Effective Billion-Scale Vector Search with a Single GPU
+    venue: SIGMOD 2026
+    link: https://doi.org/10.1145/3769799
+    short: GustANN
+  - title: Harmonizing Efficiency and Accuracy in Filtered Vector Search
+    venue: VLDB 2026
+    link: https://www.vldb.org/pvldb/vol19/p2059-chen.pdf
+    short: BigFANN
   - title: 'ParlayANN: Scalable and Deterministic Parallel Graph-Based Approximate Nearest Neighbor Search Algorithms'
     venue: PPoPP 2024
     link: https://arxiv.org/pdf/2305.04359.pdf
@@ -330,7 +330,7 @@ sections:
     venue: OSDI 2025
     link: https://www.usenix.org/conference/osdi25/presentation/guo
     gs: 85
-    short: PipeANN (Best-First Search aligned with SSD)
+    short: PipeANN
   - title: 'NAVIS: Concurrent Search and Update with Low Position-Seeking Overhead in On-SSD Graph-Based Vector Search'
     venue: VLDB 2027
     link: https://www.vldb.org/pvldb/vol20/p481-song.pdf
