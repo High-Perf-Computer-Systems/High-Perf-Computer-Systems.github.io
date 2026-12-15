@@ -66,7 +66,7 @@ influential:
   venue: IEEE TBD 2019
   link: https://arxiv.org/abs/1702.08734
   gs: 6829
-  short: Billion-Scale Similarity Search with GPUs (Faiss)
+  short: Faiss
 - title: 'Milvus: A Purpose-Built Vector Data Management System'
   venue: SIGMOD 2021
   link: https://doi.org/10.1145/3448016.3457550
@@ -130,6 +130,7 @@ influential:
 - title: Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA
   venue: PPoPP 2008
   link: https://doi.org/10.1145/1345206.1345220
+  s2: 1030
 - title: Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM)
   venue: SOSP 2023
   link: https://doi.org/10.1145/3600006.3613165
@@ -138,6 +139,75 @@ influential:
   venue: NeurIPS 2022
   link: https://arxiv.org/abs/2205.14135
   s2: 6273
+- title: 'Transactional Memory: Architectural Support for Lock-Free Data Structures'
+  venue: ISCA 1993
+  link: https://doi.org/10.1145/165123.165164
+  short: Transactional Memory
+  s2: 2625
+- title: In Search of an Understandable Consensus Algorithm (Raft)
+  venue: USENIX ATC 2014
+  link: https://www.usenix.org/conference/atc14/technical-sessions/presentation/ongaro
+  short: Raft
+  s2: 2999
+- title: 'Resilient Distributed Datasets: A Fault-Tolerant Abstraction for In-Memory Cluster Computing (Spark)'
+  venue: NSDI 2012
+  link: https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia
+  short: Spark
+  s2: 4974
+- title: A Bridging Model for Parallel Computation (BSP)
+  venue: CACM 1990
+  link: https://doi.org/10.1145/79173.79181
+  short: BSP
+  s2: 4333
+- title: 'Roofline: An Insightful Visual Performance Model for Multicore Architectures'
+  venue: CACM 2009
+  link: https://doi.org/10.1145/1498765.1498785
+  short: Roofline
+  s2: 1709
+- title: 'Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines'
+  venue: PLDI 2013
+  link: https://doi.org/10.1145/2491956.2462176
+  short: Halide
+  s2: 1545
+- title: Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs (HNSW)
+  venue: TPAMI 2018
+  link: https://arxiv.org/abs/1603.09320
+  short: HNSW
+  s2: 3142
+- title: Product Quantization for Nearest Neighbor Search
+  venue: TPAMI 2011
+  link: https://doi.org/10.1109/TPAMI.2010.57
+  short: Product Quantization
+  s2: 4092
+- title: Anatomy of High-Performance Matrix Multiplication
+  venue: TOMS 2008
+  link: https://doi.org/10.1145/1356052.1356053
+  short: Anatomy of High-Performance GEMM
+  s2: 888
+- title: The Design and Implementation of FFTW3
+  venue: Proc. IEEE 2005
+  link: https://doi.org/10.1109/JPROC.2004.840301
+  short: FFTW3
+  s2: 5397
+- title: 'Path ORAM: An Extremely Simple Oblivious RAM Protocol'
+  venue: CCS 2013
+  link: https://doi.org/10.1145/2508859.2516660
+  short: Path ORAM
+  s2: 1188
+- title: 'SCONE: Secure Linux Containers with Intel SGX'
+  venue: OSDI 2016
+  link: https://www.usenix.org/conference/osdi16/technical-sessions/presentation/arnautov
+  short: SCONE
+- title: Learning to Optimize Tensor Programs (AutoTVM)
+  venue: NeurIPS 2018
+  link: https://arxiv.org/abs/1805.08166
+  short: AutoTVM
+  s2: 548
+- title: 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?'
+  venue: ICLR 2024
+  link: https://arxiv.org/abs/2310.06770
+  short: SWE-bench
+  s2: 5502
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'

@@ -126,7 +126,7 @@ def top_block(sec):
     by_title = {d["title"]: d for d in influential}
     cl = [by_title[t] for t in (classics_cfg["from_influential"].get(sec) or [])]
     ex = (classics_cfg.get("extra") or {}).get(sec) or []
-    name = short if sec in (classics_cfg.get("short_names") or []) else (lambda d: d["title"])
+    name = short
 
     def cites(d):
         if d.get("gs") is not None:
