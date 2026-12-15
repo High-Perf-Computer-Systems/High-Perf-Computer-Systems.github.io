@@ -19,28 +19,28 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency](https://doi.org/10.1109/HPCA61900.2025.00102) | HPCA 2025 | 471 | Best Paper |
 | 10 | [FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving](https://openreview.net/forum?id=RXPofAsL8F) | MLSys 2025 | 513 | Outstanding Paper |
 
-**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also listed as influential papers in the [course README](README.md).
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [Large Scale Distributed Deep Networks (DistBelief)](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012]
-- [Scaling Distributed Machine Learning with the Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014]
-- [TensorFlow: A System for Large-Scale Machine Learning](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016]
-- [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](https://arxiv.org/abs/1510.00149) [ICLR 2016]
-- [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016]
-- [Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016]
-- [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://doi.org/10.1145/3079856.3080246) [ISCA 2017]
-- [TVM: An Automated End-to-End Optimizing Compiler for Deep Learning](https://www.usenix.org/conference/osdi18/presentation/chen) [OSDI 2018] §
-- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018]
-- [Ray: A Distributed Framework for Emerging AI Applications](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018]
-- [PyTorch: An Imperative Style, High-Performance Deep Learning Library](https://arxiv.org/abs/1912.01703) [NeurIPS 2019]
-- [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](https://arxiv.org/abs/1811.06965) [NeurIPS 2019]
-- [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://doi.org/10.1109/SC41405.2020.00024) [SC 2020] §
-- [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021] §
-- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668) [ICLR 2021]
-- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021]
-- [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) [JMLR 2022]
+- [Large Scale Distributed Deep Networks (DistBelief)](https://papers.nips.cc/paper/2012/hash/6aca97005c68f1206823815f66102863-Abstract.html) [NeurIPS 2012] · 4,383 citations (Semantic Scholar)
+- [Scaling Distributed Machine Learning with the Parameter Server](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/li_mu) [OSDI 2014] · 2,064 citations (Semantic Scholar)
+- [TensorFlow: A System for Large-Scale Machine Learning](https://www.usenix.org/conference/osdi16/technical-sessions/presentation/abadi) [OSDI 2016] · 19,676 citations (Semantic Scholar)
+- [Deep Compression: Compressing Deep Neural Networks with Pruning, Trained Quantization and Huffman Coding](https://arxiv.org/abs/1510.00149) [ICLR 2016] · 11,005 citations (Semantic Scholar)
+- [EIE: Efficient Inference Engine on Compressed Deep Neural Network](https://doi.org/10.1109/ISCA.2016.30) [ISCA 2016] · 2,675 citations (Semantic Scholar)
+- [Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks](https://doi.org/10.1109/ISCA.2016.40) [ISCA 2016] · 1,724 citations (Semantic Scholar)
+- [In-Datacenter Performance Analysis of a Tensor Processing Unit](https://doi.org/10.1145/3079856.3080246) [ISCA 2017] · 5,705 citations (Semantic Scholar)
+- [TVM: An Automated End-to-End Optimizing Compiler for Deep Learning](https://www.usenix.org/conference/osdi18/presentation/chen) [OSDI 2018] · 2,403 citations §
+- [Mixed Precision Training](https://arxiv.org/abs/1710.03740) [ICLR 2018] · 2,831 citations (Semantic Scholar)
+- [Ray: A Distributed Framework for Emerging AI Applications](https://www.usenix.org/conference/osdi18/presentation/moritz) [OSDI 2018] · 1,914 citations (Semantic Scholar)
+- [PyTorch: An Imperative Style, High-Performance Deep Learning Library](https://arxiv.org/abs/1912.01703) [NeurIPS 2019] · 59,544 citations (Semantic Scholar) §
+- [GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism](https://arxiv.org/abs/1811.06965) [NeurIPS 2019] · 2,452 citations (Semantic Scholar)
+- [ZeRO: Memory Optimizations Toward Training Trillion Parameter Models](https://arxiv.org/abs/1910.02054) [SC 2020] · 2,348 citations §
+- [ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning](https://doi.org/10.1145/3458817.3476205) [SC 2021] · 613 citations
+- [GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding](https://arxiv.org/abs/2006.16668) [ICLR 2021] · 2,724 citations (Semantic Scholar)
+- [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://doi.org/10.1145/3458817.3476209) [SC 2021] · 1,577 citations (Semantic Scholar)
+- [Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity](https://arxiv.org/abs/2101.03961) [JMLR 2022] · 5,729 citations (Semantic Scholar)
 - [LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale](https://arxiv.org/abs/2208.07339) [NeurIPS 2022]
-- [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022]
-- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022]
+- [Orca: A Distributed Serving System for Transformer-Based Generative Models](https://www.usenix.org/conference/osdi22/presentation/yu) [OSDI 2022] · 1,204 citations (Semantic Scholar)
+- [FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness](https://arxiv.org/abs/2205.14135) [NeurIPS 2022] · 6,273 citations (Semantic Scholar)
 
 <a name="readme-index"></a>
 

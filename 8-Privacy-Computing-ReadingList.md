@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [LÆGIS: Pinpointing and Addressing Performance Overheads of GPU-Based Confidential Computing](https://doi.org/10.1109/ISCA66397.2026.00046) | ISCA 2026 | 2 |  |
 | 10 | [Scalable Zero-knowledge Proof Made Easy](https://chenxuhao.github.io/docs/hpca-2027.pdf) | HPCA 2027 | – |  |
 
-**Classic background** (also listed as influential papers in the [course README](README.md)): [Fully Homomorphic Encryption Using Ideal Lattices](https://doi.org/10.1145/1536414.1536440) [STOC 2009]; [F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption](https://doi.org/10.1145/3466752.3480070) [MICRO 2021]; [PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture](https://doi.org/10.1109/ISCA52012.2021.00040) [ISCA 2021].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Fully Homomorphic Encryption Using Ideal Lattices](https://doi.org/10.1145/1536414.1536440) [STOC 2009] · 7,517 citations (Semantic Scholar); [F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption](https://doi.org/10.1145/3466752.3480070) [MICRO 2021] · 436 citations; [PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture](https://doi.org/10.1109/ISCA52012.2021.00040) [ISCA 2021] · 123 citations (Semantic Scholar).
 
 <a name="readme-index"></a>
 

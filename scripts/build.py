@@ -127,14 +127,19 @@ def top_block(sec):
     cl = [by_title[t] for t in (classics_cfg["from_influential"].get(sec) or [])]
     ex = (classics_cfg.get("extra") or {}).get(sec) or []
     name = short if sec in (classics_cfg.get("short_names") or []) else (lambda d: d["title"])
+
+    def cites(d):
+        if d.get("gs") is not None:
+            return f" · {d['gs']:,} citations"
+        return f" · {d['s2']:,} citations (Semantic Scholar)" if d.get("s2") is not None else ""
     if not ex:
-        out += ["", "**Classic background** (also listed as influential papers in the [course README](README.md)): " +
-                "; ".join(f"[{name(d)}]({d['link']}) [{d['venue']}]" for d in cl) + ".", ""]
+        out += ["", "**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): " +
+                "; ".join(f"[{name(d)}]({d['link']}) [{d['venue']}]{cites(d)}" for d in cl) + ".", ""]
     else:
-        out += ["", "**Classic background.** Foundational papers to know before reading this section, oldest first." +
+        out += ["", "**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked." +
                 (" Papers marked § are also listed as influential papers in the [course README](README.md)." if cl else ""), ""]
         allc = sorted([dict(d, s0=True) for d in cl] + ex, key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1)))
-        out += [f"- [{name(d)}]({d['link']}) [{d['venue']}]{' §' if d.get('s0') else ''}" for d in allc] + [""]
+        out += [f"- [{name(d)}]({d['link']}) [{d['venue']}]{cites(d)}{' §' if d.get('s0') else ''}" for d in allc] + [""]
     return out
 
 

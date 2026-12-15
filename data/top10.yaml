@@ -61,6 +61,7 @@ influential:
 - title: Direction-Optimizing Breadth-First Search
   venue: SC 2012
   link: https://doi.org/10.1109/SC.2012.50
+  s2: 607
 - title: Billion-Scale Similarity Search with GPUs
   venue: IEEE TBD 2019
   link: https://arxiv.org/abs/1702.08734
@@ -90,12 +91,8 @@ influential:
   gs: 2403
 - title: 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models'
   venue: SC 2020
-  link: https://doi.org/10.1109/SC41405.2020.00024
+  link: https://arxiv.org/abs/1910.02054
   gs: 2348
-- title: 'ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning'
-  venue: SC 2021
-  link: https://doi.org/10.1145/3458817.3476205
-  gs: 613
 - title: 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption'
   venue: MICRO 2021
   link: https://doi.org/10.1145/3466752.3480070
@@ -108,20 +105,32 @@ influential:
 - title: 'MapReduce: Simplified Data Processing on Large Clusters'
   venue: OSDI 2004
   link: https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters
+  s2: 27055
 - title: Fully Homomorphic Encryption Using Ideal Lattices
   venue: STOC 2009
   link: https://doi.org/10.1145/1536414.1536440
   short: Fully Homomorphic Encryption Using Ideal Lattices (Gentry)
+  s2: 7517
 - title: 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture'
   venue: ISCA 2021
   link: https://doi.org/10.1109/ISCA52012.2021.00040
+  s2: 123
 - title: The Case for Learned Index Structures
   venue: SIGMOD 2018
   link: https://doi.org/10.1145/3183713.3196909
+  s2: 1371
 - title: Competition-Level Code Generation with AlphaCode
   venue: Science 2022
   link: https://doi.org/10.1126/science.abq1158
   short: AlphaCode
+  s2: 2806
+- title: 'PyTorch: An Imperative Style, High-Performance Deep Learning Library'
+  venue: NeurIPS 2019
+  link: https://arxiv.org/abs/1912.01703
+  s2: 59544
+- title: Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA
+  venue: PPoPP 2008
+  link: https://doi.org/10.1145/1345206.1345220
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -307,11 +316,9 @@ sections:
     venue: VLDB 2025
     link: https://arxiv.org/abs/2405.03488
     gs: 14
-  - title: 'UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees'
-    venue: PPoPP 2026
-    link: https://doi.org/10.1145/3774934.3786431
-    award: Best Paper Nominee
-    gs: 2
+  - title: Hybrid-Sketching Methods for Dynamic Connectivity on Sparse Graphs
+    venue: SIGMOD 2027
+    link: https://arxiv.org/abs/2605.15173
   - title: 'CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM'
     venue: ASPLOS 2026
     link: https://doi.org/10.1145/3779212.3790142

@@ -19,7 +19,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [Binary Compatible Critical Section Delegation](https://doi.org/10.1145/3774934.3786439) | PPoPP 2026 | 1 | Best Paper |
 | 10 | [Attack of the Bubbles: Straggler-Resilient Pipeline Parallelism for Large Model Training](https://www.usenix.org/conference/nsdi26/presentation/wu-tianyuan) | NSDI 2026 | 9 | Outstanding Paper |
 
-**Classic background** (also listed as influential papers in the [course README](README.md)): [Wait-Free Synchronization](https://doi.org/10.1145/114005.102808) [TOPLAS 1991]; [Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors](https://doi.org/10.1145/103727.103729) [TOCS 1991]; [Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms](https://doi.org/10.1145/248052.248106) [PODC 1996].
+**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Wait-Free Synchronization](https://doi.org/10.1145/114005.102808) [TOPLAS 1991] · 2,064 citations; [Algorithms for Scalable Synchronization on Shared-Memory Multiprocessors](https://doi.org/10.1145/103727.103729) [TOCS 1991] · 1,497 citations; [Simple, Fast, and Practical Non-Blocking and Blocking Concurrent Queue Algorithms](https://doi.org/10.1145/248052.248106) [PODC 1996] · 969 citations.
 
 <a name="readme-index"></a>
 

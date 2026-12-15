@@ -19,19 +19,19 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [SmoothE: Differentiable E-Graph Extraction](https://doi.org/10.1145/3669940.3707262) | ASPLOS 2025 | 32 | Best Paper |
 | 10 | [KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta](https://doi.org/10.1109/ISCA66397.2026.00063) | ISCA 2026 | 51 |  |
 
-**Classic background.** Foundational papers to know before reading this section, oldest first. Papers marked § are also listed as influential papers in the [course README](README.md).
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
-- [Resource Management with Deep Reinforcement Learning (DeepRM)](https://doi.org/10.1145/3005745.3005750) [HotNets 2016]
-- [Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017]
-- [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018] §
-- [Learning Scheduling Algorithms for Data Processing Clusters (Decima)](https://doi.org/10.1145/3341302.3342080) [SIGCOMM 2019]
-- [Neo: A Learned Query Optimizer](https://doi.org/10.14778/3342263.3342644) [VLDB 2019]
-- [Evaluating Large Language Models Trained on Code (Codex)](https://arxiv.org/abs/2107.03374) [arXiv 2021]
-- [A Graph Placement Methodology for Fast Chip Design](https://doi.org/10.1038/s41586-021-03544-w) [Nature 2021]
-- [Bao: Making Learned Query Optimization Practical](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021]
-- [Competition-Level Code Generation with AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] §
-- [Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022]
-- [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] §
+- [Resource Management with Deep Reinforcement Learning (DeepRM)](https://doi.org/10.1145/3005745.3005750) [HotNets 2016] · 1,546 citations (Semantic Scholar)
+- [Automatic Database Management System Tuning Through Large-scale Machine Learning (OtterTune)](https://doi.org/10.1145/3035918.3064029) [SIGMOD 2017] · 756 citations (Semantic Scholar)
+- [The Case for Learned Index Structures](https://doi.org/10.1145/3183713.3196909) [SIGMOD 2018] · 1,371 citations (Semantic Scholar) §
+- [Learning Scheduling Algorithms for Data Processing Clusters (Decima)](https://doi.org/10.1145/3341302.3342080) [SIGCOMM 2019] · 930 citations (Semantic Scholar)
+- [Neo: A Learned Query Optimizer](https://doi.org/10.14778/3342263.3342644) [VLDB 2019] · 587 citations (Semantic Scholar)
+- [Evaluating Large Language Models Trained on Code (Codex)](https://arxiv.org/abs/2107.03374) [arXiv 2021] · 13,422 citations (Semantic Scholar)
+- [A Graph Placement Methodology for Fast Chip Design](https://doi.org/10.1038/s41586-021-03544-w) [Nature 2021] · 898 citations (Semantic Scholar)
+- [Bao: Making Learned Query Optimization Practical](https://doi.org/10.1145/3448016.3452838) [SIGMOD 2021] · 397 citations (Semantic Scholar)
+- [Competition-Level Code Generation with AlphaCode](https://doi.org/10.1126/science.abq1158) [Science 2022] · 2,806 citations (Semantic Scholar) §
+- [Discovering Faster Matrix Multiplication Algorithms with Reinforcement Learning (AlphaTensor)](https://doi.org/10.1038/s41586-022-05172-4) [Nature 2022] · 820 citations (Semantic Scholar)
+- [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html) [ICLR 2025] · 1,681 citations §
 
 <a name="readme-index"></a>
 
