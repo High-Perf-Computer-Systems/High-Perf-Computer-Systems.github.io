@@ -12,7 +12,7 @@ from_influential:
   5: [Billion-Scale Similarity Search with GPUs, 'Milvus: A Purpose-Built Vector Data Management System', 'DiskANN: Fast Accurate Billion-point Nearest Neighbor Search on a Single Node']
   6: [Benchmarking GPUs to Tune Dense Linear Algebra, Implementing Sparse Matrix-Vector Multiplication on Throughput-Oriented Processors, Optimization of Sparse Matrix-Vector Multiplication on Emerging Multicore Platforms]
   7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library']
-  8: [Fully Homomorphic Encryption Using Ideal Lattices, 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
+  8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture']
   9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents']
 extra:
   4:
@@ -81,6 +81,7 @@ extra:
   - title: 'LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale'
     venue: NeurIPS 2022
     link: https://arxiv.org/abs/2208.07339
+    s2: 1541
   - title: 'Orca: A Distributed Serving System for Transformer-Based Generative Models'
     venue: OSDI 2022
     link: https://www.usenix.org/conference/osdi22/presentation/yu
@@ -122,3 +123,20 @@ extra:
     venue: SIGMOD 2021
     link: https://doi.org/10.1145/3448016.3452838
     s2: 397
+  8:
+  - title: 'CHET: An Optimizing Compiler for Fully-Homomorphic Neural-Network Inferencing'
+    venue: PLDI 2019
+    link: https://doi.org/10.1145/3314221.3314628
+    s2: 319
+  - title: 'HEAX: An Architecture for Computing on Encrypted Data'
+    venue: ASPLOS 2020
+    link: https://doi.org/10.1145/3373376.3378523
+    s2: 307
+  - title: Over 100x Faster Bootstrapping in Fully Homomorphic Encryption through Memory-centric Optimization with GPUs
+    venue: TCHES 2021
+    link: https://doi.org/10.46586/tches.v2021.i4.114-148
+    s2: 247
+  - title: 'CraterLake: A Hardware Accelerator for Efficient Unbounded Computation on Encrypted Data'
+    venue: ISCA 2022
+    link: https://doi.org/10.1145/3470496.3527393
+    s2: 304

@@ -106,11 +106,10 @@ influential:
   venue: OSDI 2004
   link: https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters
   s2: 27055
-- title: Fully Homomorphic Encryption Using Ideal Lattices
-  venue: STOC 2009
-  link: https://doi.org/10.1145/1536414.1536440
-  short: Fully Homomorphic Encryption Using Ideal Lattices (Gentry)
-  s2: 7517
+- title: 'Gazelle: A Low Latency Framework for Secure Neural Network Inference'
+  venue: USENIX Security 2018
+  link: https://www.usenix.org/conference/usenixsecurity18/presentation/juvekar
+  s2: 1213
 - title: 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture'
   venue: ISCA 2021
   link: https://doi.org/10.1109/ISCA52012.2021.00040

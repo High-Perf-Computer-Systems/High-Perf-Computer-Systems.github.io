@@ -309,7 +309,7 @@ def early_note(sec):
 
 
 def render_readme(counts):
-    T = ["| # | Section | Suggested papers | Influential Papers and More Papers |", "|---:|---|---|---|"]
+    T = ["| # | Section | Suggested Paper Reading | Influential Papers and More Papers |", "|---:|---|---|---|"]
     by_title = {d["title"]: d for d in influential}
     for s in range(1, 10):
         name, fname = (SECTIONS[s]["name"], SECTIONS[s]["file"]) if s in SECTIONS else (MIRROR["name"], MIRROR["file"])
