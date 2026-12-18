@@ -11,6 +11,7 @@ from_influential:
   7: ['TVM: An Automated End-to-End Optimizing Compiler for Deep Learning', 'ZeRO: Memory Optimizations Toward Training Trillion Parameter Models', 'PyTorch: An Imperative Style, High-Performance Deep Learning Library', Efficient Memory Management for Large Language Model Serving with PagedAttention (vLLM), 'FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness']
   8: ['Gazelle: A Low Latency Framework for Secure Neural Network Inference', 'F1: A Fast and Programmable Accelerator for Fully Homomorphic Encryption', 'PipeZK: Accelerating Zero-Knowledge Proof with a Pipelined Architecture', 'Path ORAM: An Extremely Simple Oblivious RAM Protocol', 'SCONE: Secure Linux Containers with Intel SGX']
   9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents', Learning to Optimize Tensor Programs (AutoTVM), 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?']
+  10: ['Why Systolic Architectures?', 'Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks', The Tensor Algebra Compiler (TACO), A New Golden Age for Computer Architecture, 'MLIR: Scaling Compiler Infrastructure for Domain Specific Computation']
 extra:
   4:
   - title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
@@ -138,3 +139,33 @@ extra:
     venue: ISCA 2022
     link: https://doi.org/10.1145/3470496.3527393
     gs: 402
+  10:
+  - title: A Practical Automatic Polyhedral Parallelizer and Locality Optimizer (PLuTo)
+    venue: PLDI 2008
+    link: https://doi.org/10.1145/1375581.1375595
+    gs: 1370
+  - title: 'Chisel: Constructing Hardware in a Scala Embedded Language'
+    venue: DAC 2012
+    link: https://doi.org/10.1145/2228360.2228584
+    gs: 1783
+  - title: 'DianNao: A Small-Footprint High-Throughput Accelerator for Ubiquitous Machine-Learning'
+    venue: ASPLOS 2014
+    link: https://doi.org/10.1145/2541940.2541967
+    gs: 2321
+  - title: In-Datacenter Performance Analysis of a Tensor Processing Unit
+    venue: ISCA 2017
+    link: https://doi.org/10.1145/3079856.3080246
+    short: TPU
+    gs: 8131
+  - title: 'Plasticine: A Reconfigurable Architecture for Parallel Patterns'
+    venue: ISCA 2017
+    link: https://doi.org/10.1145/3079856.3080256
+    gs: 486
+  - title: 'Spatial: A Language and Compiler for Application Accelerators'
+    venue: PLDI 2018
+    link: https://doi.org/10.1145/3192366.3192379
+    gs: 369
+  - title: 'egg: Fast and Extensible Equality Saturation'
+    venue: POPL 2021
+    link: https://doi.org/10.1145/3434304
+    gs: 510

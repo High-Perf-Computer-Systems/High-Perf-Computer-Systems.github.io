@@ -209,6 +209,28 @@ influential:
   link: https://arxiv.org/abs/2310.06770
   short: SWE-bench
   gs: 6859
+- title: Why Systolic Architectures?
+  venue: IEEE Computer 1982
+  link: https://doi.org/10.1109/MC.1982.1653825
+  gs: 3686
+- title: 'Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks'
+  venue: ISCA 2016
+  link: https://ieeexplore.ieee.org/abstract/document/7738524/
+  gs: 2466
+- title: The Tensor Algebra Compiler (TACO)
+  venue: OOPSLA 2017
+  link: https://doi.org/10.1145/3133901
+  gs: 695
+- title: A New Golden Age for Computer Architecture
+  venue: CACM 2019
+  link: https://doi.org/10.1145/3282307
+  short: A New Golden Age for Computer Architecture
+  gs: 1303
+- title: 'MLIR: Scaling Compiler Infrastructure for Domain Specific Computation'
+  venue: CGO 2021
+  link: https://doi.org/10.1109/CGO51591.2021.9370308
+  gs: 1346
+
 sections:
   1:
   - title: 'OSCAR: O(1)-Step Convergence and Readily-deployable Congestion Control'
@@ -649,3 +671,54 @@ sections:
     venue: ISCA 2026
     link: https://doi.org/10.1109/ISCA66397.2026.00063
     gs: 51
+  10:
+  - title: 'RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning'
+    venue: ASPLOS 2023
+    link: https://doi.org/10.1145/3582016.3582034
+    award: Distinguished Paper
+    gs: 52
+  - title: Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors (Isaria)
+    venue: ASPLOS 2024
+    link: https://doi.org/10.1145/3617232.3624873
+    award: Best Paper
+    gs: 36
+  - title: Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology
+    venue: HPCA 2024
+    link: https://doi.org/10.1109/HPCA57654.2024.00029
+    award: Best Paper
+    short: Pathfinding Future PIM Architectures
+    gs: 114
+  - title: 'Fusion-3D: Integrated Acceleration for Instant 3D Reconstruction and Real-Time Rendering'
+    venue: MICRO 2024
+    link: https://doi.org/10.1109/MICRO61859.2024.00016
+    award: Best Paper
+    gs: 26
+  - title: 'Exo 2: Growing a Scheduling Language'
+    venue: ASPLOS 2025
+    link: https://doi.org/10.1145/3669940.3707218
+    gs: 35
+  - title: 'BitMoD: Bit-serial Mixture-of-Datatype LLM Acceleration'
+    venue: HPCA 2025
+    link: https://doi.org/10.1109/HPCA61900.2025.00084
+    gs: 68
+  - title: Flexing RISC-V Instruction Subset Processors to Extreme Edge
+    venue: MICRO 2025
+    link: https://doi.org/10.1145/3725843.3756036
+    award: Best Paper
+    short: Flexing RISC-V Instruction Subset Processors
+    gs: 14
+  - title: 'Linear Layouts: Robust Code Generation of Efficient Tensor Computation Using F₂'
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3760250.3762221
+    award: Best Paper Honorable Mention
+    gs: 27
+  - title: Finding Reusable Instructions via E-Graph Anti-Unification
+    venue: ASPLOS 2026
+    link: https://doi.org/10.1145/3779212.3790162
+    award: Best Paper
+    short: E-Graph Anti-Unification
+    gs: 7
+  - title: 'MPK: A Compiler and Runtime for Mega-Kernelizing Tensor Programs'
+    venue: OSDI 2026
+    link: https://www.usenix.org/conference/osdi26/presentation/cheng
+    gs: 45

@@ -59,6 +59,7 @@
   year: 2023
   sections:
     3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    10: HDLs, HLS and Hardware Generators
   url: https://doi.org/10.1145/3582016.3582035
   s2: 23
 
@@ -99,6 +100,7 @@
   year: 2023
   sections:
     3: Heterogeneous Systems and Compiler/Runtime Support
+    10: General-Purpose Optimizing Compilation
   url: https://doi.org/10.1145/3575693.3575727
   s2: 49
 
@@ -107,7 +109,9 @@
   year: 2023
   sections:
     2: Parallel Execution Models and Deterministic Runtimes
+    10: HDLs, HLS and Hardware Generators
   url: https://doi.org/10.1145/3582016.3582034
+  gs: 52
   s2: 35
 
 - title: Efficiently Scaling Transformer Inference
@@ -193,6 +197,7 @@
   year: 2023
   sections:
     8: PQC and Cryptographic Kernel Acceleration
+    10: Compiler Infrastructure, IRs and Equality Saturation
   url: https://doi.org/10.1145/3591272
   s2: 17
 
@@ -201,5 +206,6 @@
   year: 2023
   sections:
     6: Sparse Kernels on CPUs and GPUs
+    10: Tensor, Sparse and Kernel Programming Languages
   url: https://doi.org/10.1145/3591236
   s2: 39

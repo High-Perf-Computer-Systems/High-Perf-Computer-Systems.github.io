@@ -1,6 +1,6 @@
 # Maintaining the reading lists
 
-The section pages (`1-…md` to `9-…md`) and the table in `README.md` are generated. Edit the data, not the pages.
+The section pages (`1-…md` to `10-…md`) and the table in `README.md` are generated. Edit the data, not the pages.
 
 ## Monthly updates
 

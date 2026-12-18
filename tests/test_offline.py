@@ -44,6 +44,9 @@ def test_classifier_rules():
     assert 4 not in relevance("Graph-Based ANNS on SSDs", cfg)  # vector search is section 5
     assert 6 not in relevance("Han Huang, Lanshu Huang, Yutong Lu", cfg)  # surname, not LU factorization
     assert classify("Speculative Decoding with Mixture-of-Experts", 7, cfg).startswith("MoE")
+    assert relevance("Exo 2: Growing a Scheduling Language", cfg).get(10) == "strong"
+    assert 10 not in relevance("A Compiler for Neutral Atom Quantum Computers", cfg)  # quantum compilers are section 6
+    assert classify("Slotted E-Graphs: First-Class Support for (Bound) Variables in E-Graphs", 10, cfg).startswith("Compiler Infrastructure")
 
 
 def test_official_page_parser_skips_author_lines():

@@ -82,6 +82,7 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** MICRO 2026.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -135,7 +136,7 @@ _FHE ASIC/FPGA/near-memory accelerators, TFHE and CKKS hardware_
 
 **ISCA 2026**
 
-- **AutoFHE: An Automatic Hardware Generation Framework for Domain-Specific FHE Accelerators** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00089)
+- **AutoFHE: An Automatic Hardware Generation Framework for Domain-Specific FHE Accelerators** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00089) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **FlashTFHE: A Scalable Architecture for Efficient Multi-Bit Fully Homomorphic Encryption** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00137)
 - **He2: A Communication-Light Heterogeneous Architecture for Efficient Fully Homomorphic Encryption** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00139)
 - **Unlocking Pipeline Parallelism for Bootstrapping: A Pipelined Multi-Chiplet TFHE Accelerator** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00138)
@@ -178,7 +179,7 @@ _GPU FHE libraries, TFHE bootstrapping, multi-GPU/multi-chip encrypted inference
 
 **ASPLOS 2026**
 
-- **A Framework for Developing and Optimizing Fully Homomorphic Encryption Programs on GPUs** [[paper]](https://doi.org/10.1145/3779212.3790120)
+- **A Framework for Developing and Optimizing Fully Homomorphic Encryption Programs on GPUs** [[paper]](https://doi.org/10.1145/3779212.3790120) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - ⭐ **Cheddar: A Swift Fully Homomorphic Encryption Library Designed for GPU Architectures** [[paper]](https://doi.org/10.1145/3760250.3762223)
 - **Maverick: Rethinking TFHE Bootstrapping on GPUs via Algorithm-Hardware Co-Design** [[paper]](https://doi.org/10.1145/3779212.3790186)
 
@@ -239,9 +240,9 @@ _Bootstrapping management, FHE compilers/frameworks, HE private inference protoc
 
 **ASPLOS 2025**
 
-- **HALO: Loop-aware Bootstrapping Management for Fully Homomorphic Encryption** [[paper]](https://doi.org/10.1145/3669940.3707275)
-- ⭐ **Orion: A Fully Homomorphic Encryption Framework for Deep Learning** [[paper]](https://doi.org/10.1145/3676641.3716008) 🏆 *Best Paper*
-- **ReSBM: Region-based Scale and Minimal-Level Bootstrapping Management for FHE via Min-Cut** [[paper]](https://doi.org/10.1145/3669940.3707276)
+- **HALO: Loop-aware Bootstrapping Management for Fully Homomorphic Encryption** [[paper]](https://doi.org/10.1145/3669940.3707275) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- ⭐ **Orion: A Fully Homomorphic Encryption Framework for Deep Learning** [[paper]](https://doi.org/10.1145/3676641.3716008) 🏆 *Best Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **ReSBM: Region-based Scale and Minimal-Level Bootstrapping Management for FHE via Min-Cut** [[paper]](https://doi.org/10.1145/3669940.3707276) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -313,7 +314,7 @@ _Post-quantum signatures, pairing and generic crypto kernels on CPU/GPU/ASIC_
 
 **ISCA 2025**
 
-- **Finesse: An Agile Design Framework for Pairing-based Cryptography via Software/Hardware Co-Design** [[paper]](https://doi.org/10.1145/3695053.3731033)
+- **Finesse: An Agile Design Framework for Pairing-based Cryptography via Software/Hardware Co-Design** [[paper]](https://doi.org/10.1145/3695053.3731033) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **MICRO 2025**
 
@@ -321,7 +322,7 @@ _Post-quantum signatures, pairing and generic crypto kernels on CPU/GPU/ASIC_
 
 **PLDI 2023**
 
-- **CryptOpt: Verified Compilation with Randomized Program Search for Cryptographic Primitives** [[paper]](https://doi.org/10.1145/3591272) 🏆 *Distinguished Paper*
+- **CryptOpt: Verified Compilation with Randomized Program Search for Cryptographic Primitives** [[paper]](https://doi.org/10.1145/3591272) 🏆 *Distinguished Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 

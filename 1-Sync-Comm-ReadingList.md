@@ -66,6 +66,7 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** MICRO 2026.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -142,7 +143,7 @@ _Locks, reader-writer locks, delegation, atomic instructions and cache-coherence
 
 **ASPLOS 2025**
 
-- **RANGE-BLOCKS: A Synchronization Facility for Domain-Specific Architectures** [[paper]](https://doi.org/10.1145/3669940.3707225)
+- **RANGE-BLOCKS: A Synchronization Facility for Domain-Specific Architectures** [[paper]](https://doi.org/10.1145/3669940.3707225) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **VLDB 2025**
 
@@ -337,7 +338,7 @@ _Linearizability/atomicity monitoring, data-race detection and fixing, memory mo
 
 - **Fast Atomicity Monitoring** [[paper]](https://doi.org/10.1145/3808248)
 - **Fixed Parameter Tractable Linearizability Monitoring** [[paper]](https://doi.org/10.1145/3808315)
-- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **SuperCollider: Scalable and Effective Data Race Detection for CUDA** [[paper]](https://doi.org/10.1145/3808339)
 
 **ASPLOS 2025**
@@ -487,7 +488,7 @@ _Communication-computation overlap, MoE/expert-parallel communication, training 
 **MLSys 2025**
 
 - ⭐ **COMET: Fine-grained Computation-communication Overlapping for Mixture-of-Experts** [[paper]](https://openreview.net/forum?id=fGgQS5VW09) 🏆 *Outstanding Paper Honorable Mention* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
-- **TileLink: Generating Efficient Compute-Communication Overlapping Kernels using Tile-Centric Primitives** [[paper]](https://openreview.net/forum?id=ccjvBkTRRe)
+- **TileLink: Generating Efficient Compute-Communication Overlapping Kernels using Tile-Centric Primitives** [[paper]](https://openreview.net/forum?id=ccjvBkTRRe) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **ISCA 2025**
 

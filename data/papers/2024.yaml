@@ -65,6 +65,9 @@
   year: 2024
   sections:
     3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3617232.3624873
+  gs: 36
   s2: 15
 
 - title: 'Centauri: Enabling Efficient Scheduling for Communication-Computation Overlap in Large Model Training via Communication Partitioning'
@@ -113,7 +116,9 @@
   year: 2024
   sections:
     7: ML Accelerators, PIM & Wafer-Scale Architectures
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
   url: https://doi.org/10.1109/MICRO61859.2024.00016
+  gs: 26
   s2: 19
 
 - title: Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology
@@ -121,7 +126,9 @@
   year: 2024
   sections:
     3: Software for Processing-in-Memory and Near-Memory Computing
+    10: Processing-in-Memory and Near-Data Architectures
   url: https://doi.org/10.1109/HPCA57654.2024.00029
+  gs: 114
   s2: 81
 
 - title: Boosting Earth System Model Outputs and Saving PetaBytes in Their Storage Using Exascale Climate Emulators

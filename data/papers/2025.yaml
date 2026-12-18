@@ -258,6 +258,7 @@
   year: 2025
   sections:
     7: ML Compilers & GPU Kernels
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3731569.3764840
   gs: 5
   s2: 5
@@ -382,6 +383,7 @@
   sections:
     7: ML Compilers & GPU Kernels
     9: Tensor-Program Search and Compiler Autotuning
+    10: Compiler Infrastructure, IRs and Equality Saturation
   url: https://www.usenix.org/conference/osdi25/presentation/wu-mengdi
   gs: 100
   s2: 93
@@ -414,6 +416,7 @@
   year: 2025
   sections:
     7: ML Compilers & GPU Kernels
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://www.usenix.org/conference/osdi25/presentation/cheng
   gs: 17
   s2: 15
@@ -424,6 +427,13 @@
   sections:
     3: Profiling, Performance Modeling and Simulation
   url: https://www.usenix.org/conference/osdi25/presentation/park-sujin
+
+- title: 'QiMeng-Xpiler: Transcompiling Tensor Programs for Deep Learning Systems with a Neural-Symbolic Approach'
+  venue: OSDI
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://www.usenix.org/conference/osdi25/presentation/dong
 
 - title: 'QOS: Quantum Operating System'
   venue: OSDI
@@ -585,6 +595,7 @@
   year: 2025
   sections:
     3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    10: DSLs for Data, Cryptography and Other Domains
   url: https://www.usenix.org/conference/nsdi25/presentation/lin-jiaxin
 
 - title: 'eTran: Extensible Kernel Transport with eBPF'
@@ -733,6 +744,14 @@
   url: https://doi.org/10.1145/3669940.3707241
   gs: 17
 
+- title: Accelerating Retrieval-Augmented Generation
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3669940.3707264
+  s2: 63
+
 - title: Affinity-based Optimizations for TFHE on Processing-in-DRAM
   venue: ASPLOS
   year: 2025
@@ -753,6 +772,14 @@
   sections:
     8: Zero-Knowledge Proof Systems and Accelerators
   url: https://doi.org/10.1145/3669940.3707270
+
+- title: 'Be CIM or Be Memory: A Dual-mode-aware DNN Compiler for CIM Accelerators'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3676641.3716248
+  s2: 3
 
 - title: 'BQSim: GPU-accelerated Batch Quantum Circuit Simulation using Decision Diagram'
   venue: ASPLOS
@@ -803,7 +830,9 @@
   year: 2025
   sections:
     2: Work Stealing and Task-Based Runtimes
+    10: General-Purpose Optimizing Compilation
   url: https://doi.org/10.1145/3669940.3707216
+  s2: 7
 
 - title: 'Concerto: Automatic Communication Optimization and Scheduling for Large-Scale Deep Learning'
   venue: ASPLOS
@@ -818,6 +847,14 @@
   sections:
     2: Serverless Resource Management and Workflows
   url: https://doi.org/10.1145/3676641.3716253
+
+- title: 'CRUSH: A Credit-Based Approach for Functional Unit Sharing in Dynamically Scheduled HLS'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3669940.3707273
+  s2: 4
 
 - title: 'CTXNL: A Software-Hardware Co-designed Solution for Efficient CXL-Based Transaction Processing'
   venue: ASPLOS
@@ -857,6 +894,14 @@
     2: Serverless GPU, LLM and Stateful Computing
   url: https://doi.org/10.1145/3669940.3707251
 
+- title: 'DynaX: Sparse Attention Acceleration with Dynamic X: M Fine-Grained Structured Pruning'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3676641.3715991
+  s2: 4
+
 - title: 'EDM: An Ultra-Low Latency Ethernet Fabric for Memory Disaggregation'
   venue: ASPLOS
   year: 2025
@@ -871,12 +916,45 @@
     6: Scientific Data Compression
   url: https://doi.org/10.1145/3669940.3707280
 
+- title: 'Einsum Trees: An Abstraction for Optimizing the Execution of Tensor Expressions'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Tensor, Sparse and Kernel Programming Languages
+  url: https://doi.org/10.1145/3676641.3716254
+  s2: 2
+
+- title: 'ElasticMiter: Formally Verified Dataflow Circuit Rewrites'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3676641.3715993
+  s2: 6
+
 - title: 'Embracing Imbalance: Dynamic Load Shifting among Microservice Containers in Shared Clusters'
   venue: ASPLOS
   year: 2025
   sections:
     2: Cloud Resource Management and VM/Container Scheduling
   url: https://doi.org/10.1145/3676641.3716255
+
+- title: Enhancing CGRA Efficiency Through Aligned Compute and Communication Provisioning
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3669940.3707230
+  s2: 16
+
+- title: 'Exo 2: Growing a Scheduling Language'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Tensor, Sparse and Kernel Programming Languages
+  url: https://doi.org/10.1145/3669940.3707218
+  gs: 35
+  s2: 23
 
 - title: 'Extended User Interrupts (xUI): Fast and Flexible Notification without Polling'
   venue: ASPLOS
@@ -948,7 +1026,9 @@
   year: 2025
   sections:
     8: FHE Compilers and Private Inference
+    10: DSLs for Data, Cryptography and Other Domains
   url: https://doi.org/10.1145/3669940.3707275
+  s2: 9
 
 - title: 'Harmonia: A Unified Framework for Heterogeneous FPGA Acceleration in the Cloud'
   venue: ASPLOS
@@ -981,6 +1061,14 @@
   sections:
     3: Caches, Prefetching and Address Translation
   url: https://doi.org/10.1145/3676641.3716260
+
+- title: 'Hopps: Leveraging Sparsity to Accelerate Automata Processing'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3676642.3736126
+  s2: 2
 
 - title: 'HybridTier: an Adaptive and Lightweight CXL-Memory Tiering System'
   venue: ASPLOS
@@ -1045,6 +1133,22 @@
   gs: 143
   s2: 132
 
+- title: 'Mosaic: Exploiting Instruction-Level Parallelism on Deep Learning Accelerators with iTex Tessellation'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3676641.3716262
+  s2: 3
+
+- title: 'MVQ: Towards Efficient DNN Compression and Acceleration with Masked Vector Quantization'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3669940.3707268
+  s2: 9
+
 - title: 'Neuralink: Fast on-Device LLM Inference with Neuron Co-Activation Linking'
   venue: ASPLOS
   year: 2025
@@ -1066,7 +1170,9 @@
   year: 2025
   sections:
     8: FHE Compilers and Private Inference
+    10: DSLs for Data, Cryptography and Other Domains
   url: https://doi.org/10.1145/3676641.3716008
+  s2: 109
 
 - title: 'OS2G: A High-Performance DPU Offloading Architecture for GPU-based Deep Learning with Object Storage'
   venue: ASPLOS
@@ -1089,7 +1195,9 @@
   year: 2025
   sections:
     2: Parallel Execution Models and Deterministic Runtimes
+    10: HDLs, HLS and Hardware Generators
   url: https://doi.org/10.1145/3676641.3716010
+  s2: 13
 
 - title: 'PCcheck: Persistent Concurrent Checkpointing for ML'
   venue: ASPLOS
@@ -1099,6 +1207,14 @@
   url: https://doi.org/10.1145/3669940.3707255
   gs: 37
   s2: 25
+
+- title: 'PICACHU: Plug-In CGRA Handling Upcoming Nonlinear Operations in LLMs'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3676641.3716013
+  s2: 40
 
 - title: 'PIM Is All You Need: A CXL-Enabled GPU-Free System for Large Language Model Inference'
   venue: ASPLOS
@@ -1167,7 +1283,9 @@
   year: 2025
   sections:
     1: Locks, Atomics and Delegation
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
   url: https://doi.org/10.1145/3669940.3707225
+  s2: 0
 
 - title: 'RASSM: Residue-based Acceleration of Single Sparse Matrix Computation via Adaptive Tiling'
   venue: ASPLOS
@@ -1176,11 +1294,20 @@
     6: Sparse Kernels on CPUs and GPUs
   url: https://doi.org/10.1145/3669940.3707219
 
+- title: 'ReCA: Integrated Acceleration for Real-Time and Efficient Cooperative Embodied Autonomous Agents'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3676641.3716016
+  s2: 32
+
 - title: 'Relax: Composable Abstractions for End-to-End Dynamic Machine Learning'
   venue: ASPLOS
   year: 2025
   sections:
     7: ML Compilers & GPU Kernels
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3676641.3716249
   gs: 56
   s2: 35
@@ -1190,7 +1317,9 @@
   year: 2025
   sections:
     8: FHE Compilers and Private Inference
+    10: DSLs for Data, Cryptography and Other Domains
   url: https://doi.org/10.1145/3669940.3707276
+  s2: 22
 
 - title: 'RESCQ: Realtime Scheduling for Continuous Angle Quantum Error Correction Architectures'
   venue: ASPLOS
@@ -1211,6 +1340,7 @@
   year: 2025
   sections:
     9: Tensor-Program Search and Compiler Autotuning
+    10: Compiler Infrastructure, IRs and Equality Saturation
   url: https://doi.org/10.1145/3669940.3707262
   gs: 32
 
@@ -1227,6 +1357,14 @@
   sections:
     3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
   url: https://doi.org/10.1145/3676641.3716243
+
+- title: 'SuperNoVA: Algorithm-Hardware Co-Design for Resource-Aware SLAM'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3669940.3707258
+  s2: 12
 
 - title: Systematic CXL Memory Characterization and Performance Analysis at Scale
   venue: ASPLOS
@@ -1257,6 +1395,14 @@
     8: TEEs for Cloud, Serverless and Databases
   url: https://doi.org/10.1145/3676641.3716277
 
+- title: Treelet Accelerated Ray Tracing on GPUs
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3676641.3716279
+  s2: 6
+
 - title: 'UniZK: Accelerating Zero-Knowledge Proof with Unified Hardware and Flexible Kernel Mapping'
   venue: ASPLOS
   year: 2025
@@ -1279,6 +1425,14 @@
   url: https://doi.org/10.1145/3669940.3707256
   gs: 218
   s2: 192
+
+- title: 'Virgo: Cluster-level Matrix Unit Integration in GPUs for Scalability and Energy Efficiency'
+  venue: ASPLOS
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3676641.3716281
+  s2: 6
 
 - title: 'Virtuoso: Enabling Fast and Accurate Virtual Memory Research via an Imitation-based Operating System Simulation Methodology'
   venue: ASPLOS
@@ -1443,6 +1597,14 @@
   sections:
     6: Sparse Kernels on CPUs and GPUs
   url: https://doi.org/10.1145/3725301
+
+- title: 'GOLAP: A GPU-in-Data-Path Architecture for High-Speed OLAP'
+  venue: SIGMOD
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3698812
+  s2: 26
 
 - title: 'GTX: A Write-Optimized Latch-free Graph Data System with Transactional Support'
   venue: SIGMOD
@@ -2243,6 +2405,14 @@
   gs: 21
   s2: 23
 
+- title: Enabling Unstructured Sparse Acceleration on Structured Sparse Accelerators
+  venue: MLSys
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://openreview.net/forum?id=Py0XA6QQAh
+  s2: 15
+
 - title: 'FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving'
   venue: MLSys
   year: 2025
@@ -2257,6 +2427,7 @@
   year: 2025
   sections:
     7: ML Compilers & GPU Kernels
+    10: Tensor, Sparse and Kernel Programming Languages
   url: https://openreview.net/forum?id=2QMYV4bA0R
   gs: 50
   s2: 51
@@ -2279,6 +2450,14 @@
   gs: 36
   s2: 29
 
+- title: Lightweight Software Kernels and Hardware Extensions for Efficient Sparse Deep Neural Networks on Microcontrollers
+  venue: MLSys
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://openreview.net/forum?id=NJvVOgN81a
+  s2: 4
+
 - title: 'Lumos: Efficient Performance Modeling and Estimation for Large-scale LLM Training'
   venue: MLSys
   year: 2025
@@ -2296,6 +2475,14 @@
   url: https://openreview.net/forum?id=RUaMUu7vMX
   gs: 72
   s2: 79
+
+- title: 'MEADOW: Memory-efficient Dataflow and Data Packing for Low Power Edge LLMs'
+  venue: MLSys
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://openreview.net/forum?id=fR7Plt5D7p
+  s2: 11
 
 - title: 'MiLo: Efficient Quantized MoE Inference with Mixture of Low-Rank Compensators'
   venue: MLSys
@@ -2424,7 +2611,9 @@
   year: 2025
   sections:
     1: Distributed Training Communication, Overlap and Stragglers
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://openreview.net/forum?id=ccjvBkTRRe
+  s2: 61
 
 - title: 'Venn: Resource Management For Collaborative Learning Jobs'
   venue: MLSys
@@ -2440,6 +2629,22 @@
     6: Quantum Circuit Simulation and Hybrid Systems
   url: https://doi.org/10.1145/3695053.3730992
 
+- title: 'AiF: Accelerating On-Device LLM Inference Using In-Flash Processing'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731073
+  s2: 37
+
+- title: 'AIM: Software and Hardware Co-design for Architecture-level IR-drop Mitigation in High-performance PIM'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3730987
+  s2: 4
+
 - title: 'AMALI: An Analytical Model for Accurately Modeling LLM Inference on Modern GPUs'
   venue: ISCA
   year: 2025
@@ -2448,6 +2653,22 @@
   url: https://doi.org/10.1145/3695053.3731064
   gs: 21
   s2: 16
+
+- title: 'ANVIL: An In-Storage Accelerator for Name-Value Data Stores'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731000
+  s2: 11
+
+- title: 'AQB8: Energy-Efficient Ray Tracing Accelerator through Multi-Level Quantization'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731104
+  s2: 3
 
 - title: 'ArtMem: Adaptive Migration in Reinforcement Learning-Enabled Tiered Memory'
   venue: ISCA
@@ -2465,6 +2686,7 @@
   sections:
     3: Software for Processing-in-Memory and Near-Memory Computing
     9: Tensor-Program Search and Compiler Autotuning
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3695053.3731096
   gs: 10
   s2: 9
@@ -2475,6 +2697,22 @@
   sections:
     6: Quantum Error Correction Decoding and Calibration
   url: https://doi.org/10.1145/3695053.3731042
+
+- title: 'Cambricon-SR: An Accelerator for Neural Scene Representation with Sparse Encoding Table'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731018
+  s2: 6
+
+- title: 'Caravan: A Hardware/Software Co-Design for Efficient SIMD Neighbor Search on Point Clouds'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731075
+  s2: 1
 
 - title: 'Chimera: Communication Fusion for Hybrid Parallelism in Large Language Models'
   venue: ISCA
@@ -2500,6 +2738,30 @@
     6: Fault-Tolerant Quantum Architectures
   url: https://doi.org/10.1145/3695053.3731069
 
+- title: 'CoopRT: Accelerating BVH Traversal for Ray Tracing via Cooperative Threads'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731118
+  s2: 4
+
+- title: Cramming a Data Center into One Cabinet, a Co-Exploration of Computing and Hardware Architecture of Waferscale Chip
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731016
+  s2: 13
+
+- title: 'Dadu-Corki: Algorithm-Architecture Co-Design for Embodied AI-powered Robotic Manipulation'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731099
+  s2: 40
+
 - title: 'Debunking the CUDA Myth Towards GPU-based AI Systems: Evaluation of the Performance and Programmability of Intel''s Gaudi NPU for AI Model Serving'
   venue: ISCA
   year: 2025
@@ -2513,6 +2775,14 @@
   sections:
     4: GNN Accelerators
   url: https://doi.org/10.1145/3695053.3731017
+
+- title: 'DX100: Programmable Data Access Accelerator for Indirection'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731015
+  s2: 8
 
 - title: 'Dynamic Load Balancer in Intel Xeon Scalable Processor: Performance Analyses, Enhancements, and Guidelines'
   venue: ISCA
@@ -2549,7 +2819,17 @@
   year: 2025
   sections:
     8: PQC and Cryptographic Kernel Acceleration
+    10: HDLs, HLS and Hardware Generators
   url: https://doi.org/10.1145/3695053.3731033
+  s2: 4
+
+- title: 'FlexNeRFer: A Multi-Dataflow, Adaptive Sparsity-Aware Accelerator for On-Device NeRF Rendering'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731107
+  s2: 6
 
 - title: 'Forest: Access-aware GPU UVM Management'
   venue: ISCA
@@ -2590,6 +2870,22 @@
   url: https://doi.org/10.1145/3695053.3731008
   gs: 95
 
+- title: 'HeterRAG: Heterogeneous Processing-in-Memory Acceleration for Retrieval-augmented Generation'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731089
+  s2: 21
+
+- title: 'HPVM-HDC: A Heterogeneous Programming System for Accelerating Hyperdimensional Computing'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: DSLs for Data, Cryptography and Other Domains
+  url: https://doi.org/10.1145/3695053.3731095
+  s2: 8
+
 - title: 'Hybe: GPU-NPU Hybrid System for Efficient LLM Inference with Million-Token Context Window'
   venue: ISCA
   year: 2025
@@ -2598,6 +2894,30 @@
   url: https://doi.org/10.1145/3695053.3731051
   gs: 24
   s2: 19
+
+- title: Hybrid SLC-MLC RRAM Mixed-Signal Processing-in-Memory Architecture for Transformer Acceleration via Gradient Redistribution
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731109
+  s2: 11
+
+- title: 'IDEA-GP: Instruction-Driven Architecture with Efficient Online Workload Allocation for Geometric Perception'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731080
+  s2: 2
+
+- title: In-Storage Acceleration of Retrieval Augmented Generation as a Service
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731032
+  s2: 26
 
 - title: 'Insights into DeepSeek-V3: Scaling Challenges and Reflections on Hardware for AI Architectures'
   venue: ISCA
@@ -2618,6 +2938,14 @@
   gs: 46
   s2: 41
 
+- title: 'LightML: A Photonic Accelerator for Efficient General Purpose Machine Learning'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3695053.3731053
+  s2: 4
+
 - title: 'LUT Tensor Core: A Software-Hardware Co-Design for LUT-Based Low-Bit LLM Inference'
   venue: ISCA
   year: 2025
@@ -2626,6 +2954,14 @@
   url: https://doi.org/10.1145/3695053.3731057
   gs: 55
   s2: 51
+
+- title: 'MagiCache: A Virtual In-Cache Computing Engine'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731113
+  s2: 4
 
 - title: 'MD-pipe: A Strong Scaling Enhanced Pipeline Architecture for Ab Initio Accuracy Molecular Dynamics'
   venue: ISCA
@@ -2650,6 +2986,14 @@
   gs: 39
   s2: 32
 
+- title: 'MicroScopiQ: Accelerating Foundational Models through Outlier-Aware Microscaling Quantization'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3695053.3730989
+  s2: 42
+
 - title: 'Need for zkSpeed: Accelerating HyperPlonk for Zero-Knowledge Proofs'
   venue: ISCA
   year: 2025
@@ -2664,6 +3008,22 @@
     8: FHE on GPUs and Scale-Out Systems
   url: https://doi.org/10.1145/3695053.3731408
 
+- title: 'NMP-PaK: Near-Memory Processing Acceleration of Scalable De Novo Genome Assembly'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3695053.3731056
+  s2: 9
+
+- title: 'NUPEA: Optimizing Critical Loads on Spatial Dataflow Architectures via Non-Uniform Processing-Element Access'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731061
+  s2: 2
+
 - title: 'Nyx: Virtualizing dataflow execution on shared FPGA platforms'
   venue: ISCA
   year: 2025
@@ -2676,7 +3036,17 @@
   year: 2025
   sections:
     3: Software for Processing-in-Memory and Near-Memory Computing
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3695053.3731041
+  s2: 15
+
+- title: PD Constraint-aware Physical/Logical Topology Co-Design for Network on Wafer
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731045
+  s2: 23
 
 - title: Precise exceptions in relaxed architectures
   venue: ISCA
@@ -2684,6 +3054,14 @@
   sections:
     1: Concurrency Correctness and Testing
   url: https://doi.org/10.1145/3695053.3731102
+
+- title: 'Process Only Where You Look: Hardware and Algorithm Co-optimization for Efficient Gaze-Tracked Foveated Rendering in Virtual Reality'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731110
+  s2: 10
 
 - title: Profile-Guided Temporal Prefetching
   venue: ISCA
@@ -2708,6 +3086,22 @@
   gs: 79
   s2: 67
 
+- title: 'RAP: Reconfigurable Automata Processor'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731106
+  s2: 2
+
+- title: Reconfigurable Stream Network Architecture
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731088
+  s2: 15
+
 - title: Scaling Llama 3 Training with Efficient Parallelism Strategies
   venue: ISCA
   year: 2025
@@ -2717,6 +3111,14 @@
   url: https://doi.org/10.1145/3695053.3731410
   gs: 31
   s2: 28
+
+- title: 'SEAL: A Single-Event Architecture for In-Sensor Visual Localization'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3695053.3731034
+  s2: 3
 
 - title: 'SpecEE: Accelerating Large Language Model Inference with Speculative Early Exiting'
   venue: ISCA
@@ -2755,6 +3157,22 @@
     6: Sparse Accelerators and Architectures
   url: https://doi.org/10.1145/3695053.3731078
 
+- title: The Sparsity-Aware LazyGPU Architecture
+  venue: ISCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3695053.3731009
+  s2: 2
+
+- title: 'Transitive Array: An Efficient GEMM Accelerator with Result Reuse'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3695053.3731043
+  s2: 17
+
 - title: 'WindServe: Efficient Phase-Disaggregated LLM Serving with Stream-based Dynamic Scheduling'
   venue: ISCA
   year: 2025
@@ -2764,12 +3182,38 @@
   gs: 53
   s2: 54
 
+- title: 'WSC-LLM: Efficient LLM Service and Architecture Co-exploration for Wafer-scale Chips'
+  venue: ISCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3695053.3731101
+  s2: 49
+
+- title: '3D-PATH: A Hierarchy LUT Processing-in-memory Accelerator with Thermal-aware Hybrid Bonding Integration'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756087
+  s2: 18
+
 - title: A Probabilistic Perspective on Tiling Sparse Tensor Algebra
   venue: MICRO
   year: 2025
   sections:
     6: Sparse Accelerators and Architectures
+    10: Tensor, Sparse and Kernel Programming Languages
   url: https://doi.org/10.1145/3725843.3756095
+  s2: 2
+
+- title: Accelerating Retrieval Augmented Language Model via PIM and PNM Integration
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756020
+  s2: 13
 
 - title: Accurate Leakage Speculation for Quantum Error Correction
   venue: MICRO
@@ -2777,6 +3221,14 @@
   sections:
     6: Quantum Error Correction Decoding and Calibration
   url: https://doi.org/10.1145/3725843.3756053
+
+- title: 'Amove: Accelerating LLMs through Mitigating Outliers and Salient Points via Fine-Grained Grouped Vectorized Data Type'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756113
+  s2: 8
 
 - title: 'Athena: Accelerating Quantized Convolutional Neural Networks under Fully Homomorphic Encryption'
   venue: MICRO
@@ -2791,6 +3243,14 @@
   sections:
     3: CXL, Tiered Memory and NUMA
   url: https://doi.org/10.1145/3725843.3756063
+
+- title: 'BitL: A Hybrid Bit-Serial and Parallel Deep Learning Accelerator for Critical Path Reduction'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756044
+  s2: 5
 
 - title: Boosting Task Scheduling Data Locality with Low-latency, HW-accelerated Label Propagation
   venue: MICRO
@@ -2827,6 +3287,14 @@
     6: Sparse Accelerators and Architectures
   url: https://doi.org/10.1145/3725843.3756086
 
+- title: 'ComPASS: A Compatible PIM Protocol Architecture and Scheduling Solution for Processor-PIM Collaboration'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756017
+  s2: 10
+
 - title: 'Coruscant: Co-Designing GPU Kernel and Sparse Tensor Core to Advocate Unstructured Sparsity in Efficient LLM Inference'
   venue: MICRO
   year: 2025
@@ -2852,6 +3320,14 @@
   gs: 9
   s2: 5
 
+- title: 'DECA: A Near-Core LLM Decompression Accelerator Grounded on a 3D Roofline Model'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756073
+  s2: 8
+
 - title: 'Delegato: Locality-Aware Atomic Memory Operations on Chiplets'
   venue: MICRO
   year: 2025
@@ -2873,12 +3349,53 @@
     8: Secure Memory and CXL Protection
   url: https://doi.org/10.1145/3725843.3756119
 
+- title: 'Elk: Exploring the Efficiency of Inter-core Connected AI Chips with Deep Learning Compiler Techniques'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3725843.3756064
+  s2: 6
+
+- title: 'Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3760547
+  s2: 2
+
 - title: 'FALA: Locality-Aware PIM-Host Cooperation for Graph Processing with Fine-Grained Column Access'
   venue: MICRO
   year: 2025
   sections:
     4: Graph Accelerators & PIM
   url: https://doi.org/10.1145/3725843.3756127
+
+- title: 'FexMo: Enabling Fuse Execution Mode for Multi-task CGRAs'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3725843.3756019
+  s2: 5
+
+- title: Flexing RISC-V Instruction Subset Processors to Extreme Edge
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3725843.3756036
+  gs: 14
+  s2: 9
+
+- title: 'GCC: A 3DGS Inference Architecture with Gaussian-Wise and Cross-Stage Conditional Processing'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3725843.3756072
+  s2: 26
 
 - title: 'Ghost Threading: Helper-Thread Prefetching for Real Systems'
   venue: MICRO
@@ -2894,12 +3411,44 @@
     8: FHE Accelerators (ASIC, FPGA, In-Memory)
   url: https://doi.org/10.1145/3725843.3756123
 
+- title: 'HEAT: NPU-NDP HEterogeneous Architecture for Transformer-Empowered Graph Neural Networks'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756117
+  s2: 3
+
+- title: 'HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3725843.3756124
+  s2: 2
+
+- title: 'HLX: A Unified Pipelined Architecture for Optimized Performance of Hybrid Transformer-Mamba Language Models'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756115
+  s2: 11
+
 - title: 'Ironman: Accelerating Oblivious Transfer Extension for Privacy-Preserving AI with Near-Memory Processing'
   venue: MICRO
   year: 2025
   sections:
     8: MPC, ORAM and Oblivious Analytics
   url: https://doi.org/10.1145/3725843.3756025
+
+- title: 'Kelle: Co-design KV Caching and eDRAM for Efficient LLM Serving in Edge Computing'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756071
+  s2: 21
 
 - title: 'Learning to Walk: Architecting Learned Virtual Memory Translation'
   venue: MICRO
@@ -2909,6 +3458,14 @@
   url: https://doi.org/10.1145/3725843.3756093
   gs: 5
   s2: 5
+
+- title: 'LEGOSim: A Unified Parallel Simulation Framework for Multi-chiplet Heterogeneous Integration'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  url: https://doi.org/10.1145/3725843.3756068
+  s2: 7
 
 - title: Leveraging Chiplet-Locality for Efficient Memory Mapping in Multi-Chip Module GPUs
   venue: MICRO
@@ -2943,6 +3500,14 @@
   url: https://doi.org/10.1145/3725843.3756062
   gs: 18
   s2: 18
+
+- title: 'MCBP: A Memory-Compute Efficient LLM Inference Accelerator Leveraging Bit-Slice-enabled Sparsity and Repetitiveness'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756037
+  s2: 17
 
 - title: 'Micro-MAMA: Multi-Agent Reinforcement Learning for Multicore Prefetching'
   venue: MICRO
@@ -2984,6 +3549,30 @@
     1: Distributed Training Communication, Overlap and Stragglers
   url: https://doi.org/10.1145/3725843.3756079
 
+- title: 'Nexus Machine: An Energy-Efficient Active Message Inspired Reconfigurable Architecture'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3725843.3756091
+  s2: 5
+
+- title: 'OASIS: A Commercial High Performance Terminal AI Processor Supporting RISC-V Tensor Extension Instructions'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756054
+  s2: 3
+
+- title: 'OmniSim: Simulating Hardware with C Speed and RTL Accuracy for High-Level Synthesis Designs'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3725843.3756033
+  s2: 5
+
 - title: Optimizing All-to-All Collective Communication with Fault Tolerance on Torus Networks
   venue: MICRO
   year: 2025
@@ -3000,6 +3589,14 @@
   gs: 11
   s2: 9
 
+- title: 'PIM-CCA: An Efficient PIM Architecture with Optimized Integration of Configurable Functional Units'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756034
+  s2: 7
+
 - title: 'Pimba: A Processing-in-Memory Acceleration for Post-Transformer Large Language Model Serving'
   venue: MICRO
   year: 2025
@@ -3009,12 +3606,30 @@
   gs: 28
   s2: 22
 
+- title: 'PointISA: ISA-Extensions for Efficient Point Cloud Analytics via Architecture and Algorithm Co-Design'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3725843.3756122
+  s2: 3
+
+- title: 'PolymorPIC: Embedding Polymorphic Processing-in-Cache in RISC-V based Processor for Full-stack Efficient AI Inference'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3725843.3756066
+  s2: 4
+
 - title: 'PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework'
   venue: MICRO
   year: 2025
   sections:
     3: Profiling, Performance Modeling and Simulation
+    10: Accelerator Design-Space Exploration and Simulation
   url: https://doi.org/10.1145/3725843.3756045
+  s2: 19
 
 - title: 'Quartz: A Reconfigurable, Distributed-Memory Accelerator for Sparse Applications'
   venue: MICRO
@@ -3023,12 +3638,36 @@
     6: Sparse Accelerators and Architectures
   url: https://doi.org/10.1145/3725843.3756035
 
+- title: 'RayN: Ray Tracing Acceleration with Near-memory Computing'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3725843.3756067
+  s2: 11
+
+- title: 'REACT3D: Real-time Edge Accelerator for Incremental Training in 3D Gaussian Splatting based SLAM Systems'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3725843.3756109
+  s2: 12
+
 - title: 'Rethinking Tiling and Dataflow for SpMM Acceleration: A Graph Transformation Framework'
   venue: MICRO
   year: 2025
   sections:
     6: Sparse Accelerators and Architectures
   url: https://doi.org/10.1145/3725843.3756128
+
+- title: 'S-DMA: Sparse Diffusion Models Acceleration via Spatiality-Aware Prediction and Dimension-Adaptive Dataflow'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1145/3725843.3756046
+  s2: 5
 
 - title: 'SeaCache: Efficient and Adaptive Caching for Sparse Accelerators'
   venue: MICRO
@@ -3051,6 +3690,14 @@
     8: Private Information Retrieval and Encrypted Search
   url: https://doi.org/10.1145/3725843.3756060
 
+- title: 'SMX: Heterogeneous Architecture for Universal Sequence Alignment Acceleration'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1145/3725843.3756018
+  s2: 11
+
 - title: 'SoftWalker: Supporting Software Page Table Walk for Irregular GPU Applications'
   venue: MICRO
   year: 2025
@@ -3072,7 +3719,17 @@
   year: 2025
   sections:
     3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3725843.3762817
+  s2: 17
+
+- title: 'SuperMesh: Energy-Efficient Collective Communications for Accelerators'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3725843.3756085
+  s2: 5
 
 - title: Symbiotic Task Scheduling and Data Prefetching
   venue: MICRO
@@ -3082,12 +3739,36 @@
     3: Caches, Prefetching and Address Translation
   url: https://doi.org/10.1145/3725843.3756031
 
+- title: 'TAIDL: Tensor Accelerator ISA Definition Language with Auto-generation of Scalable Test Oracles'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3725843.3756075
+  s2: 9
+
+- title: 'Titan-I: An Open-Source, High Performance RISC-V Vector Core'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3725843.3756059
+  s2: 10
+
 - title: Towards Closing the Performance Gap for Cryptographic Kernels Between CPUs and Specialized Hardware
   venue: MICRO
   year: 2025
   sections:
     8: PQC and Cryptographic Kernel Acceleration
   url: https://doi.org/10.1145/3725843.3756120
+
+- title: 'TransFusion: End-to-End Transformer Acceleration via Graph Fusion and Pipelining'
+  venue: MICRO
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3725843.3756105
+  s2: 5
 
 - title: 'Vegapunk: Accurate and Fast Decoding for Quantum LDPC Codes with Online Hierarchical Algorithm and Sparse Accelerator'
   venue: MICRO
@@ -3103,12 +3784,53 @@
     4: Graph Accelerators & PIM
   url: https://doi.org/10.1145/3725843.3756112
 
+- title: 'Adyna: Accelerating Dynamic Neural Networks with Adaptive Scheduling'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00049
+  s2: 6
+
 - title: 'Anaheim: Architecture and Algorithms for Processing Fully Homomorphic Encryption in Memory'
   venue: HPCA
   year: 2025
   sections:
     8: FHE Accelerators (ASIC, FPGA, In-Memory)
   url: https://doi.org/10.1109/HPCA61900.2025.00089
+
+- title: 'ARTEMIS: Agile Discovery of Efficient Real-Time Systems-on-Chips in the Heterogeneous Era'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  url: https://doi.org/10.1109/HPCA61900.2025.00100
+  s2: 3
+
+- title: 'AsyncDIMM: Achieving Asynchronous Execution in DIMM-Based Near-Memory Processing'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00047
+  s2: 7
+
+- title: Bit-slice Architecture for DNN Acceleration with Slice-level Sparsity Enhancement and Exploitation
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00067
+  s2: 4
+
+- title: 'BitMoD: Bit-serial Mixture-of-Datatype LLM Acceleration'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00084
+  gs: 68
+  s2: 57
 
 - title: 'Buffalo: Enabling Large-Scale GNN Training via Memory-Efficient Bucketization'
   venue: HPCA
@@ -3124,12 +3846,44 @@
     4: GNN Accelerators
   url: https://doi.org/10.1109/HPCA61900.2025.00074
 
+- title: 'CogSys: Efficient and Scalable Neurosymbolic Cognition System via Algorithm-Hardware Co-Design'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1109/HPCA61900.2025.00064
+  s2: 13
+
 - title: 'Concord: Rethinking Distributed Coherence for Software Caches in Serverless Environments'
   venue: HPCA
   year: 2025
   sections:
     2: Serverless GPU, LLM and Stateful Computing
   url: https://doi.org/10.1109/HPCA61900.2025.00043
+
+- title: Cooperative Warp Execution in Tensor Core for RISC-V GPGPU
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00107
+  s2: 10
+
+- title: 'CROSS: Compiler-Driven Optimization of Sparse DNNs Using Sparse/Dense Computation Kernels'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1109/HPCA61900.2025.00076
+  s2: 6
+
+- title: 'Ditto: Accelerating Diffusion Model via Temporal Value Similarity'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00035
+  s2: 43
 
 - title: 'DynamoLLM: Designing LLM Inference Clusters for Performance and Energy Efficiency'
   venue: HPCA
@@ -3138,6 +3892,14 @@
     7: Serving, Scheduling & Disaggregation
   url: https://doi.org/10.1109/HPCA61900.2025.00102
   gs: 471
+
+- title: 'EDA: Energy-Efficient Inter-Layer Model Compilation for Edge DNN Inference Acceleration'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1109/HPCA61900.2025.00050
+  s2: 8
 
 - title: 'EFFACT: A Highly Efficient Full-Stack FHE Acceleration Platform'
   venue: HPCA
@@ -3153,12 +3915,36 @@
     1: Distributed Training Communication, Overlap and Stragglers
   url: https://doi.org/10.1109/HPCA61900.2025.00095
 
+- title: 'ER-DCIM: Error-Resilient Digital CIM Architecture with Run-Time MAC-Cell Error Correction'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00046
+  s2: 4
+
 - title: 'FHENDI: A Near-DRAM Accelerator for Compiler-Generated Fully Homomorphic Encryption Applications'
   venue: HPCA
   year: 2025
   sections:
     8: FHE Accelerators (ASIC, FPGA, In-Memory)
   url: https://doi.org/10.1109/HPCA61900.2025.00087
+
+- title: 'FIGLUT: An Energy-Efficient Accelerator Design for FP-INT GEMM Using Look-Up Tables'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00085
+  s2: 20
+
+- title: 'HILP: Accounting for Workload-Level Parallelism in System-on-Chip Design Space Exploration'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  url: https://doi.org/10.1109/HPCA61900.2025.00097
+  s2: 3
 
 - title: 'HSMU-SpGEMM: Achieving High Shared Memory Utilization for Parallel Sparse General Matrix-Matrix Multiplication on Modern GPUs'
   venue: HPCA
@@ -3181,6 +3967,22 @@
     4: GNN Accelerators
   url: https://doi.org/10.1109/HPCA61900.2025.00081
 
+- title: 'LAD: Efficient Accelerator for Generative Inference of LLM with Locality Aware Decoding'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00111
+  s2: 11
+
+- title: 'LEGO: Spatial Accelerator Generation and Optimization for Tensor Applications'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1109/HPCA61900.2025.00101
+  s2: 4
+
 - title: 'LegoZK: A Dynamically Reconfigurable Accelerator for Zero-Knowledge Proof'
   venue: HPCA
   year: 2025
@@ -3194,6 +3996,14 @@
   sections:
     6: Fault-Tolerant Quantum Architectures
   url: https://doi.org/10.1109/HPCA61900.2025.00033
+
+- title: 'LUT-DLA: Lookup Table as Efficient Extreme Low-Bit Deep Learning Accelerator'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00057
+  s2: 19
 
 - title: 'Make LLM Inference Affordable to Everyone: Augmenting GPU Memory with NDP-DIMM'
   venue: HPCA
@@ -3210,6 +4020,14 @@
   sections:
     4: Distributed & Large-Scale GNN Training
   url: https://doi.org/10.1109/HPCA61900.2025.00082
+
+- title: Multi-Dimensional Vector ISA Extension for Mobile In-Cache Computing
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00045
+  s2: 4
 
 - title: No Rush in Executing Atomic Instructions
   venue: HPCA
@@ -3248,12 +4066,44 @@
     8: MPC, ORAM and Oblivious Analytics
   url: https://doi.org/10.1109/HPCA61900.2025.00038
 
+- title: 'Panacea: Novel DNN Accelerator using Accuracy-Preserving Asymmetric Quantization and Energy-Saving Bit-Slice Sparsity'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00059
+  s2: 14
+
 - title: 'Piccolo: Large-Scale Graph Processing with Fine-Grained in-Memory Scatter-Gather'
   venue: HPCA
   year: 2025
   sections:
     4: Graph Accelerators & PIM
   url: https://doi.org/10.1109/HPCA61900.2025.00055
+
+- title: 'PIMnet: A Domain-Specific Network for Efficient Collective Communication in Scalable PIM'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00116
+  s2: 15
+
+- title: 'PROCA: Programmable Probabilistic Processing Unit Architecture with Accept/Reject Prediction & Multicore Pipelining for Causal Inference'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1109/HPCA61900.2025.00063
+  s2: 5
+
+- title: 'Prosperity: Accelerating Spiking Neural Networks via Product Sparsity'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1109/HPCA61900.2025.00066
+  s2: 21
 
 - title: 'QuCLEAR: Clifford Extraction and Absorption for Quantum Circuit Optimization'
   venue: HPCA
@@ -3286,12 +4136,36 @@
     3: Storage Hierarchy and I/O Performance
   url: https://doi.org/10.1109/HPCA61900.2025.00051
 
+- title: 'SoMa: Identifying, Exploring, and Understanding the DRAM Communication Scheduling Space for DNN Accelerators'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00048
+  s2: 17
+
+- title: 'SPARK: Sparsity Aware, Low Area, Energy-Efficient, Near-memory Architecture for Accelerating Linear Programming Problems'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1109/HPCA61900.2025.00019
+  s2: 9
+
 - title: 'SparseWeaver: Converting Sparse Operations as Dense Operations on GPUs for Graph Workloads'
   venue: HPCA
   year: 2025
   sections:
     4: Graph Processing Frameworks & Partitioning
   url: https://doi.org/10.1109/HPCA61900.2025.00108
+
+- title: 'TB-STC: Transposable Block-wise N: M Structured Sparse Tensor Core'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://doi.org/10.1109/HPCA61900.2025.00075
+  s2: 14
 
 - title: The Importance of Generalizability in Machine Learning for Systems
   venue: HPCA
@@ -3311,12 +4185,38 @@
   gs: 66
   s2: 56
 
+- title: 'Uni-Render: A Unified Accelerator for Real-Time Rendering Across Diverse Neural Renderers'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1109/HPCA61900.2025.00029
+  s2: 16
+
 - title: 'UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures'
   venue: HPCA
   year: 2025
   sections:
     3: Software for Processing-in-Memory and Near-Memory Computing
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1109/HPCA61900.2025.00054
+  s2: 18
+
+- title: 'VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1109/HPCA61900.2025.00112
+  s2: 29
+
+- title: 'VR-Pipe: Streamlining Hardware Graphics Pipeline for Volume Rendering'
+  venue: HPCA
+  year: 2025
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://doi.org/10.1109/HPCA61900.2025.00027
+  s2: 19
 
 - title: 'WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores'
   venue: HPCA
@@ -3325,6 +4225,14 @@
     8: FHE on GPUs and Scale-Out Systems
   url: https://doi.org/10.1109/HPCA61900.2025.00091
   gs: 63
+
+- title: A Sample-Free Compilation Framework for Efficient Dynamic Tensor Computation
+  venue: SC
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3712285.3759779
+  s2: 9
 
 - title: Ab-initio Quantum Transport with the GW Approximation, 42, 240 Atoms, and Sustained Exascale Performance
   venue: SC
@@ -3440,6 +4348,14 @@
   sections:
     6: Large-Scale Scientific Simulation
   url: https://doi.org/10.1145/3712285.3771789
+
+- title: 'coMtainer: Compilation-assisted HPC Container Images with Enhanced Adaptability'
+  venue: SC
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3712285.3759790
+  s2: 2
 
 - title: Constraint-Driven Auto-Tuning of GEMM-like Operators for MT-3000 Many-core Processor
   venue: SC
@@ -3730,6 +4646,7 @@
   sections:
     3: Heterogeneous Systems and Compiler/Runtime Support
     9: LLM Kernel and Code Generation/Optimization
+    10: Compilers for GPUs, Accelerators and PIM
   url: https://doi.org/10.1145/3712285.3759900
   gs: 2
   s2: 2
@@ -3931,12 +4848,22 @@
   gs: 18
   s2: 13
 
+- title: 'XaaS Containers: Performance-Portable Representation With Source and IR Containers'
+  venue: SC
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3712285.3759868
+  s2: 4
+
 - title: Zero-Value Code Specialization via Profile-Guided Control Data Flow Analysis
   venue: SC
   year: 2025
   sections:
     3: Heterogeneous Systems and Compiler/Runtime Support
+    10: General-Purpose Optimizing Compilation
   url: https://doi.org/10.1145/3712285.3759840
+  s2: 1
 
 - title: 'Acc-SpMM: Accelerating General-purpose Sparse Matrix-Matrix Multiplication with GPU Tensor Cores'
   venue: PPoPP
@@ -4040,6 +4967,14 @@
     6: Sparse Kernels on CPUs and GPUs
   url: https://doi.org/10.1145/3710848.3710858
 
+- title: 'FlashTensor: Optimizing Tensor Programs by Leveraging Fine-grained Tensor Property'
+  venue: PPoPP
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3710848.3710864
+  s2: 6
+
 - title: Frontier-guided Graph Reordering
   venue: PPoPP
   year: 2025
@@ -4070,6 +5005,14 @@
   sections:
     6: Stencils and FFT
   url: https://doi.org/10.1145/3710848.3710886
+
+- title: 'Magneto: Accelerating Parallel Structures in DNNs via Co-Optimization of Operators'
+  venue: PPoPP
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3710848.3710857
+  s2: 0
 
 - title: 'Mario: Near Zero-cost Activation Checkpointing in Pipeline Parallelism'
   venue: PPoPP
@@ -4187,12 +5130,28 @@
     1: Concurrency Correctness and Testing
   url: https://doi.org/10.1145/3729328
 
+- title: 'Exploiting Undefined Behavior in C/C++ Programs for Optimization: A Study on the Performance Impact'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3729260
+  s2: 6
+
 - title: Functional Meaning for Parallel Streaming
   venue: PLDI
   year: 2025
   sections:
     2: Parallel Execution Models and Deterministic Runtimes
   url: https://doi.org/10.1145/3729299
+
+- title: Guided Tensor Lifting
+  venue: PLDI
+  year: 2025
+  sections:
+    10: Tensor, Sparse and Kernel Programming Languages
+  url: https://doi.org/10.1145/3729330
+  s2: 7
 
 - title: Leveraging Immutability to Validate Hazard Pointers for Optimistic Traversals
   venue: PLDI
@@ -4206,7 +5165,17 @@
   year: 2025
   sections:
     3: Heterogeneous Systems and Compiler/Runtime Support
+    10: General-Purpose Optimizing Compilation
   url: https://doi.org/10.1145/3729292
+  s2: 0
+
+- title: Link-Time Optimization of Dynamic Casts in C++ Programs
+  venue: PLDI
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3729266
+  s2: 3
 
 - title: 'MarQSim: Reconciling Determinism and Randomness in Compiler Optimization for Quantum Simulation'
   venue: PLDI
@@ -4214,6 +5183,31 @@
   sections:
     6: Quantum Compilers and Programming
   url: https://doi.org/10.1145/3729269
+
+- title: 'MISAAL: Synthesis-Based Automatic Generation of Efficient and Retargetable Semantics-Driven Optimizations'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: Compiler Infrastructure, IRs and Equality Saturation
+  url: https://doi.org/10.1145/3729301
+  gs: 11
+  s2: 6
+
+- title: Modular Construction and Optimization of the UZP Sparse Format for SpMV on CPUs
+  venue: PLDI
+  year: 2025
+  sections:
+    10: Tensor, Sparse and Kernel Programming Languages
+  url: https://doi.org/10.1145/3729335
+  s2: 2
+
+- title: Partial Evaluation, Whole-Program Compilation
+  venue: PLDI
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3729259
+  s2: 3
 
 - title: 'QVM: Quantum Gate Virtualization Machine'
   venue: PLDI
@@ -4231,6 +5225,30 @@
   gs: 1
   s2: 2
 
+- title: 'Relaxing Alias Analysis: Exploring the Unexplored Space'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3729254
+  s2: 4
+
+- title: 'Ripple: Asynchronous Programming for Spatial Dataflow Architectures'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3729256
+  s2: 8
+
+- title: 'Roulette: A Language for Expressive, Exact, and Efficient Discrete Probabilistic Programming'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: DSLs for Data, Cryptography and Other Domains
+  url: https://doi.org/10.1145/3729334
+  s2: 10
+
 - title: 'RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures'
   venue: PLDI
   year: 2025
@@ -4238,12 +5256,30 @@
     1: Lock-Free Structures and Memory Reclamation
   url: https://doi.org/10.1145/3729337
 
+- title: 'Slotted E-Graphs: First-Class Support for (Bound) Variables in E-Graphs'
+  venue: PLDI
+  year: 2025
+  sections:
+    10: Compiler Infrastructure, IRs and Equality Saturation
+  url: https://doi.org/10.1145/3729326
+  s2: 13
+
+- title: Stochastic Lazy Knowledge Compilation for Inference in Discrete Probabilistic Programs
+  venue: PLDI
+  year: 2025
+  sections:
+    10: DSLs for Data, Cryptography and Other Domains
+  url: https://doi.org/10.1145/3729325
+  s2: 8
+
 - title: Task-Based Tensor Computations on Modern GPUs
   venue: PLDI
   year: 2025
   sections:
     2: Work Stealing and Task-Based Runtimes
+    10: Tensor, Sparse and Kernel Programming Languages
   url: https://doi.org/10.1145/3729262
+  s2: 19
 
 - title: Verifying General-Purpose RCU for Reclamation in Relaxed Memory Separation Logic
   venue: PLDI
