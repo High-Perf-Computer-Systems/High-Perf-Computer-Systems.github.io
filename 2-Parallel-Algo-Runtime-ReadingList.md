@@ -76,6 +76,7 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** MICRO 2026.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -562,7 +563,7 @@ _Work stealing, task-based runtimes and verified/responsive parallel schedulers_
 **ASPLOS 2025**
 
 - **Automatic Tracing in Task-Based Runtime Systems** [[paper]](https://doi.org/10.1145/3669940.3707237)
-- **Composing Distributed Computations Through Task and Kernel Fusion** [[paper]](https://doi.org/10.1145/3669940.3707216)
+- **Composing Distributed Computations Through Task and Kernel Fusion** [[paper]](https://doi.org/10.1145/3669940.3707216) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **MICRO 2025**
 
@@ -575,7 +576,7 @@ _Work stealing, task-based runtimes and verified/responsive parallel schedulers_
 
 **PLDI 2025**
 
-- **Task-Based Tensor Computations on Modern GPUs** [[paper]](https://doi.org/10.1145/3729262)
+- **Task-Based Tensor Computations on Modern GPUs** [[paper]](https://doi.org/10.1145/3729262) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 #### Parallel Algorithms and Data Structures
 
@@ -585,7 +586,7 @@ _Parallel algorithms and data structures: sorting, trees, matching, joins, parsi
 **ASPLOS 2026**
 
 - **cuJSON: A Highly Parallel JSON Parser for GPUs** [[paper]](https://doi.org/10.1145/3760250.3762222)
-- **SpecProto: A Parallelizing Compiler for Speculative Decoding of Large Protocol Buffers Data** [[paper]](https://doi.org/10.1145/3779212.3790225)
+- **SpecProto: A Parallelizing Compiler for Speculative Decoding of Large Protocol Buffers Data** [[paper]](https://doi.org/10.1145/3779212.3790225) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **VLDB 2026**
 
@@ -634,7 +635,7 @@ _Deterministic and parallel execution models, parallelizing compilers, parallel 
 
 **ASPLOS 2025**
 
-- **Parendi: Thousand-Way Parallel RTL Simulation** [[paper]](https://doi.org/10.1145/3676641.3716010)
+- **Parendi: Thousand-Way Parallel RTL Simulation** [[paper]](https://doi.org/10.1145/3676641.3716010) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **SIGMOD 2025**
 
@@ -651,6 +652,6 @@ _Deterministic and parallel execution models, parallelizing compilers, parallel 
 
 **ASPLOS 2023**
 
-- **RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning** [[paper]](https://doi.org/10.1145/3582016.3582034) 🏆 *Distinguished Paper*
+- ⭐ **RepCut: Superlinear Parallel RTL Simulation with Replication-Aided Partitioning** [[paper]](https://doi.org/10.1145/3582016.3582034) 🏆 *Distinguished Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>

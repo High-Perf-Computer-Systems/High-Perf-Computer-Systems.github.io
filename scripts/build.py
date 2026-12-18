@@ -311,7 +311,7 @@ def early_note(sec):
 def render_readme(counts):
     T = ["| # | Section | Suggested Paper Reading | Influential Papers and More Papers |", "|---:|---|---|---|"]
     by_title = {d["title"]: d for d in influential}
-    for s in range(1, 10):
+    for s in sorted(set(SECTIONS) | {MIRROR["section"]}):
         name, fname = (SECTIONS[s]["name"], SECTIONS[s]["file"]) if s in SECTIONS else (MIRROR["name"], MIRROR["file"])
         cell = "<br>".join(f"{i}. [{short(d)}]({d.get('link') or scholar(d['title'])}) ({d['venue']}{', ' + d['award'] if d.get('award') else ''})"
                            for i, d in enumerate(sorted(top[s], key=lambda d: int(re.search(r"(\d{4})", d["venue"]).group(1))), 1))

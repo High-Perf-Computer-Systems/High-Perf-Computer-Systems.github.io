@@ -79,6 +79,7 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** MICRO 2026.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -198,18 +199,18 @@ _LLMs and agents that generate, optimize or verify GPU/accelerator kernels, para
 1. **Demonstrating GenDB: Instance-Optimized and Customized Query Processing Code Generation via LLM Agents** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p4602-lao.pdf) · 3 citations
 1. **PROMPTS: PeRformance Optimization via Multi-Agent Planning for LLM Training and Serving** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/48253da5351effdfea994fd7bbff7005-Abstract-Conference.html) · 2 citations
 1. **QiMeng-Tensify: Scaling Up Tensor Computation Optimization via Architecture-Aware LLM-Guided MCTS** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00038) · 1 citations
-1. **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759900) · 2 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759900) · 2 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 1. **Reductive Analysis with Compiler-Guided Large Language Models for Input-Centric Code Optimizations** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729282) · 1 citations
 
 #### Tensor-Program Search and Compiler Autotuning
 
 _Search-, learning- and superoptimization-based tensor program tuning, compiler autotuning and auto-schedulers._
 
-1. ⭐ **SmoothE: Differentiable E-Graph Extraction** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707262) · 32 citations 🏆 *Best Paper*
-1. **Mirage: A Multi-Level Superoptimizer for Tensor Programs** [OSDI 2025] [[paper]](https://www.usenix.org/conference/osdi25/presentation/wu-mengdi) · 100 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+1. ⭐ **SmoothE: Differentiable E-Graph Extraction** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707262) · 32 citations 🏆 *Best Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+1. **Mirage: A Multi-Level Superoptimizer for Tensor Programs** [OSDI 2025] [[paper]](https://www.usenix.org/conference/osdi25/presentation/wu-mengdi) · 100 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 1. **Automated Algorithm Design for Auto-Tuning Optimizers** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/4f31327e046913c7238d5b671f5d820e-Abstract-Conference.html) · 6 citations
 1. **Pruner: A Draft-then-Verify Exploration Mechanism to Accelerate Tensor Program Tuning** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716269) · 11 citations
-1. **ATiM: Autotuning Tensor Programs for Processing-in-DRAM** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731096) · 10 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **ATiM: Autotuning Tensor Programs for Processing-in-DRAM** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731096) · 10 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 1. ⭐ **CATWILD: Compiler Autotuning for TPU workloads in the Wild** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/2093ed77c549eda95bd6f7212b735b43-Abstract-Conference.html) · 3 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **Constraint-Driven Auto-Tuning of GEMM-like Operators for MT-3000 Many-core Processor** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759898) · 6 citations
 1. **Bayesian Code Diffusion for Efficient Automatic Deep Learning Program Optimization** [OSDI 2025] [[paper]](https://www.usenix.org/conference/osdi25/presentation/jeong) · 5 citations

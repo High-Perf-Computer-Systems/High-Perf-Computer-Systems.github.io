@@ -4,7 +4,6 @@ Esc: An Early-Stopping Checker for Budget-aware Index Tuning
 GRewriter: Practical Query Rewriting with Automatic Rule Set Expansion in GaussDB
 Hint-QPT: Hints for Robust Query Performance Tuning
 AIOpsLab: A Holistic Framework to Evaluate AI Agents for Enabling Autonomous Clouds
-MISAAL: Synthesis-Based Automatic Generation of Efficient and Retargetable Semantics-Driven Optimizations
 Understanding and Detecting Query Performance Regression in Practical Index Tuning: [Experiments & Analysis]
 DBCooker: A Database Kernel-Specialized Coding Agent Harness
 VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation

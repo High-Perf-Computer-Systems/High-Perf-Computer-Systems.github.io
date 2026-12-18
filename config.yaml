@@ -14,10 +14,13 @@ start_year: 2025
 skip_titles: [^reproducibility report, ^front matter, ^(keynote|invited talk|panel|tutorial|workshop)\b, '^(demo|poster|abstract)\s*:', ^demonstrat(ing|ion)\b, ^a demonstration of]
 scholar_snapshot: 2026-12
 instructor_rules: ['Section 3 is algorithm, system-software and compiler optimization FOR hardware (memory hierarchy, GPUs, TPUs/NPUs, DPUs, FPGAs, PIM, storage, profiling). New hardware architectures and
-    accelerator designs do not belong in section 3.', 'Section 7 is systems FOR machine learning (serving, training, ML compilers and kernels, quantization, ML accelerators).', 'Section 9 is AI/ML FOR systems
+    accelerator designs do not belong in section 3; they belong in section 10.', 'Section 7 is systems FOR machine learning (serving, training, ML compilers and kernels, quantization, ML accelerators).', 'Section 9 is AI/ML FOR systems
     and performance optimization. Systems-for-AI papers (ML serving, non-AI ML compilers, training systems) belong in section 7, not 9.', 'Vector search and approximate nearest neighbor search belong to
     section 5, which is maintained elsewhere: do not place them in other sections, except privacy-preserving vector search in section 8.', 'Pure formal verification, PL theory, security attacks and side
-    channels without a performance contribution belong to no section, except concurrency correctness and memory models in section 1.']
+    channels without a performance contribution belong to no section, except concurrency correctness and memory models in section 1.', 'Section 10 is domain-specific languages, compilers and architectures:
+    DSLs and programming models, compiler infrastructure and optimization, hardware design languages and methodology, and domain-specific architectures and accelerators. A compiler, DSL or hardware
+    generator for another section''s domain (ML compilers, FHE compilers, query compilers) may be in both sections. An accelerator for a domain that has its own section (graphs: 4; sparse linear algebra,
+    scientific computing and quantum: 6; cryptography: 8) stays in that section; other accelerators, including DNN/LLM accelerators, go in section 10.']
 s2_to_scholar_ratio: 1.24
 venues_text: SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys
 venue_order:
@@ -833,4 +836,105 @@ sections:
     - subtopic: Learned Performance and Cost Models
       rules: [performance (model|predict|estimat), cost model, latency predict, predict]
     - subtopic: ML-Driven Resource Management, Tuning and AIOps Agents
+      rules: [.]
+  10:
+    name: Domain-Specific Languages, Compilers and Architectures
+    file: 10-DSL-Compilers-Arch-ReadingList.md
+    scope: 'Domain-specific languages and programming models, compiler infrastructure and optimization (IRs, equality saturation, loop and vectorizing compilation, kernel and accelerator compilers),
+      hardware design languages, high-level synthesis and accelerator design methodology, and domain-specific architectures: DNN/LLM accelerators, processing-in-memory, reconfigurable and dataflow
+      architectures, chiplets and wafer-scale systems, and accelerators for rendering, robotics, genomics and other domains.'
+    ranked: true
+    keywords:
+      strong:
+      - \bDSL\b
+      - domain[- ]specific (language|architecture|accelerator|compil)
+      - \bcompil(er|ers|ation|ing)\b
+      - \bMLIR\b
+      - \bLLVM\b
+      - polyhedral
+      - vectoriz
+      - equality saturation
+      - e-graph
+      - superoptimi
+      - scheduling language
+      - (tile|kernel)[- ]level (programming|language)
+      - high-level synthesis
+      - \bHLS\b
+      - hardware description language
+      - \bHDL\b
+      - hardware generat
+      - \bCGRAs?\b
+      - systolic
+      - (dataflow|spatial|reconfigurable) (architecture|accelerator)
+      - accelerator (design|architecture|generat)
+      - '^[^:]*: an? [^:]*accelerator\b'
+      - '\b(DNN|LLM|transformer|attention|neural|diffusion|MoE) accelerat(or|ion) (architecture|via|with|using)'
+      - (algorithm|software)[-/ ]hardware co-?design
+      - hardware[-/ ](software|algorithm) co-?design
+      - compute[- ]in[- ]memory
+      - \bCIM\b
+      - (in|near)[- ](memory|storage|flash|SRAM|DRAM) (acceleration|architecture|processing|computing)
+      - processing[- ](in|near|using)[- ]memory architecture
+      - \bchiplets?\b
+      - wafer[- ]scale
+      - ISA extension
+      - instruction set architecture
+      weak: [accelerat, hardware, architecture, \blanguage\b, code generation, '\bkernels?\b', '\bFPGAs?\b', \bASIC]
+      exclude: [\battack, 'side[- ]channel', \bfuzz, \bverif, quantum, qubit, homomorphic, \bFHE\b, zero-knowledge, \bZKP, nearest neighbor, vector search, \bANNS\b, 'language models? (for|as)']
+    subtopics:
+    - name: Tensor, Sparse and Kernel Programming Languages
+      group: Languages and Compilers
+      description: DSLs, scheduling languages, layouts and compilers for dense and sparse tensor algebra and for GPU kernel programming (tile languages, einsum, sparse formats).
+    - name: DSLs for Data, Cryptography and Other Domains
+      group: Languages and Compilers
+      description: Languages and compilers for queries and data processing, probabilistic programs, SAT/Ising, FHE, networking and other domains.
+    - name: Compiler Infrastructure, IRs and Equality Saturation
+      group: Languages and Compilers
+      description: MLIR-style IRs, e-graphs and equality saturation, superoptimization and synthesized peephole optimizations.
+    - name: General-Purpose Optimizing Compilation
+      group: Languages and Compilers
+      description: Loop and array optimization, vectorization, parallelizing compilers, profile-guided and link-time optimization, JIT and whole-program compilation.
+    - name: Compilers for GPUs, Accelerators and PIM
+      group: Languages and Compilers
+      description: Kernel fusion and mega-kernels, ML/tensor compilation and mapping onto GPUs, NPUs, wafer-scale chips, CGRA/dataflow accelerators and PIM.
+    - name: HDLs, HLS and Hardware Generators
+      group: Hardware Design Methodology
+      description: Hardware description languages, high-level synthesis, dataflow circuits, accelerator and ISA generators, and fast RTL simulation.
+    - name: Accelerator Design-Space Exploration and Simulation
+      group: Hardware Design Methodology
+      description: Design-space exploration, cost and carbon modeling, and simulators for accelerators, chiplets and SoCs.
+    - name: DNN and LLM Accelerators
+      group: Domain-Specific Architectures
+      description: Accelerators, number formats and datapaths (LUT, bit-serial, sparse, photonic) for DNN, transformer, diffusion and LLM inference and training.
+    - name: Processing-in-Memory and Near-Data Architectures
+      group: Domain-Specific Architectures
+      description: PIM, compute-in-memory, near-memory and in-storage architectures for AI, retrieval-augmented generation and data workloads.
+    - name: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+      group: Domain-Specific Architectures
+      description: CGRAs and spatial dataflow architectures, accelerator integration and ISA extensions, chiplet interconnects and wafer-scale systems.
+    - name: Accelerators for Rendering, Robotics, Genomics and Other Domains
+      group: Domain-Specific Architectures
+      description: Neural rendering and ray tracing, point clouds and SLAM, robotics and embodied AI, genomics, SAT, probabilistic, neuro-symbolic and spiking workloads.
+    classify:
+    - subtopic: Accelerator Design-Space Exploration and Simulation
+      rules: ['design[- ]space', \bDSE\b, simulat, carbon, co-explor, pathfinding]
+    - subtopic: HDLs, HLS and Hardware Generators
+      rules: ['\bHDLs?\b', hardware description, high-level synthesis, \bHLS\b, \bRTL\b, Verilog, 'hardware (design|generat)', dataflow circuit, '\bISA\b.*(defin|generat)', agile]
+    - subtopic: Compiler Infrastructure, IRs and Equality Saturation
+      rules: [e-graph, equality saturation, superoptimi, \bMLIR\b, \bIR\b, intermediate representation, peephole]
+    - subtopic: Compilers for GPUs, Accelerators and PIM
+      rules: ['compil.*(accelerator|GPU|NPU|PIM|CGRA|dataflow|wafer|FPGA|ASIC)', '(accelerator|GPU|NPU|PIM|CGRA|wafer|ASIC).*compil', '(kernel|operator) fusion', 'mega-?kernel']
+    - subtopic: Processing-in-Memory and Near-Data Architectures
+      rules: ['processing[- ](in|near|using)[- ]memory', \bPIM\b, 'compute[- ]in[- ]memory', \bCIM\b, \bNDP\b, \bPNM\b, 'near[- ](memory|data)', 'in[- ](storage|flash|SRAM|cache)']
+    - subtopic: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+      rules: [\bCGRA, reconfigurable, '(dataflow|spatial) (architecture|accelerator)', chiplet, wafer, \bISA\b, instruction set, RISC-V, \bNoC\b, interconnect]
+    - subtopic: DNN and LLM Accelerators
+      rules: ['(LLM|DNN|neural|transformer|attention|quantiz|GEMM|MoE|diffusion|tensor core|deep learning|inference).*(accelerat|architecture|hardware|chip)', '(accelerat|architecture|hardware|chip).*(LLM|DNN|neural|transformer|attention|quantiz|GEMM|MoE|diffusion|deep learning)']
+    - subtopic: Tensor, Sparse and Kernel Programming Languages
+      rules: [tensor, sparse, einsum, '(tile|kernel)[- ]level', layout, scheduling language, '\bkernels?\b']
+    - subtopic: DSLs for Data, Cryptography and Other Domains
+      rules: [quer, \bSQL\b, probabilistic, \bDSL, 'domain[- ]specific language', \blanguage\b]
+    - subtopic: General-Purpose Optimizing Compilation
+      rules: [compil, loop, vectoriz, \bSIMD\b, \bJIT\b, just-in-time, link-time, profile-guided, alias]
+    - subtopic: Accelerators for Rendering, Robotics, Genomics and Other Domains
       rules: [.]

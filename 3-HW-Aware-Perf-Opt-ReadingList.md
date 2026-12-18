@@ -71,6 +71,7 @@ The ten papers selected for student presentations in this section. Citation coun
 ## Coverage notes (last checked 2026-12-09)
 
 - **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** MICRO 2026.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -373,9 +374,9 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 
 **OSDI 2026**
 
-- **GraCE: Unlocking CUDA Graphs with Compiler Support for ML Workloads** [[paper]](https://www.usenix.org/conference/osdi26/presentation/ghosh) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+- **GraCE: Unlocking CUDA Graphs with Compiler Support for ML Workloads** [[paper]](https://www.usenix.org/conference/osdi26/presentation/ghosh) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **Nixie: Efficient, Transparent Temporal Multiplexing for Consumer GPUs** [[paper]](https://www.usenix.org/conference/osdi26/presentation/xu-yechen)
-- **Optimal Software Pipelining and Warp Specialization for Tensor Core GPUs** [[paper]](https://www.usenix.org/conference/osdi26/presentation/soi)
+- **Optimal Software Pipelining and Warp Specialization for Tensor Core GPUs** [[paper]](https://www.usenix.org/conference/osdi26/presentation/soi) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **ASPLOS 2026**
 
@@ -385,8 +386,8 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 **VLDB 2026**
 
 - **Hardware Acceleration for Spatial Databases: Building Next-Generation Query Engines Using Ray Tracing Cores** [[paper]](https://www.vldb.org/pvldb/vol19/p4862-lee.pdf)
-- **Into the CUDA Multiverse of Runtime Compilation: Exploring Kernel Fusion Strategies for GPU Database Systems** [[paper]](https://www.vldb.org/pvldb/vol19/p4658-schule.pdf)
-- ⭐ **Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization** [[paper]](https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf) 🏆 *Best Research Paper Honorable Mention*
+- **Into the CUDA Multiverse of Runtime Compilation: Exploring Kernel Fusion Strategies for GPU Database Systems** [[paper]](https://www.vldb.org/pvldb/vol19/p4658-schule.pdf) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- ⭐ **Scalable GPU Acceleration of Scalar Functions in Analytical Databases: Compilation, Benchmarking, and Optimization** [[paper]](https://www.vldb.org/pvldb/vol19/p1441-rajan.pdf) 🏆 *Best Research Paper Honorable Mention* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **HPCA 2026**
 
@@ -396,8 +397,8 @@ _GPU kernel optimization, kernel fusion, GPU sharing and scheduling, GPU data pr
 **PLDI 2026**
 
 - **Kuiper: Correct and Efficient GPU Programming with Dependent Types and Separation Logic** [[paper]](https://doi.org/10.1145/3808280)
-- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
-- **Neptune: Advanced ML Operator Fusion for Locality and Parallelism on GPUs** [[paper]](https://doi.org/10.1145/3808298) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+- ⭐ **Modular GPU Programming with Typed Perspectives** [[paper]](https://doi.org/10.1145/3808290) 🏆 *Distinguished Paper* <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **Neptune: Advanced ML Operator Fusion for Locality and Parallelism on GPUs** [[paper]](https://doi.org/10.1145/3808298) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **SOSP 2025**
 
@@ -440,7 +441,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **OSDI 2026**
 
-- **TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators** [[paper]](https://www.usenix.org/conference/osdi26/presentation/li-wei) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+- **TileLoom: Automatic Dataflow Planning for Tile-Based Languages on Spatial Dataflow Accelerators** [[paper]](https://www.usenix.org/conference/osdi26/presentation/li-wei) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **μShell: A Microkernel-based FPGA Shell Architecture** [[paper]](https://www.usenix.org/conference/osdi26/presentation/chen-jiyang)
 
 **NSDI 2026**
@@ -449,7 +450,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **ASPLOS 2026**
 
-- **RedFuser: An Automatic Operator Fusion Framework for Cascaded Reductions on AI Accelerators** [[paper]](https://doi.org/10.1145/3779212.3790209) 🏆 *Best Paper Honorable Mention* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+- **RedFuser: An Automatic Operator Fusion Framework for Cascaded Reductions on AI Accelerators** [[paper]](https://doi.org/10.1145/3779212.3790209) 🏆 *Best Paper Honorable Mention* <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **The Configuration Wall: Characterization and Elimination of Accelerator Configuration Overhead** [[paper]](https://doi.org/10.1145/3760250.3762225)
 
 **SIGMOD 2026**
@@ -467,15 +468,15 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **ISCA 2026**
 
-- **CODO: An Automated Compiler for Comprehensive Dataflow Optimization** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00018) 🏆 *Best Paper Nominee*
+- **CODO: An Automated Compiler for Comprehensive Dataflow Optimization** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00018) 🏆 *Best Paper Nominee* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 - **ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00100)
 
 **MICRO 2026**
 
 - **Elastic LLM Serving on FPGAs via Partial Reconfiguration: A Case Study Using the Altera FPGA AI Suite** [[search]](https://scholar.google.com/scholar?q=%22Elastic%20LLM%20Serving%20on%20FPGAs%20via%20Partial%20Reconfiguration%3A%20A%20Case%20Study%20Using%20the%20Altera%20FPGA%20AI%20Suite%22)
 - **MMAscope: Microarchitectural Characterization of Multi-Precision Arithmetic Pipelines in Modern Tensor Cores** [[search]](https://scholar.google.com/scholar?q=%22MMAscope%3A%20Microarchitectural%20Characterization%20of%20Multi-Precision%20Arithmetic%20Pipelines%20in%20Modern%20Tensor%20Cores%22)
-- **MTIA-RT: Enabling a Native PyTorch Experience on Custom AI ASICs** [[search]](https://scholar.google.com/scholar?q=%22MTIA-RT%3A%20Enabling%20a%20Native%20PyTorch%20Experience%20on%20Custom%20AI%20ASICs%22)
-- **SNECKO: Efficient GEMM Mapping on Versal ACAP Heterogeneous Spatial Architecture** [[search]](https://scholar.google.com/scholar?q=%22SNECKO%3A%20Efficient%20GEMM%20Mapping%20on%20Versal%20ACAP%20Heterogeneous%20Spatial%20Architecture%22)
+- **MTIA-RT: Enabling a Native PyTorch Experience on Custom AI ASICs** [[search]](https://scholar.google.com/scholar?q=%22MTIA-RT%3A%20Enabling%20a%20Native%20PyTorch%20Experience%20on%20Custom%20AI%20ASICs%22) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **SNECKO: Efficient GEMM Mapping on Versal ACAP Heterogeneous Spatial Architecture** [[search]](https://scholar.google.com/scholar?q=%22SNECKO%3A%20Efficient%20GEMM%20Mapping%20on%20Versal%20ACAP%20Heterogeneous%20Spatial%20Architecture%22) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **HPCA 2026**
 
@@ -498,7 +499,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **NSDI 2025**
 
-- **Enabling Portable and High-Performance SmartNIC Programs with Alkali** [[paper]](https://www.usenix.org/conference/nsdi25/presentation/lin-jiaxin)
+- **Enabling Portable and High-Performance SmartNIC Programs with Alkali** [[paper]](https://www.usenix.org/conference/nsdi25/presentation/lin-jiaxin) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **ASPLOS 2025**
 
@@ -525,7 +526,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **MICRO 2025**
 
-- **StreamTensor: Make Tensors Stream in Dataflow Accelerators for LLMs** [[paper]](https://doi.org/10.1145/3725843.3762817)
+- **StreamTensor: Make Tensors Stream in Dataflow Accelerators for LLMs** [[paper]](https://doi.org/10.1145/3725843.3762817) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **SC 2025**
 
@@ -533,11 +534,11 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **ASPLOS 2024**
 
-- **Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors** [[search]](https://scholar.google.com/scholar?q=%22Automatic%20Generation%20of%20Vectorizing%20Compilers%20for%20Customizable%20Digital%20Signal%20Processors%22) 🏆 *Best Paper*
+- ⭐ **Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors** [[paper]](https://doi.org/10.1145/3617232.3624873) 🏆 *Best Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **ASPLOS 2023**
 
-- **eHDL: Turning eBPF/XDP Programs into Hardware Designs for the NIC** [[paper]](https://doi.org/10.1145/3582016.3582035) 🏆 *Distinguished Paper*
+- **eHDL: Turning eBPF/XDP Programs into Hardware Designs for the NIC** [[paper]](https://doi.org/10.1145/3582016.3582035) 🏆 *Distinguished Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -552,7 +553,7 @@ _PIM compilers, autotuning, allocators, scheduling and PIM-aware data structures
 
 - **AXLE: Coordinated Offloading with Asynchronous Back-Streaming in Computational Memory Systems** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00179)
 - **COSM: A Cooperative Scheduling Framework for Concurrent PIM and CPU Execution on Mobile Devices** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00019) 🏆 *Best Paper Nominee*
-- **DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00180)
+- **DCC: Data-Centric Compilation of Machine Learning Kernels for Processing-In-Memory Architectures** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00180) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **HPCA 2026**
 
@@ -572,16 +573,16 @@ _PIM compilers, autotuning, allocators, scheduling and PIM-aware data structures
 
 **ISCA 2025**
 
-- **ATiM: Autotuning Tensor Programs for Processing-in-DRAM** [[paper]](https://doi.org/10.1145/3695053.3731096) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
-- **OptiPIM: Optimizing Processing-in-Memory Acceleration Using Integer Linear Programming** [[paper]](https://doi.org/10.1145/3695053.3731041)
+- **ATiM: Autotuning Tensor Programs for Processing-in-DRAM** [[paper]](https://doi.org/10.1145/3695053.3731096) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **OptiPIM: Optimizing Processing-in-Memory Acceleration Using Integer Linear Programming** [[paper]](https://doi.org/10.1145/3695053.3731041) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **HPCA 2025**
 
-- **UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures** [[paper]](https://doi.org/10.1109/HPCA61900.2025.00054) 🏆 *Best Paper Honorable Mention*
+- **UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures** [[paper]](https://doi.org/10.1109/HPCA61900.2025.00054) 🏆 *Best Paper Honorable Mention* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **HPCA 2024**
 
-- **Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology** [[paper]](https://doi.org/10.1109/HPCA57654.2024.00029) 🏆 *Best Paper*
+- ⭐ **Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology** [[paper]](https://doi.org/10.1109/HPCA57654.2024.00029) 🏆 *Best Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 #### Storage Hierarchy and I/O Performance
 
@@ -668,16 +669,16 @@ _CPU-GPU heterogeneous execution, superchip offloading, binary translation and c
 
 **SC 2025**
 
-- **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [[paper]](https://doi.org/10.1145/3712285.3759900) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
-- **Zero-Value Code Specialization via Profile-Guided Control Data Flow Analysis** [[paper]](https://doi.org/10.1145/3712285.3759840)
+- **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [[paper]](https://doi.org/10.1145/3712285.3759900) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **Zero-Value Code Specialization via Profile-Guided Control Data Flow Analysis** [[paper]](https://doi.org/10.1145/3712285.3759840) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **PLDI 2025**
 
-- **Lightweight and Locality-Aware Composition of Black-Box Subroutines** [[paper]](https://doi.org/10.1145/3729292)
+- **Lightweight and Locality-Aware Composition of Black-Box Subroutines** [[paper]](https://doi.org/10.1145/3729292) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **ASPLOS 2023**
 
-- **Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications** [[paper]](https://doi.org/10.1145/3575693.3575727) 🏆 *Distinguished Paper*
+- **Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications** [[paper]](https://doi.org/10.1145/3575693.3575727) 🏆 *Distinguished Paper* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 #### Profiling, Performance Modeling and Simulation
 
@@ -734,7 +735,7 @@ _Profilers, tracing, analytical and ML performance models, simulators, power/ene
 **MICRO 2025**
 
 - **Dissecting and Modeling the Architecture of Modern GPU Cores** [[paper]](https://doi.org/10.1145/3725843.3756041)
-- **PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework** [[paper]](https://doi.org/10.1145/3725843.3756045)
+- **PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework** [[paper]](https://doi.org/10.1145/3725843.3756045) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 **SC 2025**
 
