@@ -213,10 +213,10 @@ influential:
   venue: IEEE Computer 1982
   link: https://doi.org/10.1109/MC.1982.1653825
   gs: 3686
-- title: 'LLVM: A Compilation Framework for Lifelong Program Analysis & Transformation'
-  venue: CGO 2004
-  link: https://doi.org/10.1109/CGO.2004.1281665
-  gs: 9270
+- title: 'Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks'
+  venue: ISCA 2016
+  link: https://ieeexplore.ieee.org/abstract/document/7738524/
+  gs: 2466
 - title: The Tensor Algebra Compiler (TACO)
   venue: OOPSLA 2017
   link: https://doi.org/10.1145/3133901

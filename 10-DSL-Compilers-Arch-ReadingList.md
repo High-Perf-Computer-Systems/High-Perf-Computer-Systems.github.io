@@ -22,10 +22,10 @@ The ten papers selected for student presentations in this section. Citation coun
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
 - [Why Systolic Architectures?](https://doi.org/10.1109/MC.1982.1653825) [IEEE Computer 1982] · 3,686 citations §
-- [LLVM](https://doi.org/10.1109/CGO.2004.1281665) [CGO 2004] · 9,270 citations §
 - [PLuTo](https://doi.org/10.1145/1375581.1375595) [PLDI 2008] · 1,370 citations
 - [Chisel](https://doi.org/10.1145/2228360.2228584) [DAC 2012] · 1,783 citations
 - [DianNao](https://doi.org/10.1145/2541940.2541967) [ASPLOS 2014] · 2,321 citations
+- [Eyeriss](https://ieeexplore.ieee.org/abstract/document/7738524/) [ISCA 2016] · 2,466 citations §
 - [TACO](https://doi.org/10.1145/3133901) [OOPSLA 2017] · 695 citations §
 - [TPU](https://doi.org/10.1145/3079856.3080246) [ISCA 2017] · 8,131 citations
 - [Plasticine](https://doi.org/10.1145/3079856.3080256) [ISCA 2017] · 486 citations
