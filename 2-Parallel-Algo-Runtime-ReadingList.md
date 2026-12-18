@@ -173,7 +173,7 @@ _Pipeline, sequence/context and tensor parallel schemes and schedules for traini
 
 **SC 2025**
 
-- **RingX: Scalable Parallel Attention for Long-Context Learning on HPC** [[paper]](https://doi.org/10.1145/3712285.3759859)
+- **RingX: Scalable Parallel Attention for Long-Context Learning on HPC** [[paper]](https://doi.org/10.1145/3712285.3759859) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **SlimPipe: Memory-Thrifty and Efficient Pipeline Parallelism for Long-Context LLM Training** [[paper]](https://doi.org/10.1145/3712285.3759855) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **UltraAttn: Efficiently Parallelizing Attention through Hierarchical Context-Tiling** [[paper]](https://doi.org/10.1145/3712285.3759894) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
@@ -241,7 +241,7 @@ _Straggler detection, elastic/malleable training, checkpointing and failure diag
 **MLSys 2026**
 
 - **FlexTrain: Scalable Hybrid-Parallel Training with Elastic Resource Utilization and Consistent Accuracy** [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/3c40417b8dca30c08cc361df5b33ad7e-Abstract-Conference.html)
-- **FreeScale: Distributed Training for Sequence Recommendation Models with Minimal Scaling Cost** [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/f189e7580acad0fc7fd45405817ddee3-Abstract-Conference.html)
+- **FreeScale: Distributed Training for Sequence Recommendation Models with Minimal Scaling Cost** [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/f189e7580acad0fc7fd45405817ddee3-Abstract-Conference.html) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **GUARD: SCALABLE STRAGGLER DETECTION AND NODE HEALTH MANAGEMENT FOR LARGE-SCALE TRAINING** [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/339caf45a6fa281cae8adc6465343464-Abstract-Conference.html)
 
 **PPoPP 2026**

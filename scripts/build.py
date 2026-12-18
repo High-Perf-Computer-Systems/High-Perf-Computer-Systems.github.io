@@ -99,13 +99,13 @@ def score(p, sec):
 
 
 # displayed members of each section (ranked sections are capped)
-members = {}
+members, trimmed = {}, set()
 for s, sec in SECTIONS.items():
     ps = [p for p in papers if s in p.get("sections", {})]
     if sec.get("ranked"):
         ps.sort(key=lambda p: -score(p, s))
-        if sec.get("cap"):
-            ps = ps[:sec["cap"]]
+        if sec.get("cap") and len(ps) > sec["cap"]:
+            ps, _ = ps[:sec["cap"]], trimmed.add(s)
     members[s] = ps
 cross = collections.defaultdict(set)
 for s, ps in members.items():
@@ -168,7 +168,8 @@ def coverage(rows):
 def render(sec):
     s = SECTIONS[sec]
     name, fname, scope = s["name"], s["file"], s["scope"]
-    ranked, cap = bool(s.get("ranked")), s.get("cap")
+    ranked = bool(s.get("ranked"))
+    cap = s.get("cap") if sec in trimmed else None  # mention the cap only when it drops papers
     subs = [(t["group"], t["name"], t["description"]) for t in s["subtopics"]]
     rows = members[sec]
     order = {norm_title(p["title"]): i for i, p in enumerate(rows)}

@@ -87,7 +87,7 @@ mirror:
   readme: https://raw.githubusercontent.com/bass-research-group/ANNS-ReadingList/main/README.md
   repo: https://github.com/bass-research-group/ANNS-ReadingList
 ranking:
-  cap: 250
+  cap: 399
   award_win: 6
   award_other: 4
   top10_bonus: 100
@@ -565,7 +565,7 @@ sections:
     scope: LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation
       / multimodal / agentic workloads.
     ranked: true
-    cap: 250
+    cap: 399
     keywords:
       strong:
       - \bLLMs?\b
