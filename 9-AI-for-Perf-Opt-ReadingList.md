@@ -11,7 +11,7 @@ The ten papers selected for student presentations in this section. Citation coun
 | 1 | [λ-Tune: Harnessing Large Language Models for Automated Database System Tuning](https://doi.org/10.1145/3709652) | SIGMOD 2025 | 78 |  |
 | 2 | [LLM-R2: A Large Language Model Enhanced Rule-based Rewrite System for Boosting Query Efficiency](https://www.vldb.org/pvldb/vol18/p53-yuan.pdf) | VLDB 2025 | 96 |  |
 | 3 | [KernelBench: Can LLMs Write Efficient GPU Kernels?](https://arxiv.org/abs/2502.10517) | ICML 2025 | 386 |  |
-| 4 | [PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization](https://arxiv.org/abs/2607.19653) | arXiv 2026 | 12 |  |
+| 4 | [PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization](https://arxiv.org/abs/2607.19653) | ICSE 2027 | 12 |  |
 | 5 | [PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction](https://doi.org/10.1109/ISCA66397.2026.00126) | ISCA 2026 | 9 |  |
 | 6 | [PF-LLM: Large Language Model Hinted Hardware Prefetching](https://doi.org/10.1145/3779212.3790202) | ASPLOS 2026 | 6 | Best Paper |
 | 7 | [AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html) | MLSys 2026 | 40 |  |
