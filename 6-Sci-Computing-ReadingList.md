@@ -29,20 +29,20 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Sparse and Dense Linear Algebra](#sparse-and-dense-linear-algebra) (47)
-    - [Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) (20)
-    - [Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) (13)
-    - [Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) (14)
-  - [Stencils, FFT and Scientific Simulation](#stencils-fft-and-scientific-simulation) (43)
-    - [Stencils and FFT](#stencils-and-fft) (9)
-    - [Large-Scale Scientific Simulation](#large-scale-scientific-simulation) (34)
-  - [Quantum Computing Systems](#quantum-computing-systems) (54)
-    - [Quantum Compilers and Programming](#quantum-compilers-and-programming) (19)
+  - [Sparse and Dense Linear Algebra](#sparse-and-dense-linear-algebra) (64)
+    - [Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) (29)
+    - [Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) (16)
+    - [Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) (19)
+  - [Stencils, FFT and Scientific Simulation](#stencils-fft-and-scientific-simulation) (51)
+    - [Stencils and FFT](#stencils-and-fft) (14)
+    - [Large-Scale Scientific Simulation](#large-scale-scientific-simulation) (37)
+  - [Quantum Computing Systems](#quantum-computing-systems) (72)
+    - [Quantum Compilers and Programming](#quantum-compilers-and-programming) (26)
     - [Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) (9)
-    - [Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) (14)
-    - [Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) (12)
-  - [Scientific Data Compression](#scientific-data-compression) (13)
-    - [Scientific Data Compression](#scientific-data-compression) (13)
+    - [Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) (22)
+    - [Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) (15)
+  - [Scientific Data Compression](#scientific-data-compression) (15)
+    - [Scientific Data Compression](#scientific-data-compression) (15)
 
 ## How this list is organized
 
@@ -69,8 +69,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -78,33 +78,33 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**157** papers: 148 from 2025 on, plus 9 award winners from 2023–2024.
+**202** papers: 193 from 2025 on, plus 9 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
 | OSDI | — | — | 2 | 1 | — | 3 |
-| ASPLOS | — | — | 8 | 6 | — | 14 |
+| ASPLOS | — | — | 8 | 6 | 6 | 20 |
 | SIGMOD | — | — | 2 | — | 2 | 4 |
 | VLDB | — | — | 2 | 1 | — | 3 |
 | ISCA | — | — | 10 | 11 | — | 21 |
 | MICRO | — | — | 11 | 6 | — | 17 |
-| HPCA | — | — | 3 | 8 | — | 11 |
+| HPCA | — | — | 3 | 8 | 17 | 28 |
 | SC | 3 | 3 | 37 | 14 | — | 57 |
-| PPoPP | — | 1 | 8 | 9 | — | 18 |
+| PPoPP | — | 1 | 8 | 9 | 22 | 40 |
 | PLDI | 2 | — | 2 | 5 | — | 9 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
-| [Sparse and Dense Linear Algebra: Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) | 2 | 0 | 11 | 6 | 1 | 20 |
-| [Sparse and Dense Linear Algebra: Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) | 0 | 0 | 9 | 4 | 0 | 13 |
-| [Sparse and Dense Linear Algebra: Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) | 0 | 0 | 7 | 7 | 0 | 14 |
-| [Stencils, FFT and Scientific Simulation: Stencils and FFT](#stencils-and-fft) | 0 | 1 | 5 | 3 | 0 | 9 |
-| [Stencils, FFT and Scientific Simulation: Large-Scale Scientific Simulation](#large-scale-scientific-simulation) | 2 | 2 | 19 | 11 | 0 | 34 |
-| [Quantum Computing Systems: Quantum Compilers and Programming](#quantum-compilers-and-programming) | 1 | 0 | 8 | 10 | 0 | 19 |
+| [Sparse and Dense Linear Algebra: Sparse Kernels on CPUs and GPUs](#sparse-kernels-on-cpus-and-gpus) | 2 | 0 | 11 | 6 | 10 | 29 |
+| [Sparse and Dense Linear Algebra: Sparse Accelerators and Architectures](#sparse-accelerators-and-architectures) | 0 | 0 | 9 | 4 | 3 | 16 |
+| [Sparse and Dense Linear Algebra: Dense Linear Algebra, Solvers and Mixed Precision](#dense-linear-algebra-solvers-and-mixed-precision) | 0 | 0 | 7 | 7 | 5 | 19 |
+| [Stencils, FFT and Scientific Simulation: Stencils and FFT](#stencils-and-fft) | 0 | 1 | 5 | 3 | 5 | 14 |
+| [Stencils, FFT and Scientific Simulation: Large-Scale Scientific Simulation](#large-scale-scientific-simulation) | 2 | 2 | 19 | 11 | 3 | 37 |
+| [Quantum Computing Systems: Quantum Compilers and Programming](#quantum-compilers-and-programming) | 1 | 0 | 8 | 10 | 7 | 26 |
 | [Quantum Computing Systems: Quantum Circuit Simulation and Hybrid Systems](#quantum-circuit-simulation-and-hybrid-systems) | 0 | 0 | 4 | 4 | 1 | 9 |
-| [Quantum Computing Systems: Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) | 0 | 1 | 7 | 6 | 0 | 14 |
-| [Quantum Computing Systems: Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) | 0 | 0 | 5 | 7 | 0 | 12 |
-| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 0 | 0 | 10 | 3 | 0 | 13 |
+| [Quantum Computing Systems: Fault-Tolerant Quantum Architectures](#fault-tolerant-quantum-architectures) | 0 | 1 | 7 | 6 | 8 | 22 |
+| [Quantum Computing Systems: Quantum Error Correction Decoding and Calibration](#quantum-error-correction-decoding-and-calibration) | 0 | 0 | 5 | 7 | 3 | 15 |
+| [Scientific Data Compression: Scientific Data Compression](#scientific-data-compression) | 0 | 0 | 10 | 3 | 2 | 15 |
 
 ### Sparse and Dense Linear Algebra
 
@@ -113,9 +113,27 @@ The ten papers selected for student presentations in this section. Citation coun
 _SpMV, SpMM, SpGEMM, sparse tensor contraction and sparse solvers kernels and formats on general-purpose hardware_
 
 
+**ASPLOS 2027**
+
+- **Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution** [[paper]](https://doi.org/10.1145/3845814.3850062) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+
 **SIGMOD 2027**
 
 - **NeutronSparse: Coordinating Heterogeneous Engines for Sparse Matrix Multiplication on NPUs** [[search]](https://scholar.google.com/scholar?q=%22NeutronSparse%3A%20Coordinating%20Heterogeneous%20Engines%20for%20Sparse%20Matrix%20Multiplication%20on%20NPUs%22) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+
+**HPCA 2027**
+
+- **Sprite: Bridging the Gap in SpMM Kernel at Low-Level Sparsity for Efficient LLM Inference** [[search]](https://scholar.google.com/scholar?q=%22Sprite%3A%20Bridging%20the%20Gap%20in%20SpMM%20Kernel%20at%20Low-Level%20Sparsity%20for%20Efficient%20LLM%20Inference%22) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+
+**PPoPP 2027**
+
+- **Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs** [[paper]](https://arxiv.org/abs/2611.01936) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+- **FlashSpTC: Harnessing Sparse Tensor Cores for General-purpose Sparse Matrix Computations** [[search]](https://scholar.google.com/scholar?q=%22FlashSpTC%3A%20Harnessing%20Sparse%20Tensor%20Cores%20for%20General-purpose%20Sparse%20Matrix%20Computations%22)
+- **FlexSpGEMM: Adaptive Tiling and Hybrid Execution for SpGEMM on Modern GPUs** [[search]](https://scholar.google.com/scholar?q=%22FlexSpGEMM%3A%20Adaptive%20Tiling%20and%20Hybrid%20Execution%20for%20SpGEMM%20on%20Modern%20GPUs%22)
+- **SparCT: Enabling Practical Sparse-View Synchrotron CT with Single-Copy Bidirectional SpMM** [[search]](https://scholar.google.com/scholar?q=%22SparCT%3A%20Enabling%20Practical%20Sparse-View%20Synchrotron%20CT%20with%20Single-Copy%20Bidirectional%20SpMM%22)
+- **SparseCraft: Building Performance-Portable Sparse Kernels by Pre-Trained and Fine-Tuned Blocks** [[search]](https://scholar.google.com/scholar?q=%22SparseCraft%3A%20Building%20Performance-Portable%20Sparse%20Kernels%20by%20Pre-Trained%20and%20Fine-Tuned%20Blocks%22)
+- **Tessellating Matrix-Power-Vector Kernel** [[search]](https://scholar.google.com/scholar?q=%22Tessellating%20Matrix-Power-Vector%20Kernel%22)
+- **Weft: Harnessing the Directional Anisotropy of Sparse Matrix Multiplication on Tensor Cores** [[search]](https://scholar.google.com/scholar?q=%22Weft%3A%20Harnessing%20the%20Directional%20Anisotropy%20of%20Sparse%20Matrix%20Multiplication%20on%20Tensor%20Cores%22)
 
 **ASPLOS 2026**
 
@@ -174,6 +192,15 @@ _SpMV, SpMM, SpGEMM, sparse tensor contraction and sparse solvers kernels and fo
 _Dedicated accelerators, sparse tensor cores, dataflows, tiling and cache designs for sparse algebra_
 
 
+**ASPLOS 2027**
+
+- **SparseX-PIM: Sparse Linear Algebra on Processing-in-Memory** [[paper]](https://doi.org/10.1145/3845814.3850078) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+
+**HPCA 2027**
+
+- **ORCA: Reconciling Out-of-Order Execution with Canonical CSR Materialization for SpGEMM** [[search]](https://scholar.google.com/scholar?q=%22ORCA%3A%20Reconciling%20Out-of-Order%20Execution%20with%20Canonical%20CSR%20Materialization%20for%20SpGEMM%22)
+- **Vamos: Accelerating Sparse Matrix Multiplication by Mitigating Merge-Stage Bottleneck** [[search]](https://scholar.google.com/scholar?q=%22Vamos%3A%20Accelerating%20Sparse%20Matrix%20Multiplication%20by%20Mitigating%20Merge-Stage%20Bottleneck%22)
+
 **ISCA 2026**
 
 - **Harmonia: A Unified Hierarchical Scheduling Framework for Sparse Matrix Multiplication** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00151)
@@ -203,6 +230,17 @@ _Dedicated accelerators, sparse tensor cores, dataflows, tiling and cache design
 
 _GEMM, eigen/SVD, multigrid and preconditioners, Krylov methods, low/extended/mixed-precision numerics_
 
+
+**HPCA 2027**
+
+- **ARIT: An Analog RNS-based Iterative Solver for Extending Native Crossbar Precision** [[search]](https://scholar.google.com/scholar?q=%22ARIT%3A%20An%20Analog%20RNS-based%20Iterative%20Solver%20for%20Extending%20Native%20Crossbar%20Precision%22)
+
+**PPoPP 2027**
+
+- **EvoCG: Self-Evolving Precision Control for Faster Conjugate Gradient** [[paper]](https://arxiv.org/abs/2611.04469)
+- **High Performance Batched Symmetric Eigenvalue Decomposition via MRRR Tridiagonal Solver** [[search]](https://scholar.google.com/scholar?q=%22High%20Performance%20Batched%20Symmetric%20Eigenvalue%20Decomposition%20via%20MRRR%20Tridiagonal%20Solver%22)
+- **LinglongAMG: A Memory-Efficient Algebraic Multigrid Solver on GPUs** [[search]](https://scholar.google.com/scholar?q=%22LinglongAMG%3A%20A%20Memory-Efficient%20Algebraic%20Multigrid%20Solver%20on%20GPUs%22)
+- **Revisiting Eigenvalue-Only Divide-and-Conquer Tridiagonal Eigensolver from Algorithmic Perspective** [[paper]](https://arxiv.org/abs/2605.26599)
 
 **MICRO 2026**
 
@@ -242,6 +280,14 @@ _GEMM, eigen/SVD, multigrid and preconditioners, Krylov methods, low/extended/mi
 _Stencil and FFT computation on tensor cores, matrix units and wafer-scale or vector hardware_
 
 
+**PPoPP 2027**
+
+- **FlowStencil: Latency-Oriented Execution for High-Throughput Stencils on Modern GPUs** [[search]](https://scholar.google.com/scholar?q=%22FlowStencil%3A%20Latency-Oriented%20Execution%20for%20High-Throughput%20Stencils%20on%20Modern%20GPUs%22)
+- **L2LBM: Model-Guided L2 Temporal Blocking for GPU Lattice Boltzmann Solvers** [[search]](https://scholar.google.com/scholar?q=%22L2LBM%3A%20Model-Guided%20L2%20Temporal%20Blocking%20for%20GPU%20Lattice%20Boltzmann%20Solvers%22)
+- **Pushing the Stencil Frontier with Repurposed Tensor Memory** [[search]](https://scholar.google.com/scholar?q=%22Pushing%20the%20Stencil%20Frontier%20with%20Repurposed%20Tensor%20Memory%22)
+- **xFFT: Accelerating FFT with Tensor Cores** [[search]](https://scholar.google.com/scholar?q=%22xFFT%3A%20Accelerating%20FFT%20with%20Tensor%20Cores%22)
+- **ZAStencil: Cost-Guided Stencil Mapping on Arm SME2** [[search]](https://scholar.google.com/scholar?q=%22ZAStencil%3A%20Cost-Guided%20Stencil%20Mapping%20on%20Arm%20SME2%22)
+
 **ASPLOS 2026**
 
 - **An MLIR Lowering Pipeline for Stencils at Wafer-Scale** [[paper]](https://doi.org/10.1145/3779212.3790124) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
@@ -273,6 +319,12 @@ _Stencil and FFT computation on tensor cores, matrix units and wafer-scale or ve
 
 _Molecular dynamics, climate, cosmology, materials, quantum chemistry and Gordon Bell-style exascale applications_
 
+
+**PPoPP 2027**
+
+- **Low-Rank Iterative Eigensolvers for Large-Scale Excited-State Calculations: Scaling GW--BSE to 140K Atoms** [[search]](https://scholar.google.com/scholar?q=%22Low-Rank%20Iterative%20Eigensolvers%20for%20Large-Scale%20Excited-State%20Calculations%3A%20Scaling%20GW--BSE%20to%20140K%20Atoms%22)
+- **Speculation-Aware GPU Inference for Optimistic Parallel Discrete Event Simulation** [[search]](https://scholar.google.com/scholar?q=%22Speculation-Aware%20GPU%20Inference%20for%20Optimistic%20Parallel%20Discrete%20Event%20Simulation%22)
+- **SPLICE: Scalable Parallel Integral Computation via Efficient Recurrence-Graph Execution** [[search]](https://scholar.google.com/scholar?q=%22SPLICE%3A%20Scalable%20Parallel%20Integral%20Computation%20via%20Efficient%20Recurrence-Graph%20Execution%22)
 
 **SC 2026**
 
@@ -334,6 +386,22 @@ _Molecular dynamics, climate, cosmology, materials, quantum chemistry and Gordon
 
 _Circuit optimization, qubit mapping/routing, Hamiltonian simulation compilation, quantum program abstractions and OS support_
 
+
+**ASPLOS 2027**
+
+- **Accordion: An End-to-end Approach for Fermionic Simulation in Quantum Devices** [[paper]](https://doi.org/10.1145/3845814.3850043)
+- **Erasynth: Improving Quantum Uncomputation with Structural Measurements** [[paper]](https://doi.org/10.1145/3845814.3850084)
+
+**HPCA 2027**
+
+- **A Case for Privacy-Aware Surface Code Lattice Surgery Compilers** [[search]](https://scholar.google.com/scholar?q=%22A%20Case%20for%20Privacy-Aware%20Surface%20Code%20Lattice%20Surgery%20Compilers%22)
+- **BEACON: Broadcast-Enabled AC-Window Compilation for All-Electronic Trapped-Ion** [[search]](https://scholar.google.com/scholar?q=%22BEACON%3A%20Broadcast-Enabled%20AC-Window%20Compilation%20for%20All-Electronic%20Trapped-Ion%22)
+- **BRIDGE: Lazy-Move Compilation for Dual-Species Neutral-Atom Quantum Computers** [[paper]](https://arxiv.org/abs/2606.31833)
+- **Compilation-Aware Adaptive Ansatz for Near-Term and Early Fault-Tolerant Quantum Chemistry** [[search]](https://scholar.google.com/scholar?q=%22Compilation-Aware%20Adaptive%20Ansatz%20for%20Near-Term%20and%20Early%20Fault-Tolerant%20Quantum%20Chemistry%22)
+
+**PPoPP 2027**
+
+- **Efficient Compilation for Hamiltonian Simulation via Global Binary Symplectic Form Simplification** [[paper]](https://arxiv.org/abs/2608.11579)
 
 **ASPLOS 2026**
 
@@ -433,6 +501,20 @@ _Classical simulation of quantum circuits, tensor-network and hybrid quantum-cla
 _Architectures, layout and scheduling for fault-tolerant, QCCD, photonic and distributed quantum machines_
 
 
+**ASPLOS 2027**
+
+- **MagicFlow: Breaking the Magic State Bottleneck for Scalable Fault-Tolerant Quantum Computing** [[paper]](https://doi.org/10.1145/3845814.3850030)
+- **Trident: Efficient Load Verification for Yoked Surface Codes using a Three-Level Memory Hierarchy** [[paper]](https://doi.org/10.1145/3845814.3850031)
+
+**HPCA 2027**
+
+- **Factorize to Parallelize: Unlocking Motion Concurrency in Neutral-Atom Architectures** [[search]](https://scholar.google.com/scholar?q=%22Factorize%20to%20Parallelize%3A%20Unlocking%20Motion%20Concurrency%20in%20Neutral-Atom%20Architectures%22)
+- **KOVAL-Q: An EDA Kernel for Optimizing and Verifying Lattice Surgery Primitives with Arbitrary Surface-code Encoded Logical Qubits** [[search]](https://scholar.google.com/scholar?q=%22KOVAL-Q%3A%20An%20EDA%20Kernel%20for%20Optimizing%20and%20Verifying%20Lattice%20Surgery%20Primitives%20with%20Arbitrary%20Surface-code%20Encoded%20Logical%20Qubits%22)
+- **Loss-Correcting Fault-Tolerant Quantum Computers for Neutral Atoms** [[search]](https://scholar.google.com/scholar?q=%22Loss-Correcting%20Fault-Tolerant%20Quantum%20Computers%20for%20Neutral%20Atoms%22)
+- **PACE: Enabling Fast Transversal CNOTs through Decoder-Aware Co-Design on Surface Code** [[search]](https://scholar.google.com/scholar?q=%22PACE%3A%20Enabling%20Fast%20Transversal%20CNOTs%20through%20Decoder-Aware%20Co-Design%20on%20Surface%20Code%22)
+- **Quantum Product Codes on Neutral Atom Arrays: Architecture and Compilation Co-Design** [[search]](https://scholar.google.com/scholar?q=%22Quantum%20Product%20Codes%20on%20Neutral%20Atom%20Arrays%3A%20Architecture%20and%20Compilation%20Co-Design%22)
+- **Rotation-Directed Pre-Computation: A Low-Cost Mechanism for Accelerating Rotation Gates** [[search]](https://scholar.google.com/scholar?q=%22Rotation-Directed%20Pre-Computation%3A%20A%20Low-Cost%20Mechanism%20for%20Accelerating%20Rotation%20Gates%22)
+
 **ASPLOS 2026**
 
 - **Accelerating Computation in Quantum LDPC Code** [[paper]](https://doi.org/10.1145/3779212.3790122)
@@ -476,6 +558,12 @@ _Architectures, layout and scheduling for fault-tolerant, QCCD, photonic and dis
 _Real-time QEC decoders, predecoders, qLDPC decoding, syndrome processing and calibration_
 
 
+**HPCA 2027**
+
+- **Automated Predecoder Construction for General qLDPC Codes to Reduce QCI Resource Costs** [[paper]](https://arxiv.org/abs/2605.03180)
+- **ResQEC: A General Framework for Parallel and Accurate qLDPC Decoding with Residual Block** [[search]](https://scholar.google.com/scholar?q=%22ResQEC%3A%20A%20General%20Framework%20for%20Parallel%20and%20Accurate%20qLDPC%20Decoding%20with%20Residual%20Block%22)
+- **Sharingan: Efficient qLDPC Decoding for Atom Loss via Prior Amplification and Resolution** [[search]](https://scholar.google.com/scholar?q=%22Sharingan%3A%20Efficient%20qLDPC%20Decoding%20for%20Atom%20Loss%20via%20Prior%20Amplification%20and%20Resolution%22)
+
 **ISCA 2026**
 
 - **A Streaming Architecture for Quantum Error Syndrome Compression at 4 Kelvin** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00071)
@@ -514,6 +602,11 @@ _Real-time QEC decoders, predecoders, qLDPC decoding, syndrome processing and ca
 
 _Error-bounded lossy and lossless floating-point compression for scientific data on CPUs and GPUs_
 
+
+**PPoPP 2027**
+
+- **Falcons: Pushing the Speed-Ratio Limits of Lossy Compression for Parallel Scientific Applications** [[paper]](https://arxiv.org/abs/2610.41209)
+- **FSZ2: Advancing the Ratio–Throughput Frontier with Multi-Dimensional Adaptive Compression** [[search]](https://scholar.google.com/scholar?q=%22FSZ2%3A%20Advancing%20the%20Ratio%E2%80%93Throughput%20Frontier%20with%20Multi-Dimensional%20Adaptive%20Compression%22)
 
 **VLDB 2026**
 

@@ -47,13 +47,13 @@ The ten papers selected for student presentations in this section. Citation coun
     - [Database Knob and Configuration Tuning](#database-knob-and-configuration-tuning) (17)
     - [Learned Query Optimization and Rewriting](#learned-query-optimization-and-rewriting) (18)
     - [Learned Indexes and Learned Data Structures](#learned-indexes-and-learned-data-structures) (14)
-  - [AI for Code Optimization](#ai-for-code-optimization) (22)
-    - [LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) (12)
+  - [AI for Code Optimization](#ai-for-code-optimization) (24)
+    - [LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) (14)
     - [Tensor-Program Search and Compiler Autotuning](#tensor-program-search-and-compiler-autotuning) (10)
-  - [AI for Performance Modeling and Tuning](#ai-for-performance-modeling-and-tuning) (39)
+  - [AI for Performance Modeling and Tuning](#ai-for-performance-modeling-and-tuning) (44)
     - [Learned Performance and Cost Models](#learned-performance-and-cost-models) (13)
-    - [ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) (18)
-    - [ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) (8)
+    - [ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) (19)
+    - [ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) (12)
 
 ## How this list is organized
 
@@ -78,8 +78,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -87,21 +87,22 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**110** papers: 106 from 2025 on, plus 4 award winners from 2023–2024.
+**117** papers: 113 from 2025 on, plus 4 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
 | SOSP | — | — | — | 2 | — | 2 |
 | OSDI | — | — | 2 | 1 | — | 3 |
 | NSDI | 2 | 1 | 2 | 1 | — | 6 |
-| ASPLOS | — | — | 6 | 2 | — | 8 |
+| ASPLOS | — | — | 6 | 2 | 1 | 9 |
 | SIGMOD | — | — | 9 | 16 | 3 | 28 |
 | VLDB | — | — | 12 | 15 | 2 | 29 |
 | MLSys | 1 | — | 2 | 9 | — | 12 |
 | ISCA | — | — | 3 | 3 | — | 6 |
 | MICRO | — | — | 3 | 4 | — | 7 |
-| HPCA | — | — | 1 | 3 | — | 4 |
+| HPCA | — | — | 1 | 3 | 5 | 9 |
 | SC | — | — | 3 | — | — | 3 |
+| PPoPP | — | — | — | — | 1 | 1 |
 | PLDI | — | — | 1 | 1 | — | 2 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
@@ -109,11 +110,11 @@ The ten papers selected for student presentations in this section. Citation coun
 | [AI for Databases: Database Knob and Configuration Tuning](#database-knob-and-configuration-tuning) | 0 | 0 | 7 | 8 | 2 | 17 |
 | [AI for Databases: Learned Query Optimization and Rewriting](#learned-query-optimization-and-rewriting) | 0 | 0 | 8 | 8 | 2 | 18 |
 | [AI for Databases: Learned Indexes and Learned Data Structures](#learned-indexes-and-learned-data-structures) | 0 | 0 | 4 | 9 | 1 | 14 |
-| [AI for Code Optimization: LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) | 0 | 0 | 2 | 10 | 0 | 12 |
+| [AI for Code Optimization: LLM Kernel and Code Generation/Optimization](#llm-kernel-and-code-generationoptimization) | 0 | 0 | 2 | 10 | 2 | 14 |
 | [AI for Code Optimization: Tensor-Program Search and Compiler Autotuning](#tensor-program-search-and-compiler-autotuning) | 0 | 0 | 6 | 4 | 0 | 10 |
 | [AI for Performance Modeling and Tuning: Learned Performance and Cost Models](#learned-performance-and-cost-models) | 1 | 0 | 7 | 5 | 0 | 13 |
-| [AI for Performance Modeling and Tuning: ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) | 2 | 1 | 8 | 7 | 0 | 18 |
-| [AI for Performance Modeling and Tuning: ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) | 0 | 0 | 2 | 6 | 0 | 8 |
+| [AI for Performance Modeling and Tuning: ML-Driven Resource Management, Tuning and AIOps Agents](#ml-driven-resource-management-tuning-and-aiops-agents) | 2 | 1 | 8 | 7 | 1 | 19 |
+| [AI for Performance Modeling and Tuning: ML for Architecture and Hardware Design](#ml-for-architecture-and-hardware-design) | 0 | 0 | 2 | 6 | 4 | 12 |
 
 ### AI for Databases
 
@@ -192,6 +193,7 @@ _LLMs and agents that generate, optimize or verify GPU/accelerator kernels, para
 1. ⭐ **KernelEvolve: Scaling Agentic Kernel Coding for Heterogeneous AI Accelerators at Meta** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00063) · 51 citations
 1. ⭐ **AccelOpt: A Self-Improving LLM Agentic System for AI Accelerator Kernel Optimization** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0f8426558905746fc38da5e335700aec-Abstract-Conference.html) · 40 citations
 1. ⭐ **FlashInfer-Bench: Building the Virtuous Cycle for AI-driven LLM Systems** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/37e44c4b5321605735be9761f9b758fc-Abstract-Conference.html) · 36 citations
+1. **SpecGen: Accelerating Agentic Kernel Optimization with Speculative Generation** [PPoPP 2027] [[paper]](https://arxiv.org/abs/2606.17518) · 4 citations (Semantic Scholar)
 1. **Agentic Operator Generation for ML ASICs** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/8c54e9bfed4119c873f575d1d1e2f0a0-Abstract-Conference.html) · 9 citations
 1. **Optimizing PyTorch Inference with LLM-Based Multi-Agent Systems** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/bd49b53516ce9ea248fb73522d71a508-Abstract-Conference.html) · 9 citations
 1. **ECO: An AI-Driven Code Efficiency Optimizer for Warehouse Scale Computers (Operational Systems)** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/lin-hannah) · 7 citations
@@ -199,6 +201,7 @@ _LLMs and agents that generate, optimize or verify GPU/accelerator kernels, para
 1. **Demonstrating GenDB: Instance-Optimized and Customized Query Processing Code Generation via LLM Agents** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p4602-lao.pdf) · 3 citations
 1. **PROMPTS: PeRformance Optimization via Multi-Agent Planning for LLM Training and Serving** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/48253da5351effdfea994fd7bbff7005-Abstract-Conference.html) · 2 citations
 1. **QiMeng-Tensify: Scaling Up Tensor Computation Optimization via Architecture-Aware LLM-Guided MCTS** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00038) · 1 citations
+1. **LLM-CCL: An LLM-Driven Generator for Eﬀicient Collective Communication Schedules** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22LLM-CCL%3A%20An%20LLM-Driven%20Generator%20for%20E%EF%AC%80icient%20Collective%20Communication%20Schedules%22) · – citations <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 1. **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759900) · 2 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md), [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 1. **Reductive Analysis with Compiler-Guided Large Language Models for Input-Centric Code Optimizations** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729282) · 1 citations
 
@@ -258,6 +261,7 @@ _RL/ML for cloud resource allocation, OS/storage/network tuning, congestion cont
 1. **DarwinGame: Playing Tournaments for Tuning Applications in Noisy Cloud Environments** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707259) · 5 citations
 1. **TuxBot: Semantic-Aware Online OS Tuning with LLMs** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843885) · 1 citations
 1. **DBAgent: An RL-Based Agent for Autonomous Database Operations and Maintenance** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p3928-chen.pdf) · 1 citations
+1. **GiTT: Forecasting the GPU Thermal Profiles in AI Datacenters with Immersion Cooling Systems** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850052) · 0 citations (Semantic Scholar)
 1. **ProtoRAIL: A Risk-cognizant Imitation Agent for Adaptive vCPU Oversubscription In the Cloud** [MLSys 2025] [[paper]](https://openreview.net/forum?id=Dt8s7CIsEu) · 2 citations
 1. **P-MOSS: Scheduling Main-Memory Indexes Over NUMA Servers Using Next Token Prediction** [SIGMOD 2026] [[paper]](https://doi.org/10.1145/3786675) · – citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **ScaleSense: Cost-Intelligent Scaling Framework via Learned Resource Estimation in Alibaba AnalyticDB** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p4063-wu.pdf) · 0 citations
@@ -272,6 +276,10 @@ _ML-guided prefetching/memory management, LLM/ML hardware design, EDA, PPA predi
 1. **Unified LLM Model for Power, Performance, and Area Prediction from Hardware Code** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/0731f0e65559059eb9cd9d6f44ce2dd8-Abstract-Conference.html) · 3 citations
 1. **Learning to Walk: Architecting Learned Virtual Memory Translation** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756093) · 5 citations
 1. **Fidelio: Agentic AI Framework for Synthesizing Microarchitecture-Faithful Datacenter Benchmarks** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Fidelio%3A%20Agentic%20AI%20Framework%20for%20Synthesizing%20Microarchitecture-Faithful%20Datacenter%20Benchmarks%22) · 1 citations
+1. **GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.33859) · 0 citations (Semantic Scholar)
+1. **LIMO: A Lightweight, Multi-Objective Framework for Jointly Optimizing Microarchitectural Policies via Online Stochastic Gradient Estimation** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22LIMO%3A%20A%20Lightweight%2C%20Multi-Objective%20Framework%20for%20Jointly%20Optimizing%20Microarchitectural%20Policies%20via%20Online%20Stochastic%20Gradient%20Estimation%22) · – citations
+1. **PCSP: A Perceptron-Coordinated Spatial Prefetcher** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22PCSP%3A%20A%20Perceptron-Coordinated%20Spatial%20Prefetcher%22) · – citations
+1. **Why Prefetchers Fail? Let Agents Answer** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Why%20Prefetchers%20Fail%3F%20Let%20Agents%20Answer%22) · – citations
 1. **PIM-AutoDSE: Automated ISA and Design Space Exploration for PIM** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22PIM-AutoDSE%3A%20Automated%20ISA%20and%20Design%20Space%20Exploration%20for%20PIM%22) · 0 citations
 1. **NPUWattch: ML-Based Power, Area, and Timing Modeling for Neural Accelerators** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408488) · 0 citations
 

@@ -39,21 +39,21 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Homomorphic Encryption](#homomorphic-encryption) (39)
-    - [FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) (18)
-    - [FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) (12)
-    - [FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) (9)
-  - [Proofs and Cryptographic Kernels](#proofs-and-cryptographic-kernels) (18)
-    - [Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) (13)
-    - [PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) (5)
-  - [Private Data Processing](#private-data-processing) (41)
-    - [Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) (7)
+  - [Homomorphic Encryption](#homomorphic-encryption) (45)
+    - [FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) (20)
+    - [FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) (15)
+    - [FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) (10)
+  - [Proofs and Cryptographic Kernels](#proofs-and-cryptographic-kernels) (24)
+    - [Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) (17)
+    - [PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) (7)
+  - [Private Data Processing](#private-data-processing) (42)
+    - [Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) (8)
     - [MPC, ORAM and Oblivious Analytics](#mpc-oram-and-oblivious-analytics) (25)
     - [Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) (9)
-  - [Confidential Computing](#confidential-computing) (24)
-    - [Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) (7)
+  - [Confidential Computing](#confidential-computing) (26)
+    - [Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) (8)
     - [TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) (10)
-    - [Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) (7)
+    - [Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) (8)
 
 ## How this list is organized
 
@@ -81,8 +81,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -90,37 +90,37 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**122** papers: 119 from 2025 on, plus 3 award winners from 2023–2024.
+**137** papers: 134 from 2025 on, plus 3 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
 | SOSP | — | — | 1 | 5 | — | 6 |
 | OSDI | — | 1 | 2 | 3 | — | 6 |
 | NSDI | — | — | — | 1 | — | 1 |
-| ASPLOS | — | — | 12 | 11 | — | 23 |
+| ASPLOS | — | — | 12 | 11 | 3 | 26 |
 | SIGMOD | — | — | 3 | 5 | 3 | 11 |
 | VLDB | — | — | 8 | 7 | 2 | 17 |
 | MLSys | — | — | — | 6 | — | 6 |
 | ISCA | — | — | 4 | 10 | — | 14 |
 | MICRO | — | — | 8 | 8 | — | 16 |
-| HPCA | — | — | 7 | 11 | — | 18 |
+| HPCA | — | — | 7 | 11 | 11 | 29 |
 | SC | 1 | — | 1 | — | — | 2 |
-| PPoPP | — | — | — | 1 | — | 1 |
+| PPoPP | — | — | — | 1 | 1 | 2 |
 | PLDI | 1 | — | — | — | — | 1 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
-| [Homomorphic Encryption: FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) | 0 | 0 | 9 | 9 | 0 | 18 |
-| [Homomorphic Encryption: FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) | 0 | 0 | 3 | 9 | 0 | 12 |
-| [Homomorphic Encryption: FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) | 0 | 0 | 3 | 6 | 0 | 9 |
-| [Proofs and Cryptographic Kernels: Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) | 0 | 0 | 6 | 6 | 1 | 13 |
-| [Proofs and Cryptographic Kernels: PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) | 1 | 0 | 2 | 2 | 0 | 5 |
-| [Private Data Processing: Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) | 0 | 0 | 3 | 3 | 1 | 7 |
+| [Homomorphic Encryption: FHE Accelerators (ASIC, FPGA, In-Memory)](#fhe-accelerators-asic-fpga-in-memory) | 0 | 0 | 9 | 9 | 2 | 20 |
+| [Homomorphic Encryption: FHE on GPUs and Scale-Out Systems](#fhe-on-gpus-and-scale-out-systems) | 0 | 0 | 3 | 9 | 3 | 15 |
+| [Homomorphic Encryption: FHE Compilers and Private Inference](#fhe-compilers-and-private-inference) | 0 | 0 | 3 | 6 | 1 | 10 |
+| [Proofs and Cryptographic Kernels: Zero-Knowledge Proof Systems and Accelerators](#zero-knowledge-proof-systems-and-accelerators) | 0 | 0 | 6 | 6 | 5 | 17 |
+| [Proofs and Cryptographic Kernels: PQC and Cryptographic Kernel Acceleration](#pqc-and-cryptographic-kernel-acceleration) | 1 | 0 | 2 | 2 | 2 | 7 |
+| [Private Data Processing: Private Information Retrieval and Encrypted Search](#private-information-retrieval-and-encrypted-search) | 0 | 0 | 3 | 3 | 2 | 8 |
 | [Private Data Processing: MPC, ORAM and Oblivious Analytics](#mpc-oram-and-oblivious-analytics) | 0 | 0 | 12 | 10 | 3 | 25 |
 | [Private Data Processing: Differential Privacy and Secure Aggregation Systems](#differential-privacy-and-secure-aggregation-systems) | 1 | 0 | 1 | 7 | 0 | 9 |
-| [Confidential Computing: Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) | 0 | 0 | 2 | 5 | 0 | 7 |
+| [Confidential Computing: Confidential AI and GPU/Accelerator TEEs](#confidential-ai-and-gpuaccelerator-tees) | 0 | 0 | 2 | 5 | 1 | 8 |
 | [Confidential Computing: TEEs for Cloud, Serverless and Databases](#tees-for-cloud-serverless-and-databases) | 0 | 1 | 3 | 6 | 0 | 10 |
-| [Confidential Computing: Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) | 0 | 0 | 2 | 5 | 0 | 7 |
+| [Confidential Computing: Secure Memory and CXL Protection](#secure-memory-and-cxl-protection) | 0 | 0 | 2 | 5 | 1 | 8 |
 
 ### Homomorphic Encryption
 
@@ -128,6 +128,11 @@ The ten papers selected for student presentations in this section. Citation coun
 
 _FHE ASIC/FPGA/near-memory accelerators, TFHE and CKKS hardware_
 
+
+**HPCA 2027**
+
+- **HE-Guard: Efficient Fault Recovery for Reliable Homomorphic Encryption Accelerators** [[search]](https://scholar.google.com/scholar?q=%22HE-Guard%3A%20Efficient%20Fault%20Recovery%20for%20Reliable%20Homomorphic%20Encryption%20Accelerators%22)
+- **WHET: Tailoring Homomorphic Encryption to Accelerator Architectures** [[search]](https://scholar.google.com/scholar?q=%22WHET%3A%20Tailoring%20Homomorphic%20Encryption%20to%20Accelerator%20Architectures%22)
 
 **ASPLOS 2026**
 
@@ -173,6 +178,15 @@ _FHE ASIC/FPGA/near-memory accelerators, TFHE and CKKS hardware_
 _GPU FHE libraries, TFHE bootstrapping, multi-GPU/multi-chip encrypted inference_
 
 
+**HPCA 2027**
+
+- **HELM: A Scalable Multi-GPU System for Homomorphic LLM Inference** [[search]](https://scholar.google.com/scholar?q=%22HELM%3A%20A%20Scalable%20Multi-GPU%20System%20for%20Homomorphic%20LLM%20Inference%22)
+- **VulcanBoot: Forging Efficient TFHE Bootstrapping on GPUs through External Product Orchestration** [[search]](https://scholar.google.com/scholar?q=%22VulcanBoot%3A%20Forging%20Efficient%20TFHE%20Bootstrapping%20on%20GPUs%20through%20External%20Product%20Orchestration%22)
+
+**PPoPP 2027**
+
+- **Accelerating Fully Homomorphic Encryption for Large Language Model Inference on Multi-GPU Systems** [[search]](https://scholar.google.com/scholar?q=%22Accelerating%20Fully%20Homomorphic%20Encryption%20for%20Large%20Language%20Model%20Inference%20on%20Multi-GPU%20Systems%22)
+
 **SOSP 2026**
 
 - **Cerium: A Multi-GPU Framework for Terabyte-Scale Encrypted Inference** [[paper]](https://doi.org/10.1145/3830418.3843864)
@@ -217,6 +231,10 @@ _GPU FHE libraries, TFHE bootstrapping, multi-GPU/multi-chip encrypted inference
 _Bootstrapping management, FHE compilers/frameworks, HE private inference protocols_
 
 
+**ASPLOS 2027**
+
+- **PhantomBox: Fully Homomorphic Web Application Firewall** [[paper]](https://doi.org/10.1145/3845814.3850054)
+
 **ASPLOS 2026**
 
 - **CHEHAB RL: Learning to Optimize Fully Homomorphic Encryption Computations** [[paper]](https://doi.org/10.1145/3779212.3790138) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
@@ -253,9 +271,19 @@ _Bootstrapping management, FHE compilers/frameworks, HE private inference protoc
 _ZKP provers, NTT/MSM, zkVMs, verifiable databases_
 
 
+**ASPLOS 2027**
+
+- **Impeller: Scalable and Efficient Zero-Knowledge Proof Computation Framework via Graph Compilation** [[paper]](https://doi.org/10.1145/3845814.3850027) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+
 **SIGMOD 2027**
 
 - **VPJoin: Verifiable and Privacy-Preserving Multi-Way Join Verification via Zero-Knowledge Proofs** [[search]](https://scholar.google.com/scholar?q=%22VPJoin%3A%20Verifiable%20and%20Privacy-Preserving%20Multi-Way%20Join%20Verification%20via%20Zero-Knowledge%20Proofs%22)
+
+**HPCA 2027**
+
+- **Proving on the Edge with zk-ASTRA: An Edge Accelerator for Zero-Knowledge Proofs** [[search]](https://scholar.google.com/scholar?q=%22Proving%20on%20the%20Edge%20with%20zk-ASTRA%3A%20An%20Edge%20Accelerator%20for%20Zero-Knowledge%20Proofs%22)
+- ⭐ **Scalable Zero-knowledge Proof Made Easy** [[search]](https://scholar.google.com/scholar?q=%22Scalable%20Zero-knowledge%20Proof%20Made%20Easy%22)
+- **UniZF: A Unified Accelerator for Zero-knowledge Proof and Functional Encryption with Intensive Algorithm-hardware Co-optimization** [[search]](https://scholar.google.com/scholar?q=%22UniZF%3A%20A%20Unified%20Accelerator%20for%20Zero-knowledge%20Proof%20and%20Functional%20Encryption%20with%20Intensive%20Algorithm-hardware%20Co-optimization%22)
 
 **ASPLOS 2026**
 
@@ -304,6 +332,14 @@ _ZKP provers, NTT/MSM, zkVMs, verifiable databases_
 _Post-quantum signatures, pairing and generic crypto kernels on CPU/GPU/ASIC_
 
 
+**ASPLOS 2027**
+
+- **DigitsOnTurbo: Leveraging SIMD for Accelerating Large-number Arithmetic** [[paper]](https://doi.org/10.1145/3845814.3850035)
+
+**HPCA 2027**
+
+- **FORGE: FAFFT-Optimized Ring Arithmetic for GPU Execution of HQC and BIKE** [[search]](https://scholar.google.com/scholar?q=%22FORGE%3A%20FAFFT-Optimized%20Ring%20Arithmetic%20for%20GPU%20Execution%20of%20HQC%20and%20BIKE%22)
+
 **MICRO 2026**
 
 - **VAXEN: A Versatile AVX Extension for Zero-Knowledge Proof and Post-Quantum Cryptography** [[search]](https://scholar.google.com/scholar?q=%22VAXEN%3A%20A%20Versatile%20AVX%20Extension%20for%20Zero-Knowledge%20Proof%20and%20Post-Quantum%20Cryptography%22)
@@ -336,6 +372,10 @@ _PIR accelerators, private retrieval and encrypted semantic/vector search_
 **SIGMOD 2027**
 
 - **Amora: Communication-Efficient Private Approximate Nearest Neighbors Search** [[search]](https://scholar.google.com/scholar?q=%22Amora%3A%20Communication-Efficient%20Private%20Approximate%20Nearest%20Neighbors%20Search%22)
+
+**HPCA 2027**
+
+- **VIPIR: GPU-aware Protocol Design and Optimized Execution for Private Information Retrieval** [[search]](https://scholar.google.com/scholar?q=%22VIPIR%3A%20GPU-aware%20Protocol%20Design%20and%20Optimized%20Execution%20for%20Private%20Information%20Retrieval%22)
 
 **SOSP 2026**
 
@@ -474,6 +514,10 @@ _DP training/collectives, DP query processing, secure aggregation_
 _Confidential LLM/ML on GPUs and accelerators, TEE performance_
 
 
+**HPCA 2027**
+
+- **DynamicCC: Efficient Confidential MoE Inference on Trusted CPU-GPU Serving Systems** [[search]](https://scholar.google.com/scholar?q=%22DynamicCC%3A%20Efficient%20Confidential%20MoE%20Inference%20on%20Trusted%20CPU-GPU%20Serving%20Systems%22)
+
 **MLSys 2026**
 
 - **Blueprint, Bootstrap, and Bridge: A Security Look at NVIDIA GPU Confidential Computing** [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/906419cd502575b617cc489a1a696a67-Abstract-Conference.html)
@@ -542,6 +586,10 @@ _Enclave/VM-TEE runtimes, confidential serverless, databases, trusted hardware_
 
 _Memory encryption, counter caches, secure CXL/disaggregated memory_
 
+
+**HPCA 2027**
+
+- **PC3: Post-Cache-Hierarchy Confidentiality Check for Fast Access Control in Confidential Computing** [[search]](https://scholar.google.com/scholar?q=%22PC3%3A%20Post-Cache-Hierarchy%20Confidentiality%20Check%20for%20Fast%20Access%20Control%20in%20Confidential%20Computing%22)
 
 **MICRO 2026**
 

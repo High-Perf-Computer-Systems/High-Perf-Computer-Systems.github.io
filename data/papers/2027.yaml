@@ -2,6 +2,437 @@
 # gs = Google Scholar citations (snapshot, Dec 2026); s2 = Semantic Scholar citations (refreshed monthly).
 # `auto: true` marks papers added by scripts/update.py whose section/sub-topic still needs a human check.
 
+- title: 'Accordion: An End-to-end Approach for Fermionic Simulation in Quantum Devices'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://doi.org/10.1145/3845814.3850043
+  s2: 0
+
+- title: 'Argus: Hardware-Software Co-Scaling of Tensor Parallelism for Efficient LLM Training'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: LLM, MoE & Multimodal Training Systems
+  url: https://doi.org/10.1145/3845814.3850081
+  s2: 0
+
+- title: 'ATT: High-Fidelity System-Level CPU Profiling with Accurate Basic-Block Timing'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  url: https://doi.org/10.1145/3845814.3850029
+  s2: 0
+
+- title: 'Bao: Automatic Region Placement and Memory Allocation for Intermittent Computing'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3845814.3850041
+  s2: 0
+
+- title: 'Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://doi.org/10.1145/3845814.3850089
+  s2: 6
+
+- title: 'Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU Systems'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    1: Concurrency Correctness and Testing
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3845814.3850083
+  s2: 0
+
+- title: 'BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  url: https://doi.org/10.1145/3845814.3850028
+  s2: 1
+
+- title: 'Breaking the Tradeoff: Elastic and Isolated GPU Sharing with GVM'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    2: GPU and ML Cluster Scheduling
+    3: GPU Software Optimization, Sharing and Kernels
+  url: https://doi.org/10.1145/3845814.3850071
+  s2: 2
+
+- title: 'ChronoShear: Breaking Loop-Carried Dependencies in RTL Simulation via Microarchitectural Oracles'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3845814.3850044
+  s2: 0
+
+- title: 'Cobalt: An Open Architecture for Processor Extensibility'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3845814.3850065
+  s2: 0
+
+- title: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Compiler Infrastructure, IRs and Equality Saturation
+  url: https://doi.org/10.1145/3845814.3850048
+  s2: 0
+
+- title: 'DigitsOnTurbo: Leveraging SIMD for Accelerating Large-number Arithmetic'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    8: PQC and Cryptographic Kernel Acceleration
+  url: https://doi.org/10.1145/3845814.3850035
+  s2: 0
+
+- title: Direct-Access-Enabled GPU Memory Offloading with Optimal Efficiency for LLM Inference
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  url: https://doi.org/10.1145/3845814.3850046
+  s2: 1
+
+- title: 'DLR: Efficient Defect-Tolerant Routing at Wafer Scale'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3845814.3850067
+  s2: 0
+
+- title: 'EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://doi.org/10.1145/3845814.3850072
+  s2: 4
+
+- title: 'EoSS: Exploring SASS - A Systematic Framework to Explore NVIDIA''s ISA'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  url: https://doi.org/10.1145/3845814.3850082
+  s2: 2
+
+- title: 'Erasynth: Improving Quantum Uncomputation with Structural Measurements'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://doi.org/10.1145/3845814.3850084
+  s2: 0
+
+- title: 'FaultMesh: Characterizing and Taming GPU UVM Page Faults'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: GPU Memory Management and Address Translation
+  url: https://doi.org/10.1145/3845814.3850032
+  s2: 0
+
+- title: Finding Performance Regressions in GPU Compilers
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3845814.3850066
+  s2: 1
+
+- title: 'Firework: Efficient and Transparent DSM with Hardware-Coherent CXL Shared Memory'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  url: https://doi.org/10.1145/3845814.3850034
+  s2: 0
+
+- title: 'FORGE: Procedural Weight Generation for Sparse MoE Inference'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://doi.org/10.1145/3845814.3850033
+  s2: 0
+
+- title: 'Formalizing the User-Kernel Shared-Memory Boundary: The C/LKMM Compound Model'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    1: Concurrency Correctness and Testing
+  url: https://doi.org/10.1145/3845814.3850055
+  s2: 0
+
+- title: 'GiTT: Forecasting the GPU Thermal Profiles in AI Datacenters with Immersion Cooling Systems'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    9: ML-Driven Resource Management, Tuning and AIOps Agents
+  url: https://doi.org/10.1145/3845814.3850052
+  s2: 0
+
+- title: How to Move an Immovable Page
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  url: https://doi.org/10.1145/3845814.3850068
+  s2: 1
+
+- title: 'HVKV: Scalable Long-Context Inference through Hypervector KV Cache Retrieval'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  url: https://doi.org/10.1145/3845814.3850042
+  s2: 0
+
+- title: 'Impeller: Scalable and Efficient Zero-Knowledge Proof Computation Framework via Graph Compilation'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    8: Zero-Knowledge Proof Systems and Accelerators
+    10: DSLs for Data, Cryptography and Other Domains
+  url: https://doi.org/10.1145/3845814.3850027
+  s2: 0
+
+- title: 'KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://doi.org/10.1145/3845814.3850050
+  s2: 9
+
+- title: Leveraging Software Analysis for Better Bespoke Processor Generation
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3845814.3850038
+  s2: 0
+
+- title: 'LinAC: Exposing Reduction Parallelism in Linear Attention through Affine Composition'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+  url: https://doi.org/10.1145/3845814.3850088
+  s2: 0
+
+- title: 'MagicFlow: Breaking the Magic State Bottleneck for Scalable Fault-Tolerant Quantum Computing'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  url: https://doi.org/10.1145/3845814.3850030
+  s2: 0
+
+- title: 'mold: A Massively Parallel Linker'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: General-Purpose Optimizing Compilation
+  url: https://doi.org/10.1145/3845814.3850064
+  s2: 2
+
+- title: 'NanoCP: Taming Load Imbalance in Data-Expert Parallel Decoding under Variable-Length Workloads'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://doi.org/10.1145/3845814.3850079
+  s2: 3
+
+- title: Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution
+  venue: ASPLOS
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+    10: Tensor, Sparse and Kernel Programming Languages
+  url: https://doi.org/10.1145/3845814.3850062
+  s2: 2
+
+- title: 'PhantomBox: Fully Homomorphic Web Application Firewall'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    8: FHE Compilers and Private Inference
+  url: https://doi.org/10.1145/3845814.3850054
+  s2: 0
+
+- title: 'RAVEN-3.5D: Rapid Architecture Validation Enabling NoC-based 3.5D Multi-CPU/GPU Chiplet Systems'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  url: https://doi.org/10.1145/3845814.3850037
+  s2: 0
+
+- title: 'Read Without Fault: DPU-Mediated Memory Disaggregation over PCIe'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: Memory Disaggregation and Far Memory
+  url: https://doi.org/10.1145/3845814.3850074
+  s2: 0
+
+- title: 'ReconLLM: Execution-Internal Interconnect Specialization for MoE Serving on Chiplet Systems'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  url: https://doi.org/10.1145/3845814.3850049
+  s2: 0
+
+- title: 'ReFlow: Exposing Parallelism in CPU-Offloaded LLM Training via Register-Resident SIMD Fusion and Decoupled Update Scheduling'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: LLM, MoE & Multimodal Training Systems
+  url: https://doi.org/10.1145/3845814.3850051
+  s2: 0
+
+- title: 'rLLM: A Serving-Aware Simulation Framework for Realistic LLM Hardware Evaluation'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  url: https://doi.org/10.1145/3845814.3850087
+  s2: 2
+
+- title: Safe and Programmable OS-Level GPU Resource Management with eBPF
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  url: https://doi.org/10.1145/3845814.3850045
+  s2: 0
+
+- title: Selecting Memory Layouts for Model-Based Microarchitectural Performance Evaluation
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  url: https://doi.org/10.1145/3845814.3850070
+  s2: 0
+
+- title: Should Linux Kernel Memory Model Dependencies Be Afraid of a Big Bad Optimizing Compiler?
+  venue: ASPLOS
+  year: 2027
+  sections:
+    1: Concurrency Correctness and Testing
+  url: https://doi.org/10.1145/3845814.3850075
+  s2: 0
+
+- title: 'SL²OT: Scaling LLM Locality on Tile with Distributed 3D-DRAM as Unified Memory'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://doi.org/10.1145/3845814.3856751
+  s2: 0
+
+- title: 'SparseDVFS: Sparsity-aware DVFS for Energy-Efficient Edge Inference'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  url: https://doi.org/10.1145/3845814.3850057
+  s2: 0
+
+- title: 'SparseX-PIM: Sparse Linear Algebra on Processing-in-Memory'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+    6: Sparse Accelerators and Architectures
+  url: https://doi.org/10.1145/3845814.3850078
+  s2: 0
+
+- title: 'Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://doi.org/10.1145/3845814.3850026
+  s2: 12
+
+- title: 'Sutradhara : An Intelligent Orchestrator-Engine Co-design for Tool-based Agentic Inference'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://doi.org/10.1145/3845814.3850086
+  s2: 11
+
+- title: 'TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3845814.3850059
+  s2: 8
+
+- title: 'TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  url: https://doi.org/10.1145/3845814.3850039
+  s2: 0
+
+- title: 'Trident: Efficient Load Verification for Yoked Surface Codes using a Three-Level Memory Hierarchy'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  url: https://doi.org/10.1145/3845814.3850031
+  s2: 1
+
+- title: 'TritonParse: Multi-IR Provenance and Reproducible Debugging for Triton Kernel Compilation'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://doi.org/10.1145/3845814.3850058
+  s2: 0
+
+- title: 'Vortex: Bridging Extreme Compression and Efficient LLM Inference'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  url: https://doi.org/10.1145/3845814.3850063
+  s2: 1
+
+- title: 'XEG: A GPU-parallel Algorithm for Efficient and Effective E-Graph Extraction'
+  venue: ASPLOS
+  year: 2027
+  sections:
+    10: Compiler Infrastructure, IRs and Equality Saturation
+  url: https://doi.org/10.1145/3845814.3850040
+  s2: 1
+
 - title: 'AGRL: An Agentic GraphRAG Framework with Reinforcement Learning for Database Configuration Debugging'
   venue: SIGMOD
   year: 2027
@@ -198,3 +629,1989 @@
   url: https://www.vldb.org/pvldb/vol20/p338-tang.pdf
   gs: 0
   s2: 0
+
+- title: A 3D-Hybrid-Bonding Diffusion-LLM Inference Accelerator Exploiting Multi-Dimensional Similarity
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: A Case for Privacy-Aware Surface Code Lattice Surgery Compilers
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: A Compression-Native and Redundancy-Aware Architecture for MLLM Inference
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Accelerating Distributed Digital Ising Machines
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://arxiv.org/abs/2611.23883
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Accelerating End-Host Networking for CXL-NICs
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'AdaLLM: Decoupling Compute and Bandwidth for Multi-LLM Serving'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'AdaMX: Adaptive Heterogeneity-Aware Microscaling for Efficient Low-Bit LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  url: https://arxiv.org/abs/2608.03867
+  s2: 3
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Aether: An Agile Framework for CGRA Customization via Coordinated Hierarchical Fusion'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'AGENTX: Enabling Capacity–Bandwidth Decoupling for LLM-based Agent Inference via Near-Data Processing'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'AMARA: Compiler-Driven Accelerator Architecture Design for Graphical Probabilistic Sampling'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://arxiv.org/abs/2611.15167
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ARES: Accelerating End-to-End Nonlinear MPC for Zero-Jitter Edge Robotic Control'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Ariadne’s Thread: Eliminating Address Translation Stalls for Efficient GPU-PIM Execution'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ARIT: An Analog RNS-based Iterative Solver for Extending Native Crossbar Precision'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ATLAS: Towards Efficient Address Translation in Scalable CXL-PNM Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Automated Predecoder Construction for General qLDPC Codes to Reduce QCI Resource Costs
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Error Correction Decoding and Calibration
+  url: https://arxiv.org/abs/2605.03180
+  s2: 5
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Axon: Fast Distributed Transactions on Disaggregated Memory via Near-Memory Concurrency Control'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Transactions and Concurrency Control
+    3: Memory Disaggregation and Far Memory
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'BEACON: Broadcast-Enabled AC-Window Compilation for All-Electronic Trapped-Ion'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Beyond Paged Allocation: Rethinking KV Cache Management for Emerging LLM Use Cases'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Bifrost: Unlocking Loop Nest Optimization for Spatial Accelerators via Decoupled Representation'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'BISA: Bridging the I/O Granularity Gap in Predictor-Free Dynamic Sparse Attention'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'BlendCore: Architectural Support for High-Throughput Programmable Blending'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Borg: An Agent-Driven Simulation Framework for LLM Serving Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'BRIDGE: Lazy-Move Compilation for Dual-Species Neutral-Atom Quantum Computers'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://arxiv.org/abs/2606.31833
+  s2: 2
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'CATOR: Hardware-Software Co-Design for On-Premise Graph Foundation Models'
+  venue: HPCA
+  year: 2027
+  sections:
+    4: GNN Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'CoHG: An Efficient Correlation-aware Accelerator for High-performance Heterogeneous GNN'
+  venue: HPCA
+  year: 2027
+  sections:
+    4: GNN Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Compilation-Aware Adaptive Ansatz for Near-Term and Early Fault-Tolerant Quantum Chemistry
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPU
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Cross-Stack Design Considerations for Viable Processing-Using-Memory Architectures
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Customizing Multi-Chiplet System for Low-Batch MoE Inference via Dynamic Expert Trajectories Scheduling
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'CXLens: From System Characterization to Validated Simulation of CXL-based Disaggregated Memory'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'CXRay: Full-Visibility CXL Memory Simulation'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DAIE: A Vectorized Math Library for AI Engines'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DALI: A Workload-Aware Offloading Framework for Efficient MoE Inference on Local PCs'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://arxiv.org/abs/2602.03495
+  s2: 6
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DeHGNN: A Dependency-Driven Hardware Accelerator for Efficient Hypergraph Neural Network'
+  venue: HPCA
+  year: 2027
+  sections:
+    4: GNN Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DirectMCP: Accelerating On-Device LLMs via In-Package Direct Swap'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Don’t Wait! Let CXL Deliver the Data for You
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DORA: An FPGA-based DRAM Emulator for End-to-End Memory System Exploration'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DPI-TC: A Software-Hardware Co-Design for High-Throughput DPI on Customized Tensor Cores'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Duet: Harmonizing Compute and Memory Demands for LLM Decoding'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DyCache: An Adaptive Context-State Cache for Dynamic Sparse LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'DynamicCC: Efficient Confidential MoE Inference on Trusted CPU-GPU Serving Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Confidential AI and GPU/Accelerator TEEs
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'EAI2: Closed-Loop Hardware-Algorithm-Robot Co-EvAluation Infrastructure for Embodied AI Accelerator Design Space Exploration'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://arxiv.org/abs/2604.14626
+  s2: 3
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'EmLLM: SLO-Aware Energy Scheduling for LLM Serving on Heterogeneous Mobile SoCs'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Emulating Tensor-Core Numerics for Reproducible Low-Bit LLM Inference
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Enabling Reliable Processing-Using-DRAM: An Experimental Analysis of Error Sources and Solutions in Real DRAM Chips'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Factorize to Parallelize: Unlocking Motion Concurrency in Neutral-Atom Architectures'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Fast and Fusiest: An Optimal Fusion-Aware Mapper for Accelerator Design'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  url: https://arxiv.org/abs/2602.15166
+  s2: 2
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FCS: Frontier-based Commit-time Synchronization Method for Modular Simulators'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://arxiv.org/abs/2608.25062
+  s2: 12
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FluxMatch: Taming Runtime Irregularity in FPGA-Based Graph Pattern Matching'
+  venue: HPCA
+  year: 2027
+  sections:
+    4: Graph Accelerators & PIM
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FORGE: FAFFT-Optimized Ring Arithmetic for GPU Execution of HQC and BIKE'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: PQC and Cryptographic Kernel Acceleration
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Forte: A Fast and Robust Full TLS/TCP Offload Architecture for Modern Datacenters'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: RDMA, Datacenter Transport and RPC
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FortifiKAN: Low-cost Fault Tolerance for Systolic-array KAN Hardware Accelerators through Spline Clipping'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'From Actions to Ready Memory: Recovery-Driven KV Retrieval for Video World Models'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'From Ad Hoc to Structured: Synthesizing LLM Serving Deployments on Heterogeneous Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'FTLSIM: A Fast, Flexible, and Accurate Full-stack Modeling Framework for Deep Learning Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GearShift: Heterogeneity-Aware Hierarchical Adaptation for Edge LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GISim: Representative-Warp-Free GPU Interval Simulation'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GlassML: Panel-Level Glass Interposer with Reconfigurable Optical Fabric For LLM Training'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://arxiv.org/abs/2611.39994
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GNAR: Minimizing and Balancing Thermomechanical Stress for Multi-Chiplet Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method'
+  venue: HPCA
+  year: 2027
+  sections:
+    9: ML for Architecture and Hardware Design
+  url: https://arxiv.org/abs/2611.33859
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'GSPIM: A Temporal-Locality-Aware 4D Gaussian Splatting Accelerator with Polymorphic PIM and Multi-Frame Rendering Dataflow'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  url: https://arxiv.org/abs/2611.04804
+  s2: 1
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Hardware/Software Co-Design for Efficient RPCs over Non-Cache-Coherent Shared CXL Memory
+  venue: HPCA
+  year: 2027
+  sections:
+    1: RDMA, Datacenter Transport and RPC
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HARP: A Hierarchical Attention and Representation Sparsity Accelerator for Diffusion Transformers'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HE-Guard: Efficient Fault Recovery for Reliable Homomorphic Encryption Accelerators'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: FHE Accelerators (ASIC, FPGA, In-Memory)
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HELM: A Scalable Multi-GPU System for Homomorphic LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: FHE on GPUs and Scale-Out Systems
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Hestia: Thermal-Aware Mapping and Architecture Co-Exploration for NPU-DRAM Multi-Layer Stacked 3D Integration'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HeterAgent: Latency-Efficient Agent Serving on a Single GPU via CPU-GPU Heterogeneous Collaboration'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HF4: A Hyperbolic Number Format for Accurate and Multiplier-Free Low-Precision LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Quantization, Sparsity & Model Compression
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'HGAPS: A Hierarchical Global CPS for Graph Computing on Multicore Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    4: Graph Processing Frameworks & Partitioning
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: ISS-Guided DUT Parallelism for CPU Verification
+  venue: HPCA
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Joint Kernel Fusion and Warp Specialization via Hardware-Centric Tile Optimization on GPUs
+  venue: HPCA
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+    10: Compilers for GPUs, Accelerators and PIM
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Kairos: Switching Mixed-Precision GEMM Kernels for Dynamic AI Workloads'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'KOVAL-Q: An EDA Kernel for Optimizing and Verifying Lattice Surgery Primitives with Arbitrary Surface-code Encoded Logical Qubits'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LATRP: Spatio-Temporal Locality-Aware TLB Replacement for Reducing GPU TLB Misses'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: GPU Memory Management and Address Translation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LeanMalloc: Stripping Away Concurrency Overheads for Faster Memory Allocation'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Locks, Atomics and Delegation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LIMO: A Lightweight, Multi-Objective Framework for Jointly Optimizing Microarchitectural Policies via Online Stochastic Gradient Estimation'
+  venue: HPCA
+  year: 2027
+  sections:
+    9: ML for Architecture and Hardware Design
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LLM-CCL: An LLM-Driven Generator for Eﬀicient Collective Communication Schedules'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Collective Communication Libraries and Algorithms
+    9: LLM Kernel and Code Generation/Optimization
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LOCA: Unlocking Hardware-Efficient KV-Cache Compression with Co-Designed Lorenzo Prediction'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Locus: A Variation-Aware Accelerator for Sequence-to-Graph Mapping on Pangenome Graphs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LogCache: TTL-Aware Log-Structured Caching for Small Key-Value Objects'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Storage Hierarchy and I/O Performance
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LoopForest: Expanding The Fusion Mapspace To Reduce Data Movement and Memory Usage'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'LoRAServe: Serving Heterogeneous LoRA Adapters in Distributed LLM Inference Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Loss-Correcting Fault-Tolerant Quantum Computers for Neutral Atoms
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  url: https://arxiv.org/abs/2611.30191
+  s2: 1
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'MapExplorer: A Routing- and Temporal-Aware Mapper for Complex Whole-Program DFGs on Dynamic CGRAs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Compilers for GPUs, Accelerators and PIM
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'MaRIMBA: A Framework to Manage Processing-Using-Memory Architectures at Scale'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'MegaSim: Scalable Distributed RTL Simulation for Thousand-Core Clusters'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: HDLs, HLS and Hardware Generators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'MFAEO: Multi-level Fault-Aware Execution Orchestration for Wafer-Scale LLM Serving'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: ML Accelerators, PIM & Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'N4LA: Shift-Dominant NVFP4 LLM Accelerator via Structured Power-of-Two Remapping'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'NDM-GPU: Orchestrating Near-Data Processing for Remote Transactions in Multi-Chiplet GPUs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'NEST: Multi-Tenant Tiered Memory Management with Near Memory Demand Estimation'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Not All Threads Are Equal: vCPU-Oriented Scheduling in Hyperscale Cloud'
+  venue: HPCA
+  year: 2027
+  sections:
+    2: Cloud Resource Management and VM/Container Scheduling
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'OCEAN: A 3D-Integrated OptiCal-Electro Accelerator with Heterogeneous NoC for LLMs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ORCA: Reconciling Out-of-Order Execution with Canonical CSR Materialization for SpGEMM'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Sparse Accelerators and Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Orchestra: A Scheduling Framework for Mixed Real-Time Tasks on Edge CGRAs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PACE: Enabling Fast Transversal CNOTs through Decoder-Aware Co-Design on Surface Code'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PC3: Post-Cache-Hierarchy Confidentiality Check for Fast Access Control in Confidential Computing'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Secure Memory and CXL Protection
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PCSP: A Perceptron-Coordinated Spatial Prefetcher'
+  venue: HPCA
+  year: 2027
+  sections:
+    9: ML for Architecture and Hardware Design
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PEACH: An Efficient and Flexible Hardware Accelerator for Fast Pattern Exact-Matching'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PIMLET: A Chiplet-Based GPU-PIM Architecture for Unified Prefill and Decoding of MoE Models through Bandwidth Orchestration'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PixelFlow: Token-Level Workload Management for SLO-Aware and Resource-Efficient Mixed-Resolution DiT Serving'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://arxiv.org/abs/2612.12358
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Prism: Accelerating Video Diffusion Model via Pattern-Aware Reuse based Sparse Attention'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PRISM: Closing the ISA Semantic Gap for Match-Action Processing on SmartNIC Cores'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Proteus: A Bandwidth-Flexible 3D-Stacked Architecture for LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Proteus: A Scalable and Adaptive PIM Architecture for LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Proving on the Edge with zk-ASTRA: An Edge Accelerator for Zero-Knowledge Proofs'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Zero-Knowledge Proof Systems and Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PSA: Accelerating On-device Long-Context LLM Inference with PIM-Centric Sparse Attention'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'PuzzRL: Piecing Together Concurrent RL Pipelines for Cost-Efficient LLM Post-Training'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: RL Post-Training Systems
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Quantum Product Codes on Neutral Atom Arrays: Architecture and Compilation Co-Design'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'RagOpt: Heterogeneous Tile Co-Execution for Ragged MoE GEMMs on GPUs'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'RelayServe: Accelerating Serverless LLM Cold Start with CPU-GPU Pipelining'
+  venue: HPCA
+  year: 2027
+  sections:
+    2: Serverless GPU, LLM and Stateful Computing
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Resilient and Bandwidth-Efficient Collective Communication on Mesh Networks
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Collective Communication Libraries and Algorithms
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ResiMoE: Graph-Stable MoE Offloading via Resident-Only Expert Substitution'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'ResQEC: A General Framework for Parallel and Accurate qLDPC Decoding with Residual Block'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Error Correction Decoding and Calibration
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Rethinking Adaptive Routing on Dragonfly
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  url: https://arxiv.org/abs/2611.11811
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Rethinking Batch Invariance for Deterministic LLM Inference
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Rethinking Tiered Memory Management through Memory Access Concurrency
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'REVIMAP: REinventing VIrtual Memory Addressing using Partitioned Spaces'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Caches, Prefetching and Address Translation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  url: https://arxiv.org/abs/2612.24477
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'RGPU: A Domain-Specific GPGPU for Edge Robotics'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerators for Rendering, Robotics, Genomics and Other Domains
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Rotation-Directed Pre-Computation: A Low-Cost Mechanism for Accelerating Rotation Gates'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Fault-Tolerant Quantum Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SALUT: Signed-Digit Attention with Unified LUT-Based Compute for Ternary LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Scalable Zero-knowledge Proof Made Easy
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Zero-Knowledge Proof Systems and Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Scout: Profiling to Guide Acceleration at Scale'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Sharingan: Efficient qLDPC Decoding for Atom Loss via Prior Amplification and Resolution'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Quantum Error Correction Decoding and Calibration
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SILENUS: Adaptive Structured Sparse Attention with Dense-Native Systolic Execution'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SlipStream: Enabling HBF for GPU Systems by Mitigating the Latency and SRAM Overheads'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: GPU Memory Management and Address Translation
+  url: https://arxiv.org/abs/2611.14776
+  s2: 3
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SPARC: SmartNIC-based Fine-grained Performance Analysis and Resource Control for Microservices'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  url: https://arxiv.org/abs/2610.34824
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SPEC CPU2026: A Comprehensive Characterization Across Modern Processor Architectures'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Spectopus: Efficient On-Device LLM Inference via NPU Accelerated Multi-Path Speculative Decoding'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SpikePPU: A Multicore Neuromorphic SoC with Hierarchical Macro-Micro ISA for diverse SNNs'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SpikeTrans-ISA: Primitive-Based Instruction Set Extension for Spiking Self-Attention Mechanisms'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Sprite: Bridging the Gap in SpMM Kernel at Low-Level Sparsity for Efficient LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+    7: Quantization, Sparsity & Model Compression
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'STOA: STateful OVS Acceleration Beyond the CPU Bottleneck'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SuperMoE: Fast MoE Inference on Superchips with Efficient Prefetcher and Saturation-Driven Scheduling'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'SUSim: Tightly Coupled GPU–Memory–Fabric Simulation for NVIDIA Scale-Up Systems'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Profiling, Performance Modeling and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Sustainable Chiplet Ecosystem
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Swarm, Stack, Scale: A Self-Organizing Wafer-Scale Architecture for LLM Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Tandem: Unlocking Copy Engines for Reduction Collectives'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Collective Communication Libraries and Algorithms
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'TARDIS: Traffic-Adaptive Reconfigurable PCIe Switch for Dynamic Intra-Host Network Management'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Tenon: A Unified Programming Framework for Retargetable PIM Compilation'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+    10: Compilers for GPUs, Accelerators and PIM
+  url: https://arxiv.org/abs/2611.25636
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  url: https://arxiv.org/abs/2611.38943
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'The Hidden State of Tensor Memory Accelerator: Measurement, Modeling, and Exploitation'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Timber: Reducing Memory Waste in Memory-Disaggregated Caching Systems with Coordinated Memory Management and Cache Eviction'
+  venue: HPCA
+  year: 2027
+  sections:
+    3: Memory Disaggregation and Far Memory
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Tool3D: A Tool-Centric Hybrid Bonding Architecture with Chunked Caching for Efficient Agent Inference'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: DNN and LLM Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Torbus: Compiling Collective Communication for Heterogeneous Logical Torus'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: Collective Communication Libraries and Algorithms
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'TORCH: A Thermal-Native 3D Optoelectronic Architecture for High-Performance Computing'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Towards Extreme Token/$ Optimized Training System, A Wafer-Scale Exploration
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Twig: Parallel and Memory-Efficient Tree Speculative Decoding for Hybrid-Attention LLMs'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://arxiv.org/abs/2608.01651
+  s2: 8
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'TwinHash: Two-Sided Object Identity Management for Time- and Energy-Efficient Agentic Workflows'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://arxiv.org/abs/2611.09254
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'UltraAtomics: A High-performance Global Atomics Offloading Design with CXL-RNIC'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: RDMA, Datacenter Transport and RPC
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Processing-in-Memory and Near-Data Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'UNIPOOL: Unlocking Communication Potential of LLM System via Interface Pooling Architecture and Schedule'
+  venue: HPCA
+  year: 2027
+  sections:
+    1: SmartNICs, In-Network Computing and Interconnect Fabrics
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'UniZF: A Unified Accelerator for Zero-knowledge Proof and Functional Encryption with Intensive Algorithm-hardware Co-optimization'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Zero-Knowledge Proof Systems and Accelerators
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Vamos: Accelerating Sparse Matrix Multiplication by Mitigating Merge-Stage Bottleneck'
+  venue: HPCA
+  year: 2027
+  sections:
+    6: Sparse Accelerators and Architectures
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'VENTUS: Goodput-Driven Staged Recovery for Elastic Hybrid-Parallel Training'
+  venue: HPCA
+  year: 2027
+  sections:
+    2: Stragglers, Elasticity and Fault Tolerance in Training
+    7: Fault Tolerance, Checkpointing & Training Diagnosis
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'VIPIR: GPU-aware Protocol Design and Optimized Execution for Private Information Retrieval'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: Private Information Retrieval and Encrypted Search
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'VulcanBoot: Forging Efficient TFHE Bootstrapping on GPUs through External Product Orchestration'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: FHE on GPUs and Scale-Out Systems
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'WaveAlign: Cache-Aware Query-Row Scheduling for Sparse Attention in Long-Video Generation'
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  url: https://arxiv.org/abs/2609.34814
+  s2: 0
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Where Did the GPU Time Go? Uncovering and Controlling Hidden Interference in LLM Serving and Training on Superchips
+  venue: HPCA
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'WHET: Tailoring Homomorphic Encryption to Accelerator Architectures'
+  venue: HPCA
+  year: 2027
+  sections:
+    8: FHE Accelerators (ASIC, FPGA, In-Memory)
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: Why Prefetchers Fail? Let Agents Answer
+  venue: HPCA
+  year: 2027
+  sections:
+    9: ML for Architecture and Hardware Design
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: 'Zeonica: A Unified Cycle-Level Simulation Substrate for Spatial Architectures'
+  venue: HPCA
+  year: 2027
+  sections:
+    10: Accelerator Design-Space Exploration and Simulation
+  status: accepted
+  note: Listed on the official HPCA 2027 accepted-papers page.
+
+- title: A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Lock-Free Structures and Memory Reclamation
+  url: https://arxiv.org/abs/2612.18931
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Accelerating Fully Homomorphic Encryption for Large Language Model Inference on Multi-GPU Systems
+  venue: PPoPP
+  year: 2027
+  sections:
+    8: FHE on GPUs and Scale-Out Systems
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Ananke: Performance and Power Modeling for Prefill-Decode Disaggregated LLM Serving'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Ascend-SpMM: Accelerating Sparse Matrix-Dense Matrix Multiplication on Ascend NPUs'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: Software Optimization for TPUs, NPUs, DPUs, FPGAs and Other Accelerators
+    6: Sparse Kernels on CPUs and GPUs
+  url: https://arxiv.org/abs/2611.01936
+  s2: 1
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'BitGemm: Unlocking Arm SME for Low-Bit Quantized GEMM'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Bridging the Performance-Productivity Gap Between Task and Actor Programming Models
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Work Stealing and Task-Based Runtimes
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'CacheChord: Unleashing the Internal Parallelism for LLM Serving on Flash Storage'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: Storage Hierarchy and I/O Performance
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Cactus: GPU-Accelerated Alias Query Processing over Persistent Points-to Information'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Characterizing Scalable Matrix Extensions for Accelerated LLM Inference
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Performance Modeling, Simulation, Profiling & Energy for AI
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Checkpointing in Task Graphs via Cut Arrangements
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Work Stealing and Task-Based Runtimes
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'CloverInfer: Parallelizing LLM Attention for Disaggregated Inference on Real PIM Systems'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: Software for Processing-in-Memory and Near-Memory Computing
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Concurrent Double-Ended Priority Queues
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Lock-Free Structures and Memory Reclamation
+  url: https://arxiv.org/abs/2508.13399
+  s2: 2
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'deqalloc: the memory-stealing allocator'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Parallel Algorithms and Data Structures
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Deterministic Replay: Scalable Construction of Highly Contended Lock-Free Data Structures'
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Lock-Free Structures and Memory Reclamation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'DualDM: Accelerating Disaggregated Memory Applications by Prioritizing Contended Critical Sections'
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Locks, Atomics and Delegation
+    3: Memory Disaggregation and Far Memory
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership'
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Locks, Atomics and Delegation
+  url: https://arxiv.org/abs/2612.14660
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Efficient Compilation for Hamiltonian Simulation via Global Binary Symplectic Form Simplification
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Quantum Compilers and Programming
+  url: https://arxiv.org/abs/2608.11579
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'EnzymeMLIR: Combining Domain-Specific Optimizations With Fast Differentiation'
+  venue: PPoPP
+  year: 2027
+  sections:
+    10: Compiler Infrastructure, IRs and Equality Saturation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'EvoCG: Self-Evolving Precision Control for Faster Conjugate Gradient'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  url: https://arxiv.org/abs/2611.04469
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'EvoDLM: A Denoising-State-Aware Framework for High-Performance Diffusion Language Models'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training
+  venue: PPoPP
+  year: 2027
+  sections:
+    4: Distributed & Large-Scale GNN Training
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Falcons: Pushing the Speed-Ratio Limits of Lossy Compression for Parallel Scientific Applications'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Scientific Data Compression
+  url: https://arxiv.org/abs/2610.41209
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'FlashKL: Fast and Memory-Efficient KL Divergence for Boosting Attention Distillation'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: ML Compilers & GPU Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'FlashSpTC: Harnessing Sparse Tensor Cores for General-purpose Sparse Matrix Computations'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'FlexSpGEMM: Adaptive Tiling and Hybrid Execution for SpGEMM on Modern GPUs'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'FlowStencil: Latency-Oriented Execution for High-Throughput Stencils on Modern GPUs'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Stencils and FFT
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'FSZ2: Advancing the Ratio–Throughput Frontier with Multi-Dimensional Adaptive Compression'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Scientific Data Compression
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'GenServe: Request-Centric Disaggregated Serving for Mixed LLM Workloads'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'GROTOR: Unleashing the Full Potential of Modern GPUs for Global Routing'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'GTaP: A GPU-Resident Fork-Join Task-Parallel System with a Pragma-Based Interface'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Work Stealing and Task-Based Runtimes
+  url: https://arxiv.org/abs/2604.05982
+  s2: 1
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: High Performance Batched Symmetric Eigenvalue Decomposition via MRRR Tridiagonal Solver
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'HyDra: Demystifying and Taming Dynamic Context Parallelism at Production Scale'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Pipeline, Sequence and Context Parallelism
+  url: https://arxiv.org/abs/2609.34318
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'HyperGen: Empowering Ultra-high-resolution Video Generation Framework with Sketch-Tile Collaboration'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'L2LBM: Model-Guided L2 Temporal Blocking for GPU Lattice Boltzmann Solvers'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Stencils and FFT
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'LIBRA: Runtime Co-Tuning of Batch Size and Parallelism for Time-Efficient LLM Training'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Hybrid Parallelism Planning and Device Placement
+    7: LLM, MoE & Multimodal Training Systems
+  url: https://arxiv.org/abs/2611.32008
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'LinglongAMG: A Memory-Efficient Algebraic Multigrid Solver on GPUs'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Low-Rank Iterative Eigensolvers for Large-Scale Excited-State Calculations: Scaling GW--BSE to 140K Atoms'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Large-Scale Scientific Simulation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'ManifoSwap: A Parallel Automated Market Maker Protocol with Primary-Subordinate Liquidity Pools'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Parallel Execution Models and Deterministic Runtimes
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Mapping Add-Min Operations to Tensor Accelerators through Exponential-Domain Encoding
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Measuring Transactional Memory: PANDORA and the Division of Labor'
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Transactions and Concurrency Control
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'MemFlow: Memory is the Bottleneck—Rethinking KV Cache Retention for Scalable LLM Inference'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'OmniBit : Scalable Regex Matching via Bitstream-Level Parallel Execution on GPUs'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: GPU Software Optimization, Sharing and Kernels
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'PaB-tree: Parallel B+-tree with Batch Updates'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Parallel Algorithms and Data Structures
+  url: https://arxiv.org/abs/2611.09172
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Parallelizing Grid-based Pairwise Distance Histograms on GPUs
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Parallel Algorithms and Data Structures
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'PAS: An Efficient Block-Wise Scheduling Framework for Diffusion LLM Serving'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'PDScope: Breaking the Prefill-Decode Seesaw for Memory-Bound MoE Inference'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  url: https://arxiv.org/abs/2610.39216
+  s2: 3
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'PipeSP: Near-zero Communication Overhead in LLM Prefill with Pipelined Sequence Parallelism'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Pipeline, Sequence and Context Parallelism
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Plectra: Scheduling Parallelism for Diffusion Transformer Serving'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Recommendation, Diffusion, Multimodal & Agentic Workloads
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Pushing the Stencil Frontier with Repurposed Tensor Memory
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Stencils and FFT
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'QSS-Infer: GPU-CPU Hybrid LLM Inference via Extreme Low-Bit Quantization-Based Self-Speculative Decoding'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'RACoherence: An efficient software coherence protocol for CXL shared memory'
+  venue: PPoPP
+  year: 2027
+  sections:
+    3: CXL, Tiered Memory and NUMA
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Revisiting Eigenvalue-Only Divide-and-Conquer Tridiagonal Eigensolver from Algorithmic Perspective
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Dense Linear Algebra, Solvers and Mixed Precision
+  url: https://arxiv.org/abs/2605.26599
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SmartAsync: Asynchronous and Communication-Aware Load Balancing for MoE Serving'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: MoE, Speculative Decoding & Resource-Constrained Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SparCT: Enabling Practical Sparse-View Synchrotron CT with Single-Copy Bidirectional SpMM'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SparseCraft: Building Performance-Portable Sparse Kernels by Pre-Trained and Fine-Tuned Blocks'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SpecGen: Accelerating Agentic Kernel Optimization with Speculative Generation'
+  venue: PPoPP
+  year: 2027
+  sections:
+    9: LLM Kernel and Code Generation/Optimization
+  url: https://arxiv.org/abs/2606.17518
+  s2: 4
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Speculation-Aware GPU Inference for Optimistic Parallel Discrete Event Simulation
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Large-Scale Scientific Simulation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SPLICE: Scalable Parallel Integral Computation via Efficient Recurrence-Graph Execution'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Large-Scale Scientific Simulation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'SuperGen: Efficient LLM Inference via Prefix-Aware Dynamic KV Management'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: KV Cache, Attention & Long-Context Inference
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Tessellating Matrix-Power-Vector Kernel
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing'
+  venue: PPoPP
+  year: 2027
+  sections:
+    4: Parallel Graph Algorithms
+  url: https://arxiv.org/abs/2611.33738
+  s2: 0
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'TRIAGE: A Hazard Taxonomy for SaturatingLLM Inference Pipelines'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: Serving, Scheduling & Disaggregation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'UltraKMeans: Fully Scalable and High-Quality'
+  venue: PPoPP
+  year: 2027
+  sections:
+    2: Parallel Algorithms and Data Structures
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'VeriCCL: Verification-Guided Scheduling for Collective Communication'
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Collective Communication Libraries and Algorithms
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: Wait-Free Memory Reclamation For the Fast Wait-Free YMC Queue
+  venue: PPoPP
+  year: 2027
+  sections:
+    1: Lock-Free Structures and Memory Reclamation
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'Weft: Harnessing the Directional Anisotropy of Sparse Matrix Multiplication on Tensor Cores'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Sparse Kernels on CPUs and GPUs
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'xFFT: Accelerating FFT with Tensor Cores'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Stencils and FFT
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'ZAStencil: Cost-Guided Stencil Mapping on Arm SME2'
+  venue: PPoPP
+  year: 2027
+  sections:
+    6: Stencils and FFT
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
+
+- title: 'ZMoE: Memory-Efficient Mixture-of-Experts Training with Zipped Tensor'
+  venue: PPoPP
+  year: 2027
+  sections:
+    7: LLM, MoE & Multimodal Training Systems
+  status: accepted
+  note: Listed on the official PPoPP 2027 preliminary program.
