@@ -42,20 +42,20 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Languages and Compilers](#languages-and-compilers) (116)
-    - [Tensor, Sparse and Kernel Programming Languages](#tensor-sparse-and-kernel-programming-languages) (19)
-    - [DSLs for Data, Cryptography and Other Domains](#dsls-for-data-cryptography-and-other-domains) (25)
-    - [Compiler Infrastructure, IRs and Equality Saturation](#compiler-infrastructure-irs-and-equality-saturation) (13)
-    - [General-Purpose Optimizing Compilation](#general-purpose-optimizing-compilation) (18)
-    - [Compilers for GPUs, Accelerators and PIM](#compilers-for-gpus-accelerators-and-pim) (41)
-  - [Hardware Design Methodology](#hardware-design-methodology) (39)
-    - [HDLs, HLS and Hardware Generators](#hdls-hls-and-hardware-generators) (23)
-    - [Accelerator Design-Space Exploration and Simulation](#accelerator-design-space-exploration-and-simulation) (16)
-  - [Domain-Specific Architectures](#domain-specific-architectures) (216)
-    - [DNN and LLM Accelerators](#dnn-and-llm-accelerators) (80)
-    - [Processing-in-Memory and Near-Data Architectures](#processing-in-memory-and-near-data-architectures) (43)
-    - [Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures](#reconfigurable-dataflow-chiplet-and-wafer-scale-architectures) (34)
-    - [Accelerators for Rendering, Robotics, Genomics and Other Domains](#accelerators-for-rendering-robotics-genomics-and-other-domains) (59)
+  - [Languages and Compilers](#languages-and-compilers) (131)
+    - [Tensor, Sparse and Kernel Programming Languages](#tensor-sparse-and-kernel-programming-languages) (20)
+    - [DSLs for Data, Cryptography and Other Domains](#dsls-for-data-cryptography-and-other-domains) (26)
+    - [Compiler Infrastructure, IRs and Equality Saturation](#compiler-infrastructure-irs-and-equality-saturation) (16)
+    - [General-Purpose Optimizing Compilation](#general-purpose-optimizing-compilation) (20)
+    - [Compilers for GPUs, Accelerators and PIM](#compilers-for-gpus-accelerators-and-pim) (49)
+  - [Hardware Design Methodology](#hardware-design-methodology) (51)
+    - [HDLs, HLS and Hardware Generators](#hdls-hls-and-hardware-generators) (29)
+    - [Accelerator Design-Space Exploration and Simulation](#accelerator-design-space-exploration-and-simulation) (22)
+  - [Domain-Specific Architectures](#domain-specific-architectures) (265)
+    - [DNN and LLM Accelerators](#dnn-and-llm-accelerators) (98)
+    - [Processing-in-Memory and Near-Data Architectures](#processing-in-memory-and-near-data-architectures) (54)
+    - [Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures](#reconfigurable-dataflow-chiplet-and-wafer-scale-architectures) (45)
+    - [Accelerators for Rendering, Robotics, Genomics and Other Domains](#accelerators-for-rendering-robotics-genomics-and-other-domains) (68)
 
 ## How this list is organized
 
@@ -83,8 +83,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -92,37 +92,37 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**371** papers: 363 from 2025 on, plus 8 award winners from 2023–2024.
+**447** papers: 439 from 2025 on, plus 8 award winners from 2023–2024.
 
-| Venue | 2023 | 2024 | 2025 | 2026 | Total |
-|---|---|---|---|---|---|
-| SOSP | — | — | 1 | 2 | 3 |
-| OSDI | — | — | 3 | 5 | 8 |
-| NSDI | — | — | 1 | — | 1 |
-| ASPLOS | 3 | 1 | 24 | 31 | 59 |
-| SIGMOD | — | — | 1 | 1 | 2 |
-| VLDB | — | — | — | 7 | 7 |
-| MLSys | — | — | 5 | 8 | 13 |
-| ISCA | — | — | 32 | 50 | 82 |
-| MICRO | — | 1 | 34 | 59 | 94 |
-| HPCA | — | 1 | 28 | 32 | 61 |
-| SC | — | — | 5 | — | 5 |
-| PPoPP | — | — | 2 | — | 2 |
-| PLDI | 2 | — | 13 | 19 | 34 |
+| Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| SOSP | — | — | 1 | 2 | — | 3 |
+| OSDI | — | — | 3 | 5 | — | 8 |
+| NSDI | — | — | 1 | — | — | 1 |
+| ASPLOS | 3 | 1 | 24 | 31 | 18 | 77 |
+| SIGMOD | — | — | 1 | 1 | — | 2 |
+| VLDB | — | — | — | 7 | — | 7 |
+| MLSys | — | — | 5 | 8 | — | 13 |
+| ISCA | — | — | 32 | 50 | — | 82 |
+| MICRO | — | 1 | 34 | 59 | — | 94 |
+| HPCA | — | 1 | 28 | 32 | 57 | 118 |
+| SC | — | — | 5 | — | — | 5 |
+| PPoPP | — | — | 2 | — | 1 | 3 |
+| PLDI | 2 | — | 13 | 19 | — | 34 |
 
-| Sub-topic | 2023 | 2024 | 2025 | 2026 | Total |
-|---|---|---|---|---|---|
-| [Languages and Compilers: Tensor, Sparse and Kernel Programming Languages](#tensor-sparse-and-kernel-programming-languages) | 1 | 0 | 7 | 11 | 19 |
-| [Languages and Compilers: DSLs for Data, Cryptography and Other Domains](#dsls-for-data-cryptography-and-other-domains) | 0 | 0 | 7 | 18 | 25 |
-| [Languages and Compilers: Compiler Infrastructure, IRs and Equality Saturation](#compiler-infrastructure-irs-and-equality-saturation) | 1 | 0 | 4 | 8 | 13 |
-| [Languages and Compilers: General-Purpose Optimizing Compilation](#general-purpose-optimizing-compilation) | 1 | 1 | 10 | 6 | 18 |
-| [Languages and Compilers: Compilers for GPUs, Accelerators and PIM](#compilers-for-gpus-accelerators-and-pim) | 0 | 0 | 21 | 20 | 41 |
-| [Hardware Design Methodology: HDLs, HLS and Hardware Generators](#hdls-hls-and-hardware-generators) | 2 | 0 | 7 | 14 | 23 |
-| [Hardware Design Methodology: Accelerator Design-Space Exploration and Simulation](#accelerator-design-space-exploration-and-simulation) | 0 | 0 | 4 | 12 | 16 |
-| [Domain-Specific Architectures: DNN and LLM Accelerators](#dnn-and-llm-accelerators) | 0 | 0 | 29 | 51 | 80 |
-| [Domain-Specific Architectures: Processing-in-Memory and Near-Data Architectures](#processing-in-memory-and-near-data-architectures) | 0 | 1 | 20 | 22 | 43 |
-| [Domain-Specific Architectures: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures](#reconfigurable-dataflow-chiplet-and-wafer-scale-architectures) | 0 | 0 | 15 | 19 | 34 |
-| [Domain-Specific Architectures: Accelerators for Rendering, Robotics, Genomics and Other Domains](#accelerators-for-rendering-robotics-genomics-and-other-domains) | 0 | 1 | 25 | 33 | 59 |
+| Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
+|---|---|---|---|---|---|---|
+| [Languages and Compilers: Tensor, Sparse and Kernel Programming Languages](#tensor-sparse-and-kernel-programming-languages) | 1 | 0 | 7 | 11 | 1 | 20 |
+| [Languages and Compilers: DSLs for Data, Cryptography and Other Domains](#dsls-for-data-cryptography-and-other-domains) | 0 | 0 | 7 | 18 | 1 | 26 |
+| [Languages and Compilers: Compiler Infrastructure, IRs and Equality Saturation](#compiler-infrastructure-irs-and-equality-saturation) | 1 | 0 | 4 | 8 | 3 | 16 |
+| [Languages and Compilers: General-Purpose Optimizing Compilation](#general-purpose-optimizing-compilation) | 1 | 1 | 10 | 6 | 2 | 20 |
+| [Languages and Compilers: Compilers for GPUs, Accelerators and PIM](#compilers-for-gpus-accelerators-and-pim) | 0 | 0 | 21 | 20 | 8 | 49 |
+| [Hardware Design Methodology: HDLs, HLS and Hardware Generators](#hdls-hls-and-hardware-generators) | 2 | 0 | 7 | 14 | 6 | 29 |
+| [Hardware Design Methodology: Accelerator Design-Space Exploration and Simulation](#accelerator-design-space-exploration-and-simulation) | 0 | 0 | 4 | 12 | 6 | 22 |
+| [Domain-Specific Architectures: DNN and LLM Accelerators](#dnn-and-llm-accelerators) | 0 | 0 | 29 | 51 | 18 | 98 |
+| [Domain-Specific Architectures: Processing-in-Memory and Near-Data Architectures](#processing-in-memory-and-near-data-architectures) | 0 | 1 | 20 | 22 | 11 | 54 |
+| [Domain-Specific Architectures: Reconfigurable, Dataflow, Chiplet and Wafer-Scale Architectures](#reconfigurable-dataflow-chiplet-and-wafer-scale-architectures) | 0 | 0 | 15 | 19 | 11 | 45 |
+| [Domain-Specific Architectures: Accelerators for Rendering, Robotics, Genomics and Other Domains](#accelerators-for-rendering-robotics-genomics-and-other-domains) | 0 | 1 | 25 | 33 | 9 | 68 |
 
 ### Languages and Compilers
 
@@ -142,6 +142,7 @@ _DSLs, scheduling languages, layouts and compilers for dense and sparse tensor a
 1. **Insum: Sparse GPU Kernels Simplified and Optimized with Indirect Einsums** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790176) · 6 citations (Semantic Scholar) <sub>Also in: [6. Parallel Scientific Computing](6-Sci-Computing-ReadingList.md)</sub>
 1. **A Mechanized Algebra of Verified Data Structures for Optimizing Sparse Tensor Programs** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808261) · 5 citations (Semantic Scholar)
 1. **Compiling Strassen-like Matrix Multiplication Algorithms to Fast CUDA Kernels** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808267) · 4 citations (Semantic Scholar) <sub>Also in: [6. Parallel Scientific Computing](6-Sci-Computing-ReadingList.md)</sub>
+1. **Partitioning Unstructured Sparse Tensor Algebra for Load-Balanced Parallel Execution** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850062) · 2 citations (Semantic Scholar) <sub>Also in: [6. Parallel Scientific Computing](6-Sci-Computing-ReadingList.md)</sub>
 1. **Guided Tensor Lifting** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729330) · 7 citations (Semantic Scholar)
 1. **Streaming Tensor Programs: A Streaming Abstraction for Dynamic Parallelism** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790229) · 3 citations (Semantic Scholar)
 1. **Einsum Trees: An Abstraction for Optimizing the Execution of Tensor Expressions** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716254) · 2 citations (Semantic Scholar)
@@ -174,6 +175,7 @@ _Languages and compilers for queries and data processing, probabilistic programs
 1. **A Backend-Agnostic Compiler for Approximate Query Processing with Probabilistic Tensor Algebra** [SIGMOD 2026] [[paper]](https://doi.org/10.1145/3802003) · 1 citations (Semantic Scholar)
 1. **A Compiler for Fused Relational Operations on Multisets** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808283) · 1 citations (Semantic Scholar)
 1. **Optimal Predicate Pushdown Synthesis** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808312) · 1 citations (Semantic Scholar)
+1. **Impeller: Scalable and Efficient Zero-Knowledge Proof Computation Framework via Graph Compilation** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850027) · 0 citations (Semantic Scholar) <sub>Also in: [8. High-Performance Privacy-Preserving Computing](8-Privacy-Computing-ReadingList.md)</sub>
 1. **Into the CUDA Multiverse of Runtime Compilation: Exploring Kernel Fusion Strategies for GPU Database Systems** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p4658-schule.pdf) · 0 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **Rhyme Native: Efficient Code Generation for Structured and Semi-Structured Workloads** [VLDB 2026] [[paper]](https://www.vldb.org/pvldb/vol19/p3676-guo.pdf) · 0 citations
 1. **Helios: Melting Kernel Boundaries for GPU-Accelerated HE via Graph Rewriting and Microarchitecture-Aware Mapping** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Helios%3A%20Melting%20Kernel%20Boundaries%20for%20GPU-Accelerated%20HE%20via%20Graph%20Rewriting%20and%20Microarchitecture-Aware%20Mapping%22) · – citations
@@ -192,8 +194,11 @@ _MLIR-style IRs, e-graphs and equality saturation, superoptimization and synthes
 1. **Slotted E-Graphs: First-Class Support for (Bound) Variables in E-Graphs** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729326) · 13 citations (Semantic Scholar)
 1. **LPO: Discovering Missed Peephole Optimizations with Large Language Models** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790184) · 6 citations (Semantic Scholar)
 1. **MISAAL: Synthesis-Based Automatic Generation of Efficient and Retargetable Semantics-Driven Optimizations** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729301) · 11 citations
+1. **XEG: A GPU-parallel Algorithm for Efficient and Effective E-Graph Extraction** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850040) · 1 citations (Semantic Scholar)
 1. **Improving Equality Saturation for EDA via Semantic E-Graphs** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808299) · 2 citations (Semantic Scholar)
 1. **Versioned E-Graphs** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808249) · 1 citations (Semantic Scholar)
+1. **Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850048) · 0 citations (Semantic Scholar)
+1. **EnzymeMLIR: Combining Domain-Specific Optimizations With Fast Differentiation** [PPoPP 2027] [[search]](https://scholar.google.com/scholar?q=%22EnzymeMLIR%3A%20Combining%20Domain-Specific%20Optimizations%20With%20Fast%20Differentiation%22) · – citations
 1. **ApproxMLIR : Accuracy-Aware Compiler for Compound ML System** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/bbd3e0e9913824bbc46e7e87b11461ae-Abstract-Conference.html) · – citations
 1. **Optimism in Equality Saturation** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808302) · 0 citations (Semantic Scholar)
 1. **SSA without Dominance for Higher-Order Programs** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808286) · 0 citations (Semantic Scholar)
@@ -204,6 +209,7 @@ _Loop and array optimization, vectorization, parallelizing compilers, profile-gu
 
 1. ⭐ **Automatic Generation of Vectorizing Compilers for Customizable Digital Signal Processors** [ASPLOS 2024] [[paper]](https://doi.org/10.1145/3617232.3624873) · 36 citations 🏆 *Best Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **Propeller: A Profile Guided, Relinking Optimizer for Warehouse Scale Applications** [ASPLOS 2023] [[paper]](https://doi.org/10.1145/3575693.3575727) · 49 citations (Semantic Scholar) 🏆 *Distinguished Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **mold: A Massively Parallel Linker** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850064) · 2 citations (Semantic Scholar)
 1. **Composing Distributed Computations Through Task and Kernel Fusion** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707216) · 7 citations (Semantic Scholar) <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
 1. **LOOPRAG: Enhancing Loop Transformation Optimization with Retrieval-Augmented Large Language Models** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790183) · 3 citations (Semantic Scholar)
 1. **Exploiting Undefined Behavior in C/C++ Programs for Optimization: A Study on the Performance Impact** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729260) · 6 citations (Semantic Scholar)
@@ -213,6 +219,7 @@ _Loop and array optimization, vectorization, parallelizing compilers, profile-gu
 1. **Partial Evaluation, Whole-Program Compilation** [PLDI 2025] [[paper]](https://doi.org/10.1145/3729259) · 3 citations (Semantic Scholar)
 1. **Parameterized Algorithms and Complexity for Function Merging with Branch Reordering** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808282) · 1 citations (Semantic Scholar)
 1. **Redundant Array Computation Elimination** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808327) · 1 citations (Semantic Scholar)
+1. **Bao: Automatic Region Placement and Memory Allocation for Intermittent Computing** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850041) · 0 citations (Semantic Scholar)
 1. **HiPACK: Efficient Sub-8-Bit Direct Convolution with SIMD and Bitwise Management** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756124) · 2 citations (Semantic Scholar)
 1. **coMtainer: Compilation-assisted HPC Container Images with Enhanced Adaptability** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759790) · 2 citations (Semantic Scholar)
 1. **Zero-Value Code Specialization via Profile-Guided Control Data Flow Analysis** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759840) · 1 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
@@ -233,6 +240,7 @@ _Kernel fusion and mega-kernels, ML/tensor compilation and mapping onto GPUs, NP
 1. **Relax: Composable Abstractions for End-to-End Dynamic Machine Learning** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716249) · 56 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 1. **Optimal Software Pipelining and Warp Specialization for Tensor Core GPUs** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/soi) · 19 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **Event Tensor: A Unified Abstraction for Compiling Dynamic Megakernel** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/53d3f45797970d323bd8a0d379c525aa-Abstract-Conference.html) · 18 citations (Semantic Scholar)
+1. **TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850059) · 8 citations (Semantic Scholar) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 1. **VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00112) · 29 citations (Semantic Scholar)
 1. **TEMP: A Memory Efficient Physical-Aware Tensor Partition-Mapping Framework on Wafer-Scale Chips** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408568) · 10 citations (Semantic Scholar)
 1. **StreamTensor: Make Tensors Stream in Dataflow Accelerators for LLMs** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3762817) · 17 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
@@ -252,11 +260,18 @@ _Kernel fusion and mega-kernels, ML/tensor compilation and mapping onto GPUs, NP
 1. **Elk: Exploring the Efficiency of Inter-core Connected AI Chips with Deep Learning Compiler Techniques** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756064) · 6 citations (Semantic Scholar)
 1. **CROSS: Compiler-Driven Optimization of Sparse DNNs Using Sparse/Dense Computation Kernels** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00076) · 6 citations (Semantic Scholar)
 1. **FlashTensor: Optimizing Tensor Programs by Leveraging Fine-grained Tensor Property** [PPoPP 2025] [[paper]](https://doi.org/10.1145/3710848.3710864) · 6 citations (Semantic Scholar)
+1. **Finding Performance Regressions in GPU Compilers** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850066) · 1 citations (Semantic Scholar)
 1. **TransFusion: End-to-End Transformer Acceleration via Graph Fusion and Pipelining** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756105) · 5 citations (Semantic Scholar)
 1. **Tempo: Compiled Dynamic Deep Learning with Symbolic Dependence Graphs** [SOSP 2025] [[paper]](https://doi.org/10.1145/3731569.3764840) · 5 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 1. **NEURA: A Unified and Retargetable Compilation Framework for Coarse-Grained Reconfigurable Architectures** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808285) · 2 citations (Semantic Scholar)
 1. **Be CIM or Be Memory: A Dual-mode-aware DNN Compiler for CIM Accelerators** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716248) · 3 citations (Semantic Scholar)
 1. **Mosaic: Exploiting Instruction-Level Parallelism on Deep Learning Accelerators with iTex Tessellation** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716262) · 3 citations (Semantic Scholar)
+1. **Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU Systems** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850083) · 0 citations (Semantic Scholar) <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
+1. **TritonParse: Multi-IR Provenance and Reproducible Debugging for Triton Kernel Compilation** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850058) · 0 citations (Semantic Scholar) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
+1. **Bifrost: Unlocking Loop Nest Optimization for Spatial Accelerators via Decoupled Representation** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Bifrost%3A%20Unlocking%20Loop%20Nest%20Optimization%20for%20Spatial%20Accelerators%20via%20Decoupled%20Representation%22) · – citations
+1. **Joint Kernel Fusion and Warp Specialization via Hardware-Centric Tile Optimization on GPUs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Joint%20Kernel%20Fusion%20and%20Warp%20Specialization%20via%20Hardware-Centric%20Tile%20Optimization%20on%20GPUs%22) · – citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **MapExplorer: A Routing- and Temporal-Aware Mapper for Complex Whole-Program DFGs on Dynamic CGRAs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22MapExplorer%3A%20A%20Routing-%20and%20Temporal-Aware%20Mapper%20for%20Complex%20Whole-Program%20DFGs%20on%20Dynamic%20CGRAs%22) · – citations
+1. **Tenon: A Unified Programming Framework for Retargetable PIM Compilation** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.25636) · 0 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **PerfDojo: Automated ML Library Generation for Heterogeneous Architectures** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759900) · 2 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md), [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
 1. **Wavel: A Fast and Efficient Compilation System for Wafer-Scale Accelerators** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843884) · 0 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 1. **VTC: DNN Compilation with Virtual Tensors for Data Movement Elimination** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/hu-muyan) · 0 citations <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
@@ -294,6 +309,12 @@ _Hardware description languages, high-level synthesis, dataflow circuits, accele
 1. **AutoFHE: An Automatic Hardware Generation Framework for Domain-Specific FHE Accelerators** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00089) · 1 citations (Semantic Scholar) <sub>Also in: [8. High-Performance Privacy-Preserving Computing](8-Privacy-Computing-ReadingList.md)</sub>
 1. **Graph.hls: A Compiler Framework for Composable Graph Accelerator Design** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00064) · 1 citations (Semantic Scholar) <sub>Also in: [4. High-Performance Graph Processing](4-Graph-Processing-ReadingList.md)</sub>
 1. **Fungible Memories for Automated Technology Mapping and Retargeting** [PLDI 2026] [[paper]](https://doi.org/10.1145/3808294) · 1 citations (Semantic Scholar)
+1. **ChronoShear: Breaking Loop-Carried Dependencies in RTL Simulation via Microarchitectural Oracles** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850044) · 0 citations (Semantic Scholar)
+1. **Cobalt: An Open Architecture for Processor Extensibility** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850065) · 0 citations (Semantic Scholar)
+1. **Leveraging Software Analysis for Better Bespoke Processor Generation** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850038) · 0 citations (Semantic Scholar)
+1. **TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850039) · 0 citations (Semantic Scholar)
+1. **ISS-Guided DUT Parallelism for CPU Verification** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22ISS-Guided%20DUT%20Parallelism%20for%20CPU%20Verification%22) · – citations
+1. **MegaSim: Scalable Distributed RTL Simulation for Thousand-Core Clusters** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22MegaSim%3A%20Scalable%20Distributed%20RTL%20Simulation%20for%20Thousand-Core%20Clusters%22) · – citations
 1. **Anvil: A General-Purpose Timing-Safe Hardware Description Language** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790125) · – citations
 1. **Democratizing and Accelerating Hardware Verification with Software-Native Optimization** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00154) · 0 citations (Semantic Scholar)
 1. **sCROOGe: Circuit-level Design and Optimization Framework for RISC-V Out-of-Order GPUs** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00111) · 0 citations (Semantic Scholar)
@@ -304,6 +325,7 @@ _Hardware description languages, high-level synthesis, dataflow circuits, accele
 _Design-space exploration, cost and carbon modeling, and simulators for accelerators, chiplets and SoCs._
 
 1. **PyTorchSim: A Comprehensive, Fast, and Accurate NPU Simulation Framework** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756045) · 19 citations (Semantic Scholar) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **Fast and Fusiest: An Optimal Fusion-Aware Mapper for Accelerator Design** [HPCA 2027] [[paper]](https://arxiv.org/abs/2602.15166) · 2 citations (Semantic Scholar)
 1. **LEGOSim: A Unified Parallel Simulation Framework for Multi-chiplet Heterogeneous Integration** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756068) · 7 citations (Semantic Scholar)
 1. **DICE: Detailed Inter-Chiplet End-to-End Phy Modeling for Accurate Chiplet Simulation** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00118) · 2 citations (Semantic Scholar)
 1. **GPU-Tile-Sim: A Tile-Centric GPU Simulation Framework for LLM Hardware-Software Co-Design** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22GPU-Tile-Sim%3A%20A%20Tile-Centric%20GPU%20Simulation%20Framework%20for%20LLM%20Hardware-Software%20Co-Design%22) · 2 citations (Semantic Scholar)
@@ -312,6 +334,11 @@ _Design-space exploration, cost and carbon modeling, and simulators for accelera
 1. **HILP: Accounting for Workload-Level Parallelism in System-on-Chip Design Space Exploration** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00097) · 3 citations (Semantic Scholar)
 1. **Omelet: A Packaging-Aware Hierarchical Interconnect Simulator for 2.5D/3D Chiplet Architectures** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00119) · 1 citations (Semantic Scholar)
 1. **DeepStack: Facilitating Co-Design Exploration of 3D DRAM-Stacked Accelerators for Distributed LLM Inference** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22DeepStack%3A%20Facilitating%20Co-Design%20Exploration%20of%203D%20DRAM-Stacked%20Accelerators%20for%20Distributed%20LLM%20Inference%22) · 1 citations (Semantic Scholar)
+1. **RAVEN-3.5D: Rapid Architecture Validation Enabling NoC-based 3.5D Multi-CPU/GPU Chiplet Systems** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850037) · 0 citations (Semantic Scholar)
+1. **EAI2: Closed-Loop Hardware-Algorithm-Robot Co-EvAluation Infrastructure for Embodied AI Accelerator Design Space Exploration** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22EAI2%3A%20Closed-Loop%20Hardware-Algorithm-Robot%20Co-EvAluation%20Infrastructure%20for%20Embodied%20AI%20Accelerator%20Design%20Space%20Exploration%22) · – citations
+1. **Hestia: Thermal-Aware Mapping and Architecture Co-Exploration for NPU-DRAM Multi-Layer Stacked 3D Integration** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Hestia%3A%20Thermal-Aware%20Mapping%20and%20Architecture%20Co-Exploration%20for%20NPU-DRAM%20Multi-Layer%20Stacked%203D%20Integration%22) · – citations
+1. **LoopForest: Expanding The Fusion Mapspace To Reduce Data Movement and Memory Usage** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22LoopForest%3A%20Expanding%20The%20Fusion%20Mapspace%20To%20Reduce%20Data%20Movement%20and%20Memory%20Usage%22) · – citations
+1. **Zeonica: A Unified Cycle-Level Simulation Substrate for Spatial Architectures** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Zeonica%3A%20A%20Unified%20Cycle-Level%20Simulation%20Substrate%20for%20Spatial%20Architectures%22) · – citations
 1. **CAPA: Manufacturing Carbon Estimation for Advanced-Packaged Architectures** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00030) · 0 citations (Semantic Scholar)
 1. **NeRArch-Sim: A Unified Simulator for Benchmarking and DSE of Neural Rendering Accelerators** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00124) · 0 citations (Semantic Scholar)
 1. **ATLAS: Pathfinding Efficient 3D-DRAM-based LLM Inference Accelerator Design via Silicon-Proven Full-Stack Simulation** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22ATLAS%3A%20Pathfinding%20Efficient%203D-DRAM-based%20LLM%20Inference%20Accelerator%20Design%20via%20Silicon-Proven%20Full-Stack%20Simulation%22) · – citations
@@ -343,6 +370,7 @@ _Accelerators, number formats and datapaths (LUT, bit-serial, sparse, photonic) 
 1. **PADE: A Predictor-Free Sparse Attention Accelerator via Unified Execution and Stage Fusion** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408448) · 8 citations (Semantic Scholar)
 1. **RoMe: Row Granularity Access Memory System for Large Language Models** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408542) · 8 citations (Semantic Scholar)
 1. **Enabling Unstructured Sparse Acceleration on Structured Sparse Accelerators** [MLSys 2025] [[paper]](https://openreview.net/forum?id=Py0XA6QQAh) · 15 citations (Semantic Scholar)
+1. **ELMoE-3D: Leveraging Intrinsic Elasticity of MoE for Hybrid-Bonding-Enabled Self-Speculative Decoding in On-Premises Serving** [HPCA 2027] [[paper]](https://arxiv.org/abs/2604.14626) · 3 citations (Semantic Scholar)
 1. **Panacea: Novel DNN Accelerator using Accuracy-Preserving Asymmetric Quantization and Energy-Saving Bit-Slice Sparsity** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00059) · 14 citations (Semantic Scholar)
 1. **TB-STC: Transposable Block-wise N: M Structured Sparse Tensor Core** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00075) · 14 citations (Semantic Scholar)
 1. **MEADOW: Memory-efficient Dataflow and Data Packing for Low Power Edge LLMs** [MLSys 2025] [[paper]](https://openreview.net/forum?id=fR7Plt5D7p) · 11 citations (Semantic Scholar)
@@ -376,6 +404,23 @@ _Accelerators, number formats and datapaths (LUT, bit-serial, sparse, photonic) 
 1. **Omni-LUT: Energy-Efficient LUT-Based Accelerator with Hardware-Aware KV Cache Quantization** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00037) · 1 citations (Semantic Scholar)
 1. **Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Gossamer%3A%20A%20Utility-Driven%20Architecture%20for%20Constant-Budget%20KV%20Cache%20Compression%20in%20Reasoning%20LLMs%22) · 1 citations (Semantic Scholar)
 1. **Kaleido: Algorithm-Hardware Co-Design for Video Diffusion Transformers by Exploiting Latent Space Correlations** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Kaleido%3A%20Algorithm-Hardware%20Co-Design%20for%20Video%20Diffusion%20Transformers%20by%20Exploiting%20Latent%20Space%20Correlations%22) · 1 citations (Semantic Scholar)
+1. **A 3D-Hybrid-Bonding Diffusion-LLM Inference Accelerator Exploiting Multi-Dimensional Similarity** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22A%203D-Hybrid-Bonding%20Diffusion-LLM%20Inference%20Accelerator%20Exploiting%20Multi-Dimensional%20Similarity%22) · – citations
+1. **A Compression-Native and Redundancy-Aware Architecture for MLLM Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22A%20Compression-Native%20and%20Redundancy-Aware%20Architecture%20for%20MLLM%20Inference%22) · – citations
+1. **DirectMCP: Accelerating On-Device LLMs via In-Package Direct Swap** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22DirectMCP%3A%20Accelerating%20On-Device%20LLMs%20via%20In-Package%20Direct%20Swap%22) · – citations
+1. **Duet: Harmonizing Compute and Memory Demands for LLM Decoding** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Duet%3A%20Harmonizing%20Compute%20and%20Memory%20Demands%20for%20LLM%20Decoding%22) · – citations
+1. **FortifiKAN: Low-cost Fault Tolerance for Systolic-array KAN Hardware Accelerators through Spline Clipping** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22FortifiKAN%3A%20Low-cost%20Fault%20Tolerance%20for%20Systolic-array%20KAN%20Hardware%20Accelerators%20through%20Spline%20Clipping%22) · – citations
+1. **HARP: A Hierarchical Attention and Representation Sparsity Accelerator for Diffusion Transformers** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22HARP%3A%20A%20Hierarchical%20Attention%20and%20Representation%20Sparsity%20Accelerator%20for%20Diffusion%20Transformers%22) · – citations
+1. **LOCA: Unlocking Hardware-Efficient KV-Cache Compression with Co-Designed Lorenzo Prediction** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22LOCA%3A%20Unlocking%20Hardware-Efficient%20KV-Cache%20Compression%20with%20Co-Designed%20Lorenzo%20Prediction%22) · – citations
+1. **N4LA: Shift-Dominant NVFP4 LLM Accelerator via Structured Power-of-Two Remapping** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22N4LA%3A%20Shift-Dominant%20NVFP4%20LLM%20Accelerator%20via%20Structured%20Power-of-Two%20Remapping%22) · – citations
+1. **OCEAN: A 3D-Integrated OptiCal-Electro Accelerator with Heterogeneous NoC for LLMs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22OCEAN%3A%20A%203D-Integrated%20OptiCal-Electro%20Accelerator%20with%20Heterogeneous%20NoC%20for%20LLMs%22) · – citations
+1. **Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator** [HPCA 2027] [[paper]](https://arxiv.org/abs/2612.12358) · 0 citations (Semantic Scholar)
+1. **Proteus: A Bandwidth-Flexible 3D-Stacked Architecture for LLM Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Proteus%3A%20A%20Bandwidth-Flexible%203D-Stacked%20Architecture%20for%20LLM%20Inference%22) · – citations
+1. **SALUT: Signed-Digit Attention with Unified LUT-Based Compute for Ternary LLM Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22SALUT%3A%20Signed-Digit%20Attention%20with%20Unified%20LUT-Based%20Compute%20for%20Ternary%20LLM%20Inference%22) · – citations
+1. **SILENUS: Adaptive Structured Sparse Attention with Dense-Native Systolic Execution** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22SILENUS%3A%20Adaptive%20Structured%20Sparse%20Attention%20with%20Dense-Native%20Systolic%20Execution%22) · – citations
+1. **SPARTA: A Sparse Ternary LLM Accelerator with Adaptive Attention and Unified Datapath for Long-Context Edge Inference** [HPCA 2027] [[paper]](https://arxiv.org/abs/2610.34824) · 0 citations (Semantic Scholar)
+1. **SpikePPU: A Multicore Neuromorphic SoC with Hierarchical Macro-Micro ISA for diverse SNNs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22SpikePPU%3A%20A%20Multicore%20Neuromorphic%20SoC%20with%20Hierarchical%20Macro-Micro%20ISA%20for%20diverse%20SNNs%22) · – citations
+1. **SpikeTrans-ISA: Primitive-Based Instruction Set Extension for Spiking Self-Attention Mechanisms** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22SpikeTrans-ISA%3A%20Primitive-Based%20Instruction%20Set%20Extension%20for%20Spiking%20Self-Attention%20Mechanisms%22) · – citations
+1. **Tool3D: A Tool-Centric Hybrid Bonding Architecture with Chunked Caching for Efficient Agent Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Tool3D%3A%20A%20Tool-Centric%20Hybrid%20Bonding%20Architecture%20with%20Chunked%20Caching%20for%20Efficient%20Agent%20Inference%22) · – citations
 1. **The Sparsity-Aware LazyGPU Architecture** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731009) · 2 citations (Semantic Scholar)
 1. **Empowering Vector Architectures for ML: The CAMP Architecture for Matrix Multiplication** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3760547) · 2 citations (Semantic Scholar)
 1. **AQuant: Repurposing CODEC for VLM Acceleration via Adaptive Quantization** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00106) · 0 citations (Semantic Scholar)
@@ -415,6 +460,7 @@ _PIM, compute-in-memory, near-memory and in-storage architectures for AI, retrie
 
 1. ⭐ **Pathfinding Future PIM Architectures by Demystifying a Commercial PIM Technology** [HPCA 2024] [[paper]](https://doi.org/10.1109/HPCA57654.2024.00029) · 114 citations 🏆 *Best Paper* <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **Accelerating Retrieval-Augmented Generation** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707264) · 63 citations (Semantic Scholar)
+1. **FLINT: Efficiently Leveraging High Bandwidth Flash for Capacity-Scalable LLM Inference Acceleration** [HPCA 2027] [[paper]](https://arxiv.org/abs/2608.25062) · 12 citations (Semantic Scholar)
 1. **AiF: Accelerating On-Device LLM Inference Using In-Flash Processing** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731073) · 37 citations (Semantic Scholar)
 1. **In-Storage Acceleration of Retrieval Augmented Generation as a Service** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731032) · 26 citations (Semantic Scholar)
 1. **HeterRAG: Heterogeneous Processing-in-Memory Acceleration for Retrieval-augmented Generation** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731089) · 21 citations (Semantic Scholar)
@@ -444,6 +490,16 @@ _PIM, compute-in-memory, near-memory and in-storage architectures for AI, retrie
 1. **PipeIMC: A Pipelined In-SRAM Computing Architecture** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00042) · 1 citations (Semantic Scholar)
 1. **Rethinking Unified Memory for NPU–PIM Systems: Dual-View Memory for Dynamic Inference of LLM** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Rethinking%20Unified%20Memory%20for%20NPU%E2%80%93PIM%20Systems%3A%20Dual-View%20Memory%20for%20Dynamic%20Inference%20of%20LLM%22) · 1 citations (Semantic Scholar)
 1. **CoCoTree: A Computation-Capable Architecture for Collective Communication in Scalable PIM** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408595) · 1 citations (Semantic Scholar)
+1. **SL²OT: Scaling LLM Locality on Tile with Distributed 3D-DRAM as Unified Memory** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3856751) · 0 citations (Semantic Scholar)
+1. **AGENTX: Enabling Capacity–Bandwidth Decoupling for LLM-based Agent Inference via Near-Data Processing** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22AGENTX%3A%20Enabling%20Capacity%E2%80%93Bandwidth%20Decoupling%20for%20LLM-based%20Agent%20Inference%20via%20Near-Data%20Processing%22) · – citations
+1. **Cross-Stack Design Considerations for Viable Processing-Using-Memory Architectures** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Cross-Stack%20Design%20Considerations%20for%20Viable%20Processing-Using-Memory%20Architectures%22) · – citations
+1. **Enabling Reliable Processing-Using-DRAM: An Experimental Analysis of Error Sources and Solutions in Real DRAM Chips** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Enabling%20Reliable%20Processing-Using-DRAM%3A%20An%20Experimental%20Analysis%20of%20Error%20Sources%20and%20Solutions%20in%20Real%20DRAM%20Chips%22) · – citations
+1. **NDM-GPU: Orchestrating Near-Data Processing for Remote Transactions in Multi-Chiplet GPUs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22NDM-GPU%3A%20Orchestrating%20Near-Data%20Processing%20for%20Remote%20Transactions%20in%20Multi-Chiplet%20GPUs%22) · – citations
+1. **PIMLET: A Chiplet-Based GPU-PIM Architecture for Unified Prefill and Decoding of MoE Models through Bandwidth Orchestration** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22PIMLET%3A%20A%20Chiplet-Based%20GPU-PIM%20Architecture%20for%20Unified%20Prefill%20and%20Decoding%20of%20MoE%20Models%20through%20Bandwidth%20Orchestration%22) · – citations
+1. **Proteus: A Scalable and Adaptive PIM Architecture for LLM Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Proteus%3A%20A%20Scalable%20and%20Adaptive%20PIM%20Architecture%20for%20LLM%20Inference%22) · – citations
+1. **PSA: Accelerating On-device Long-Context LLM Inference with PIM-Centric Sparse Attention** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22PSA%3A%20Accelerating%20On-device%20Long-Context%20LLM%20Inference%20with%20PIM-Centric%20Sparse%20Attention%22) · – citations
+1. **Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.38943) · 0 citations (Semantic Scholar)
+1. **UniPIM: Hardware-Aligned Sparse LLM Inference for All-Bank Processing-in-Memory** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22UniPIM%3A%20Hardware-Aligned%20Sparse%20LLM%20Inference%20for%20All-Bank%20Processing-in-Memory%22) · – citations
 1. **$\mathrm{P}^{3}$-LLM: An Integrated NPU-PIM Accelerator for Edge LLM Inference Using Hybrid Numerical Formats** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00055) · – citations
 1. **ECC Enabled Reliable and Performant Processing-in-Memory** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00025) · 0 citations (Semantic Scholar)
 1. **Optimizing Spatial Data Structure with Near-Cache Acceleration by Exploiting Physical Locality** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00181) · 0 citations (Semantic Scholar)
@@ -481,6 +537,17 @@ _CGRAs and spatial dataflow architectures, accelerator integration and ISA exten
 1. **Lora: Towards Improved Applicability of Reconfigurable Architecture for Versatile Nonlinear Functions** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00068) · 2 citations (Semantic Scholar)
 1. **PhaseWeave: Phase-Aware Execution on Heterogeneous Chiplet Architectures for Datacenters** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00120) · 1 citations (Semantic Scholar)
 1. **FACE: Fully Overlapped PD Scheduling and Multi-Level Architecture Co-Exploration on Wafer** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408518) · 1 citations (Semantic Scholar)
+1. **DLR: Efficient Defect-Tolerant Routing at Wafer Scale** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850067) · 0 citations (Semantic Scholar)
+1. **ReconLLM: Execution-Internal Interconnect Specialization for MoE Serving on Chiplet Systems** [ASPLOS 2027] [[paper]](https://doi.org/10.1145/3845814.3850049) · 0 citations (Semantic Scholar)
+1. **Aether: An Agile Framework for CGRA Customization via Coordinated Hierarchical Fusion** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Aether%3A%20An%20Agile%20Framework%20for%20CGRA%20Customization%20via%20Coordinated%20Hierarchical%20Fusion%22) · – citations
+1. **Customizing Multi-Chiplet System for Low-Batch MoE Inference via Dynamic Expert Trajectories Scheduling** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Customizing%20Multi-Chiplet%20System%20for%20Low-Batch%20MoE%20Inference%20via%20Dynamic%20Expert%20Trajectories%20Scheduling%22) · – citations
+1. **GlassML: Panel-Level Glass Interposer with Reconfigurable Optical Fabric For LLM Training** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22GlassML%3A%20Panel-Level%20Glass%20Interposer%20with%20Reconfigurable%20Optical%20Fabric%20For%20LLM%20Training%22) · – citations
+1. **GNAR: Minimizing and Balancing Thermomechanical Stress for Multi-Chiplet Systems** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22GNAR%3A%20Minimizing%20and%20Balancing%20Thermomechanical%20Stress%20for%20Multi-Chiplet%20Systems%22) · – citations
+1. **Orchestra: A Scheduling Framework for Mixed Real-Time Tasks on Edge CGRAs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Orchestra%3A%20A%20Scheduling%20Framework%20for%20Mixed%20Real-Time%20Tasks%20on%20Edge%20CGRAs%22) · – citations
+1. **Sustainable Chiplet Ecosystem** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Sustainable%20Chiplet%20Ecosystem%22) · – citations
+1. **Swarm, Stack, Scale: A Self-Organizing Wafer-Scale Architecture for LLM Inference** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Swarm%2C%20Stack%2C%20Scale%3A%20A%20Self-Organizing%20Wafer-Scale%20Architecture%20for%20LLM%20Inference%22) · – citations
+1. **TORCH: A Thermal-Native 3D Optoelectronic Architecture for High-Performance Computing** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22TORCH%3A%20A%20Thermal-Native%203D%20Optoelectronic%20Architecture%20for%20High-Performance%20Computing%22) · – citations
+1. **Towards Extreme Token/$ Optimized Training System, A Wafer-Scale Exploration** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Towards%20Extreme%20Token/%24%20Optimized%20Training%20System%2C%20A%20Wafer-Scale%20Exploration%22) · – citations
 1. **NUPEA: Optimizing Critical Loads on Spatial Dataflow Architectures via Non-Uniform Processing-Element Access** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731061) · 2 citations (Semantic Scholar)
 1. **RAP: Reconfigurable Automata Processor** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731106) · 2 citations (Semantic Scholar)
 1. **Neura: A Unified Framework for Hierarchical and Adaptive CGRAs** [ASPLOS 2026] [[paper]](https://doi.org/10.1145/3779212.3790193) · 0 citations (Semantic Scholar)
@@ -529,6 +596,7 @@ _Neural rendering and ray tracing, point clouds and SLAM, robotics and embodied 
 1. **Treelet Accelerated Ray Tracing on GPUs** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676641.3716279) · 6 citations (Semantic Scholar)
 1. **Cambricon-SR: An Accelerator for Neural Scene Representation with Sparse Encoding Table** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731018) · 6 citations (Semantic Scholar)
 1. **FlexNeRFer: A Multi-Dataflow, Adaptive Sparsity-Aware Accelerator for On-Device NeRF Rendering** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731107) · 6 citations (Semantic Scholar)
+1. **GSPIM: A Temporal-Locality-Aware 4D Gaussian Splatting Accelerator with Polymorphic PIM and Multi-Frame Rendering Dataflow** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.04804) · 1 citations (Semantic Scholar)
 1. **PROCA: Programmable Probabilistic Processing Unit Architecture with Accept/Reject Prediction & Multicore Pipelining for Causal Inference** [HPCA 2025] [[paper]](https://doi.org/10.1109/HPCA61900.2025.00063) · 5 citations (Semantic Scholar)
 1. **CoopRT: Accelerating BVH Traversal for Ray Tracing via Cooperative Threads** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731118) · 4 citations (Semantic Scholar)
 1. **Lotus: A Multi-FPGA Task Dataflow Architecture to Accelerate Cycle-Level Simulation** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00129) · 2 citations (Semantic Scholar)
@@ -543,6 +611,14 @@ _Neural rendering and ray tracing, point clouds and SLAM, robotics and embodied 
 1. **L-PCN: A Point Cloud Accelerator Exploiting Spatial Locality through Octree-Based Islandization** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00092) · 1 citations (Semantic Scholar)
 1. **ESTroM: Element-Flow Architecture for Processing Sparse Tractable Probabilistic Models** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408463) · 1 citations (Semantic Scholar)
 1. **NP-CAM: Efficient and Scalable DNA Classification using a NoC-Partitioned CAM Architecture** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408550) · 1 citations (Semantic Scholar)
+1. **Accelerating Distributed Digital Ising Machines** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.23883) · 0 citations (Semantic Scholar)
+1. **AMARA: Compiler-Driven Accelerator Architecture Design for Graphical Probabilistic Sampling** [HPCA 2027] [[paper]](https://arxiv.org/abs/2611.15167) · 0 citations (Semantic Scholar)
+1. **ARES: Accelerating End-to-End Nonlinear MPC for Zero-Jitter Edge Robotic Control** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22ARES%3A%20Accelerating%20End-to-End%20Nonlinear%20MPC%20for%20Zero-Jitter%20Edge%20Robotic%20Control%22) · – citations
+1. **BlendCore: Architectural Support for High-Throughput Programmable Blending** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22BlendCore%3A%20Architectural%20Support%20for%20High-Throughput%20Programmable%20Blending%22) · – citations
+1. **DPI-TC: A Software-Hardware Co-Design for High-Throughput DPI on Customized Tensor Cores** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22DPI-TC%3A%20A%20Software-Hardware%20Co-Design%20for%20High-Throughput%20DPI%20on%20Customized%20Tensor%20Cores%22) · – citations
+1. **Locus: A Variation-Aware Accelerator for Sequence-to-Graph Mapping on Pangenome Graphs** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22Locus%3A%20A%20Variation-Aware%20Accelerator%20for%20Sequence-to-Graph%20Mapping%20on%20Pangenome%20Graphs%22) · – citations
+1. **PEACH: An Efficient and Flexible Hardware Accelerator for Fast Pattern Exact-Matching** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22PEACH%3A%20An%20Efficient%20and%20Flexible%20Hardware%20Accelerator%20for%20Fast%20Pattern%20Exact-Matching%22) · – citations
+1. **RGPU: A Domain-Specific GPGPU for Edge Robotics** [HPCA 2027] [[search]](https://scholar.google.com/scholar?q=%22RGPU%3A%20A%20Domain-Specific%20GPGPU%20for%20Edge%20Robotics%22) · – citations
 1. **Hopps: Leveraging Sparsity to Accelerate Automata Processing** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3676642.3736126) · 2 citations (Semantic Scholar)
 1. **IDEA-GP: Instruction-Driven Architecture with Efficient Online Workload Allocation for Geometric Perception** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731080) · 2 citations (Semantic Scholar)
 1. **Caravan: A Hardware/Software Co-Design for Efficient SIMD Neighbor Search on Point Clouds** [ISCA 2025] [[paper]](https://doi.org/10.1145/3695053.3731075) · 1 citations (Semantic Scholar)

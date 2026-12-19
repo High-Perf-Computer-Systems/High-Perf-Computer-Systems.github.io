@@ -36,20 +36,20 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Graph Algorithms & Mining](#graph-algorithms--mining) (51)
-    - [Parallel Graph Algorithms](#parallel-graph-algorithms) (21)
+  - [Graph Algorithms & Mining](#graph-algorithms--mining) (52)
+    - [Parallel Graph Algorithms](#parallel-graph-algorithms) (22)
     - [Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) (25)
     - [Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) (5)
-  - [Graph Systems](#graph-systems) (39)
-    - [Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) (17)
+  - [Graph Systems](#graph-systems) (40)
+    - [Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) (18)
     - [Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) (11)
     - [Graph Databases & Query Processing](#graph-databases--query-processing) (11)
-  - [GNN Systems](#gnn-systems) (33)
-    - [Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) (18)
+  - [GNN Systems](#gnn-systems) (34)
+    - [Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) (19)
     - [Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) (15)
-  - [Architecture & Accelerators](#architecture--accelerators) (18)
-    - [Graph Accelerators & PIM](#graph-accelerators--pim) (12)
-    - [GNN Accelerators](#gnn-accelerators) (6)
+  - [Architecture & Accelerators](#architecture--accelerators) (22)
+    - [Graph Accelerators & PIM](#graph-accelerators--pim) (13)
+    - [GNN Accelerators](#gnn-accelerators) (9)
 
 ## How this list is organized
 
@@ -76,8 +76,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -85,7 +85,7 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**141** papers: 140 from 2025 on, plus 1 award winner from 2023–2024.
+**148** papers: 147 from 2025 on, plus 1 award winner from 2023–2024.
 
 | Venue | 2023 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|
@@ -96,22 +96,22 @@ The ten papers selected for student presentations in this section. Citation coun
 | MLSys | — | — | 1 | — | 1 |
 | ISCA | — | 2 | 1 | — | 3 |
 | MICRO | — | 2 | 3 | — | 5 |
-| HPCA | — | 7 | 2 | — | 9 |
+| HPCA | — | 7 | 2 | 5 | 14 |
 | SC | — | 12 | 1 | — | 13 |
-| PPoPP | 1 | 4 | 7 | — | 12 |
+| PPoPP | 1 | 4 | 7 | 2 | 14 |
 
 | Sub-topic | 2023 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|
-| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 1 | 8 | 10 | 2 | 21 |
+| [Graph Algorithms & Mining: Parallel Graph Algorithms](#parallel-graph-algorithms) | 1 | 8 | 10 | 3 | 22 |
 | [Graph Algorithms & Mining: Graph Pattern Mining & Subgraph Matching](#graph-pattern-mining--subgraph-matching) | 0 | 10 | 12 | 3 | 25 |
 | [Graph Algorithms & Mining: Dynamic Trees & Dynamic Connectivity](#dynamic-trees--dynamic-connectivity) | 0 | 3 | 1 | 1 | 5 |
-| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 0 | 10 | 7 | 0 | 17 |
+| [Graph Systems: Graph Processing Frameworks & Partitioning](#graph-processing-frameworks--partitioning) | 0 | 10 | 7 | 1 | 18 |
 | [Graph Systems: Dynamic, Temporal & Streaming Graph Systems](#dynamic-temporal--streaming-graph-systems) | 0 | 7 | 4 | 0 | 11 |
 | [Graph Systems: Graph Databases & Query Processing](#graph-databases--query-processing) | 0 | 7 | 4 | 0 | 11 |
-| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 0 | 8 | 8 | 2 | 18 |
+| [GNN Systems: Distributed & Large-Scale GNN Training](#distributed--large-scale-gnn-training) | 0 | 8 | 8 | 3 | 19 |
 | [GNN Systems: Temporal GNNs, GNN Kernels & Inference](#temporal-gnns-gnn-kernels--inference) | 0 | 6 | 8 | 1 | 15 |
-| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 0 | 5 | 6 | 1 | 12 |
-| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 0 | 5 | 1 | 0 | 6 |
+| [Architecture & Accelerators: Graph Accelerators & PIM](#graph-accelerators--pim) | 0 | 5 | 6 | 2 | 13 |
+| [Architecture & Accelerators: GNN Accelerators](#gnn-accelerators) | 0 | 5 | 1 | 3 | 9 |
 
 ### Graph Algorithms & Mining
 
@@ -124,6 +124,10 @@ _Parallel/GPU/multicore shortest paths, matching, connectivity and cohesive-subg
 
 - **Break Iteration Barrier: Parallelize Priority-Based Graph Processing** [[search]](https://scholar.google.com/scholar?q=%22Break%20Iteration%20Barrier%3A%20Parallelize%20Priority-Based%20Graph%20Processing%22)
 - **Scaling Up Density Decomposition on Massive Graphs** [[search]](https://scholar.google.com/scholar?q=%22Scaling%20Up%20Density%20Decomposition%20on%20Massive%20Graphs%22)
+
+**PPoPP 2027**
+
+- **Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing** [[paper]](https://arxiv.org/abs/2611.33738)
 
 **SIGMOD 2026**
 
@@ -253,6 +257,10 @@ _Parallel/concurrent tree and forest data structures, dynamic connectivity and s
 _Distributed, out-of-core, GPU and heterogeneous graph analytics frameworks, formats, reordering and partitioning_
 
 
+**HPCA 2027**
+
+- **HGAPS: A Hierarchical Global CPS for Graph Computing on Multicore Systems** [[search]](https://scholar.google.com/scholar?q=%22HGAPS%3A%20A%20Hierarchical%20Global%20CPS%20for%20Graph%20Computing%20on%20Multicore%20Systems%22)
+
 **OSDI 2026**
 
 - ⭐ **Pluto: High-Performance, Memory-Efficient Distributed Graph Analytics through Advanced Mirroring** [[paper]](https://www.usenix.org/conference/osdi26/presentation/wu-ying-wei)
@@ -373,6 +381,10 @@ _Multi-GPU, distributed, out-of-core and sampling-based GNN training systems_
 - **EmbedPart: Embedding-Driven Graph Partitioning for Scalable Graph Neural Network Training** [[paper]](https://www.vldb.org/pvldb/vol20/p885-merkel.pdf)
 - **From Large to Small Graphs: A Data Management Perspective on Sampling in Graph Neural Network Training** [[paper]](https://www.vldb.org/pvldb/vol20/p566-vatter.pdf)
 
+**PPoPP 2027**
+
+- **Exploiting Temporal Heterogeneity in Distributed Temporal Graph Network Training** [[search]](https://scholar.google.com/scholar?q=%22Exploiting%20Temporal%20Heterogeneity%20in%20Distributed%20Temporal%20Graph%20Network%20Training%22)
+
 **SIGMOD 2026**
 
 - **FastGNAS: Accelerating and Scaling Graph Neural Architecture Search on Multi-GPUs via Ring-Based Model Migration** [[paper]](https://doi.org/10.1145/3802059)
@@ -476,6 +488,10 @@ _FPGA/ASIC/PIM/near-memory accelerators and architectures for graph processing a
 
 - **FenWalker: Towards FPGA Accelerated Dynamic Graph Random Walks on Massive Graphs** [[search]](https://scholar.google.com/scholar?q=%22FenWalker%3A%20Towards%20FPGA%20Accelerated%20Dynamic%20Graph%20Random%20Walks%20on%20Massive%20Graphs%22)
 
+**HPCA 2027**
+
+- **FluxMatch: Taming Runtime Irregularity in FPGA-Based Graph Pattern Matching** [[search]](https://scholar.google.com/scholar?q=%22FluxMatch%3A%20Taming%20Runtime%20Irregularity%20in%20FPGA-Based%20Graph%20Pattern%20Matching%22)
+
 **ASPLOS 2026**
 
 - ⭐ **CoGraf: Fully Accelerating Graph Applications with Fine-Grained PIM** [[paper]](https://doi.org/10.1145/3779212.3790142)
@@ -515,6 +531,12 @@ _FPGA/ASIC/PIM/near-memory accelerators and architectures for graph processing a
 
 _Hardware accelerators for static, dynamic and transformer-style GNNs_
 
+
+**HPCA 2027**
+
+- **CATOR: Hardware-Software Co-Design for On-Premise Graph Foundation Models** [[search]](https://scholar.google.com/scholar?q=%22CATOR%3A%20Hardware-Software%20Co-Design%20for%20On-Premise%20Graph%20Foundation%20Models%22)
+- **CoHG: An Efficient Correlation-aware Accelerator for High-performance Heterogeneous GNN** [[search]](https://scholar.google.com/scholar?q=%22CoHG%3A%20An%20Efficient%20Correlation-aware%20Accelerator%20for%20High-performance%20Heterogeneous%20GNN%22)
+- **DeHGNN: A Dependency-Driven Hardware Accelerator for Efficient Hypergraph Neural Network** [[search]](https://scholar.google.com/scholar?q=%22DeHGNN%3A%20A%20Dependency-Driven%20Hardware%20Accelerator%20for%20Efficient%20Hypergraph%20Neural%20Network%22)
 
 **MICRO 2026**
 

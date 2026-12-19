@@ -29,17 +29,17 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [Synchronization and Concurrency](#synchronization-and-concurrency) (88)
-    - [Locks, Atomics and Delegation](#locks-atomics-and-delegation) (19)
-    - [Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) (18)
-    - [Transactions and Concurrency Control](#transactions-and-concurrency-control) (14)
+  - [Synchronization and Concurrency](#synchronization-and-concurrency) (100)
+    - [Locks, Atomics and Delegation](#locks-atomics-and-delegation) (22)
+    - [Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) (22)
+    - [Transactions and Concurrency Control](#transactions-and-concurrency-control) (16)
     - [Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) (20)
-    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (17)
-  - [Communication and Networking](#communication-and-networking) (80)
-    - [Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) (21)
+    - [Concurrency Correctness and Testing](#concurrency-correctness-and-testing) (20)
+  - [Communication and Networking](#communication-and-networking) (95)
+    - [Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) (26)
     - [Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) (22)
-    - [RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) (23)
-    - [SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) (14)
+    - [RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) (26)
+    - [SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) (21)
 
 ## How this list is organized
 
@@ -65,8 +65,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Coverage notes (last checked 2026-12-09)
 
-- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2026, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2026, SC 2025–2026, PPoPP 2025–2026, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
-- **From program pages, not yet in DBLP:** MICRO 2026.
+- **Editions covered:** SOSP 2025–2026, OSDI 2025–2026, NSDI 2025–2026, ASPLOS 2025–2027, SIGMOD 2025–2027, VLDB 2025–2027, MLSys 2025–2026, ISCA 2025–2026, MICRO 2025–2026, HPCA 2025–2027, SC 2025–2026, PPoPP 2025–2027, PLDI 2025–2026. Sources: DBLP (via [csconf-papers](https://github.com/RealZST/csconf-papers) and the DBLP SPARQL endpoint) and the venues' official program pages for editions DBLP has not indexed yet.
+- **From program pages, not yet in DBLP:** HPCA 2027, MICRO 2026, PPoPP 2027.
 - **Earlier award winners:** best-paper (or equivalent top-award) winners from 2023–2024 at these venues are also included when they fit this section.
 - **Monthly updates:** a GitHub Actions job checks these sources every month and adds new papers. Papers marked *auto-added* were placed automatically and have not been reviewed yet.
 - NeurIPS, ICML and ICLR are not scanned; papers from them appear only when hand-picked into the top 10.
@@ -74,35 +74,35 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**168** papers: 158 from 2025 on, plus 10 award winners from 2023–2024.
+**195** papers: 185 from 2025 on, plus 10 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
 | SOSP | — | 2 | 6 | 4 | — | 12 |
 | OSDI | 1 | — | 6 | 12 | — | 19 |
 | NSDI | — | 1 | 15 | 13 | — | 29 |
-| ASPLOS | 2 | 2 | 6 | 6 | — | 16 |
+| ASPLOS | 2 | 2 | 6 | 6 | 3 | 19 |
 | SIGMOD | — | — | 1 | 6 | 1 | 8 |
 | VLDB | — | — | 14 | 4 | — | 18 |
 | MLSys | — | — | 2 | 4 | — | 6 |
 | ISCA | — | — | 3 | 4 | — | 7 |
 | MICRO | — | — | 5 | 6 | — | 11 |
-| HPCA | 1 | — | 3 | 3 | — | 7 |
+| HPCA | 1 | — | 3 | 3 | 16 | 23 |
 | SC | 1 | — | 5 | 1 | — | 7 |
-| PPoPP | — | — | 10 | 8 | — | 18 |
+| PPoPP | — | — | 10 | 8 | 8 | 26 |
 | PLDI | — | — | 6 | 4 | — | 10 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
-| [Synchronization and Concurrency: Locks, Atomics and Delegation](#locks-atomics-and-delegation) | 0 | 0 | 7 | 12 | 0 | 19 |
-| [Synchronization and Concurrency: Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) | 0 | 0 | 10 | 8 | 0 | 18 |
-| [Synchronization and Concurrency: Transactions and Concurrency Control](#transactions-and-concurrency-control) | 0 | 0 | 7 | 6 | 1 | 14 |
+| [Synchronization and Concurrency: Locks, Atomics and Delegation](#locks-atomics-and-delegation) | 0 | 0 | 7 | 12 | 3 | 22 |
+| [Synchronization and Concurrency: Lock-Free Structures and Memory Reclamation](#lock-free-structures-and-memory-reclamation) | 0 | 0 | 10 | 8 | 4 | 22 |
+| [Synchronization and Concurrency: Transactions and Concurrency Control](#transactions-and-concurrency-control) | 0 | 0 | 7 | 6 | 3 | 16 |
 | [Synchronization and Concurrency: Consensus, Replication and Linearizability](#consensus-replication-and-linearizability) | 0 | 2 | 13 | 5 | 0 | 20 |
-| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 1 | 2 | 7 | 7 | 0 | 17 |
-| [Communication and Networking: Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) | 1 | 0 | 8 | 12 | 0 | 21 |
+| [Synchronization and Concurrency: Concurrency Correctness and Testing](#concurrency-correctness-and-testing) | 1 | 2 | 7 | 7 | 3 | 20 |
+| [Communication and Networking: Collective Communication Libraries and Algorithms](#collective-communication-libraries-and-algorithms) | 1 | 0 | 8 | 12 | 5 | 26 |
 | [Communication and Networking: Distributed Training Communication, Overlap and Stragglers](#distributed-training-communication-overlap-and-stragglers) | 0 | 1 | 12 | 9 | 0 | 22 |
-| [Communication and Networking: RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) | 0 | 0 | 13 | 10 | 0 | 23 |
-| [Communication and Networking: SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) | 3 | 0 | 5 | 6 | 0 | 14 |
+| [Communication and Networking: RDMA, Datacenter Transport and RPC](#rdma-datacenter-transport-and-rpc) | 0 | 0 | 13 | 10 | 3 | 26 |
+| [Communication and Networking: SmartNICs, In-Network Computing and Interconnect Fabrics](#smartnics-in-network-computing-and-interconnect-fabrics) | 3 | 0 | 5 | 6 | 7 | 21 |
 
 ### Synchronization and Concurrency
 
@@ -110,6 +110,15 @@ The ten papers selected for student presentations in this section. Citation coun
 
 _Locks, reader-writer locks, delegation, atomic instructions and cache-coherence/RDMA-atomic synchronization support_
 
+
+**HPCA 2027**
+
+- **LeanMalloc: Stripping Away Concurrency Overheads for Faster Memory Allocation** [[search]](https://scholar.google.com/scholar?q=%22LeanMalloc%3A%20Stripping%20Away%20Concurrency%20Overheads%20for%20Faster%20Memory%20Allocation%22)
+
+**PPoPP 2027**
+
+- **DualDM: Accelerating Disaggregated Memory Applications by Prioritizing Contended Critical Sections** [[search]](https://scholar.google.com/scholar?q=%22DualDM%3A%20Accelerating%20Disaggregated%20Memory%20Applications%20by%20Prioritizing%20Contended%20Critical%20Sections%22) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+- **Dynamic Barriers with Idle Time: Coordinating Explicit Phase Transitions under Dynamic Membership** [[paper]](https://arxiv.org/abs/2612.14660)
 
 **OSDI 2026**
 
@@ -168,6 +177,13 @@ _Locks, reader-writer locks, delegation, atomic instructions and cache-coherence
 _Lock-free/concurrent indexes and data structures, safe memory reclamation, scalable concurrent memory management_
 
 
+**PPoPP 2027**
+
+- **A Faster Universal Construction of Detectable Read-Modify-Write Objects for Persistent Memory** [[paper]](https://arxiv.org/abs/2612.18931)
+- **Concurrent Double-Ended Priority Queues** [[paper]](https://arxiv.org/abs/2508.13399)
+- **Deterministic Replay: Scalable Construction of Highly Contended Lock-Free Data Structures** [[search]](https://scholar.google.com/scholar?q=%22Deterministic%20Replay%3A%20Scalable%20Construction%20of%20Highly%20Contended%20Lock-Free%20Data%20Structures%22)
+- **Wait-Free Memory Reclamation For the Fast Wait-Free YMC Queue** [[search]](https://scholar.google.com/scholar?q=%22Wait-Free%20Memory%20Reclamation%20For%20the%20Fast%20Wait-Free%20YMC%20Queue%22)
+
 **OSDI 2026**
 
 - **Arctic: A Practical Lock-Free Adaptive Radix Tree** [[paper]](https://www.usenix.org/conference/osdi26/presentation/ni)
@@ -218,6 +234,14 @@ _Software/hardware transactional memory, MVCC, 2PL/OCC, deterministic and distri
 **SIGMOD 2027**
 
 - **PRDCC: PRedictive Deterministic Concurrency Control under High Contention** [[search]](https://scholar.google.com/scholar?q=%22PRDCC%3A%20PRedictive%20Deterministic%20Concurrency%20Control%20under%20High%20Contention%22)
+
+**HPCA 2027**
+
+- **Axon: Fast Distributed Transactions on Disaggregated Memory via Near-Memory Concurrency Control** [[search]](https://scholar.google.com/scholar?q=%22Axon%3A%20Fast%20Distributed%20Transactions%20on%20Disaggregated%20Memory%20via%20Near-Memory%20Concurrency%20Control%22) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+
+**PPoPP 2027**
+
+- **Measuring Transactional Memory: PANDORA and the Division of Labor** [[search]](https://scholar.google.com/scholar?q=%22Measuring%20Transactional%20Memory%3A%20PANDORA%20and%20the%20Division%20of%20Labor%22)
 
 **SOSP 2026**
 
@@ -322,6 +346,12 @@ _Paxos/Raft/BFT/DAG consensus, state-machine replication, linearizable reads, in
 _Linearizability/atomicity monitoring, data-race detection and fixing, memory models, concurrency and isolation bug testing_
 
 
+**ASPLOS 2027**
+
+- **Beyond the Fence: Sound Compilation for GPU and Heterogeneous CPU+GPU Systems** [[paper]](https://doi.org/10.1145/3845814.3850083) <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+- **Formalizing the User-Kernel Shared-Memory Boundary: The C/LKMM Compound Model** [[paper]](https://doi.org/10.1145/3845814.3850055)
+- **Should Linux Kernel Memory Model Dependencies Be Afraid of a Big Bad Optimizing Compiler?** [[paper]](https://doi.org/10.1145/3845814.3850075)
+
 **SOSP 2026**
 
 - **Tamias: Feedback-Guided Systematic Concurrency Exploration for Transparent Distributed System Fuzzing** [[paper]](https://doi.org/10.1145/3830418.3843891)
@@ -380,6 +410,17 @@ _Linearizability/atomicity monitoring, data-race detection and fixing, memory mo
 
 _All-reduce/all-to-all/NCCL-MPI-style libraries, topology-aware schedule synthesis, compression and tuning of collectives, GPU-initiated communication_
 
+
+**HPCA 2027**
+
+- **LLM-CCL: An LLM-Driven Generator for Eﬀicient Collective Communication Schedules** [[search]](https://scholar.google.com/scholar?q=%22LLM-CCL%3A%20An%20LLM-Driven%20Generator%20for%20E%EF%AC%80icient%20Collective%20Communication%20Schedules%22) <sub>Also in: [9. AI for Performance Optimization](9-AI-for-Perf-Opt-ReadingList.md)</sub>
+- **Resilient and Bandwidth-Efficient Collective Communication on Mesh Networks** [[search]](https://scholar.google.com/scholar?q=%22Resilient%20and%20Bandwidth-Efficient%20Collective%20Communication%20on%20Mesh%20Networks%22)
+- **Tandem: Unlocking Copy Engines for Reduction Collectives** [[search]](https://scholar.google.com/scholar?q=%22Tandem%3A%20Unlocking%20Copy%20Engines%20for%20Reduction%20Collectives%22)
+- **Torbus: Compiling Collective Communication for Heterogeneous Logical Torus** [[search]](https://scholar.google.com/scholar?q=%22Torbus%3A%20Compiling%20Collective%20Communication%20for%20Heterogeneous%20Logical%20Torus%22)
+
+**PPoPP 2027**
+
+- **VeriCCL: Verification-Guided Scheduling for Collective Communication** [[search]](https://scholar.google.com/scholar?q=%22VeriCCL%3A%20Verification-Guided%20Scheduling%20for%20Collective%20Communication%22)
 
 **OSDI 2026**
 
@@ -518,6 +559,12 @@ _Communication-computation overlap, MoE/expert-parallel communication, training 
 _RDMA stacks and transports, congestion control for datacenter and AI clusters, GPU networking, RPC and serialization performance_
 
 
+**HPCA 2027**
+
+- **Forte: A Fast and Robust Full TLS/TCP Offload Architecture for Modern Datacenters** [[search]](https://scholar.google.com/scholar?q=%22Forte%3A%20A%20Fast%20and%20Robust%20Full%20TLS/TCP%20Offload%20Architecture%20for%20Modern%20Datacenters%22)
+- **Hardware/Software Co-Design for Efficient RPCs over Non-Cache-Coherent Shared CXL Memory** [[search]](https://scholar.google.com/scholar?q=%22Hardware/Software%20Co-Design%20for%20Efficient%20RPCs%20over%20Non-Cache-Coherent%20Shared%20CXL%20Memory%22) <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+- **UltraAtomics: A High-performance Global Atomics Offloading Design with CXL-RNIC** [[search]](https://scholar.google.com/scholar?q=%22UltraAtomics%3A%20A%20High-performance%20Global%20Atomics%20Offloading%20Design%20with%20CXL-RNIC%22)
+
 **OSDI 2026**
 
 - **Rakaia: Scalable In-Kernel Scheduling for TCP-Based RPCs** [[paper]](https://www.usenix.org/conference/osdi26/presentation/yang-rui)
@@ -578,6 +625,16 @@ _RDMA stacks and transports, congestion control for datacenter and AI clusters, 
 
 _SmartNIC offload, programmable-switch in-network computing, NoC/chiplet/CXL/wafer-scale and scale-up interconnects_
 
+
+**HPCA 2027**
+
+- **Accelerating End-Host Networking for CXL-NICs** [[search]](https://scholar.google.com/scholar?q=%22Accelerating%20End-Host%20Networking%20for%20CXL-NICs%22)
+- **PRISM: Closing the ISA Semantic Gap for Match-Action Processing on SmartNIC Cores** [[search]](https://scholar.google.com/scholar?q=%22PRISM%3A%20Closing%20the%20ISA%20Semantic%20Gap%20for%20Match-Action%20Processing%20on%20SmartNIC%20Cores%22)
+- **Rethinking Adaptive Routing on Dragonfly** [[paper]](https://arxiv.org/abs/2611.11811)
+- **SPARC: SmartNIC-based Fine-grained Performance Analysis and Resource Control for Microservices** [[search]](https://scholar.google.com/scholar?q=%22SPARC%3A%20SmartNIC-based%20Fine-grained%20Performance%20Analysis%20and%20Resource%20Control%20for%20Microservices%22)
+- **STOA: STateful OVS Acceleration Beyond the CPU Bottleneck** [[search]](https://scholar.google.com/scholar?q=%22STOA%3A%20STateful%20OVS%20Acceleration%20Beyond%20the%20CPU%20Bottleneck%22)
+- **TARDIS: Traffic-Adaptive Reconfigurable PCIe Switch for Dynamic Intra-Host Network Management** [[search]](https://scholar.google.com/scholar?q=%22TARDIS%3A%20Traffic-Adaptive%20Reconfigurable%20PCIe%20Switch%20for%20Dynamic%20Intra-Host%20Network%20Management%22)
+- **UNIPOOL: Unlocking Communication Potential of LLM System via Interface Pooling Architecture and Schedule** [[search]](https://scholar.google.com/scholar?q=%22UNIPOOL%3A%20Unlocking%20Communication%20Potential%20of%20LLM%20System%20via%20Interface%20Pooling%20Architecture%20and%20Schedule%22)
 
 **NSDI 2026**
 
