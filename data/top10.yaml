@@ -642,7 +642,7 @@ sections:
     link: https://arxiv.org/abs/2502.10517
     gs: 386
   - title: 'PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization'
-    venue: arXiv 2026
+    venue: ICSE 2027
     link: https://arxiv.org/abs/2607.19653
     gs: 12
   - title: 'PipeWeave: Synergizing Analytical and Learning Models for Unified GPU Performance Prediction'
