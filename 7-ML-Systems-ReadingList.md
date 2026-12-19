@@ -51,25 +51,25 @@ The ten papers selected for student presentations in this section. Citation coun
 - [How this list is organized](#how-this-list-is-organized)
 - [Coverage notes (last checked 2026-12-09)](#coverage-notes-last-checked-2026-12-09)
 - [Paper list](#paper-list)
-  - [LLM Inference Systems](#llm-inference-systems) (86)
-    - [Serving, Scheduling & Disaggregation](#serving-scheduling--disaggregation) (41)
+  - [LLM Inference Systems](#llm-inference-systems) (90)
+    - [Serving, Scheduling & Disaggregation](#serving-scheduling--disaggregation) (42)
     - [KV Cache, Attention & Long-Context Inference](#kv-cache-attention--long-context-inference) (24)
-    - [MoE, Speculative Decoding & Resource-Constrained Inference](#moe-speculative-decoding--resource-constrained-inference) (21)
-  - [Training & Post-Training Systems](#training--post-training-systems) (68)
-    - [LLM, MoE & Multimodal Training Systems](#llm-moe--multimodal-training-systems) (34)
+    - [MoE, Speculative Decoding & Resource-Constrained Inference](#moe-speculative-decoding--resource-constrained-inference) (24)
+  - [Training & Post-Training Systems](#training--post-training-systems) (70)
+    - [LLM, MoE & Multimodal Training Systems](#llm-moe--multimodal-training-systems) (36)
     - [RL Post-Training Systems](#rl-post-training-systems) (15)
     - [Fault Tolerance, Checkpointing & Training Diagnosis](#fault-tolerance-checkpointing--training-diagnosis) (19)
-  - [Compilers, Kernels & Quantization](#compilers-kernels--quantization) (38)
-    - [ML Compilers & GPU Kernels](#ml-compilers--gpu-kernels) (21)
-    - [Quantization, Sparsity & Model Compression](#quantization-sparsity--model-compression) (17)
-  - [Hardware & Workloads](#hardware--workloads) (58)
-    - [ML Accelerators, PIM & Wafer-Scale Architectures](#ml-accelerators-pim--wafer-scale-architectures) (27)
-    - [Performance Modeling, Simulation, Profiling & Energy for AI](#performance-modeling-simulation-profiling--energy-for-ai) (13)
-    - [Recommendation, Diffusion, Multimodal & Agentic Workloads](#recommendation-diffusion-multimodal--agentic-workloads) (18)
+  - [Compilers, Kernels & Quantization](#compilers-kernels--quantization) (44)
+    - [ML Compilers & GPU Kernels](#ml-compilers--gpu-kernels) (23)
+    - [Quantization, Sparsity & Model Compression](#quantization-sparsity--model-compression) (21)
+  - [Hardware & Workloads](#hardware--workloads) (70)
+    - [ML Accelerators, PIM & Wafer-Scale Architectures](#ml-accelerators-pim--wafer-scale-architectures) (31)
+    - [Performance Modeling, Simulation, Profiling & Energy for AI](#performance-modeling-simulation-profiling--energy-for-ai) (17)
+    - [Recommendation, Diffusion, Multimodal & Agentic Workloads](#recommendation-diffusion-multimodal--agentic-workloads) (22)
 
 ## How this list is organized
 
-**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024, capped at the **250 highest-ranked** papers. Foundational papers are listed under Classic background above.
+**Scope.** LLM serving and inference, KV-cache management, LLM / MoE training and RL post-training systems, fault tolerance, ML compilers and kernels, quantization and sparsity, ML accelerators, and recommendation / multimodal / agentic workloads. Papers from **2025 on** at SOSP, OSDI, NSDI, ASPLOS, ISCA, MICRO, HPCA, PPoPP, SC, PLDI, VLDB, SIGMOD and MLSys, plus best-paper winners from 2023–2024. Foundational papers are listed under Classic background above.
 
 **Sub-topics.** Every paper has exactly one:
 
@@ -87,7 +87,7 @@ The ten papers selected for student presentations in this section. Citation coun
 |  | Performance Modeling, Simulation, Profiling & Energy for AI | GPU/LLM performance models, simulators, profilers, workload characterization, power and energy management for AI systems |
 |  | Recommendation, Diffusion, Multimodal & Agentic Workloads | Recommendation/embedding systems, diffusion and multimodal serving, RAG, agent and compound-AI workload serving |
 
-**Ranking.** Within a sub-topic, papers are ordered by a score that weighs citations, awards and recency: `score = log2(1 + citations) + award + recency`, where award is +6 for a best/distinguished/outstanding paper (+4 for a nominee, honorable mention or finalist) and recency is +5 for 2027, +4 for 2026, +3 for 2025, +2 for 2024, +1 for 2023 and 0 before. So a recent award-winning paper ranks above a moderately cited older paper even with fewer citations. Citation counts are from Google Scholar (December 2026). Where Google Scholar had no confident match, the Semantic Scholar count (refreshed monthly) is shown and labeled, and for ranking it is scaled by the median Google/Semantic Scholar ratio. '–' means neither index has the paper yet. The same score chose the 250 papers kept in this list.
+**Ranking.** Within a sub-topic, papers are ordered by a score that weighs citations, awards and recency: `score = log2(1 + citations) + award + recency`, where award is +6 for a best/distinguished/outstanding paper (+4 for a nominee, honorable mention or finalist) and recency is +5 for 2027, +4 for 2026, +3 for 2025, +2 for 2024, +1 for 2023 and 0 before. So a recent award-winning paper ranks above a moderately cited older paper even with fewer citations. Citation counts are from Google Scholar (December 2026). Where Google Scholar had no confident match, the Semantic Scholar count (refreshed monthly) is shown and labeled, and for ranking it is scaled by the median Google/Semantic Scholar ratio. '–' means neither index has the paper yet.
 
 **Links and markers.** `[paper]` is the official publication or DOI. `[search]` is a Google Scholar search, used when the paper is known only from the conference program and has no official link yet. ⭐ marks a top-10 paper; 🏆 marks a best paper, distinguished/outstanding paper, nominee or Gordon Bell award (from the venues' award pages).
 
@@ -102,37 +102,37 @@ The ten papers selected for student presentations in this section. Citation coun
 
 ## Paper list
 
-**250** papers: 246 from 2025 on, plus 4 award winners from 2023–2024.
+**274** papers: 270 from 2025 on, plus 4 award winners from 2023–2024.
 
 | Venue | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
-| SOSP | — | — | 13 | 7 | — | 20 |
-| OSDI | — | — | 11 | 27 | — | 38 |
-| NSDI | — | — | 2 | 13 | — | 15 |
-| ASPLOS | — | 1 | 15 | 18 | — | 34 |
-| SIGMOD | — | — | 3 | 5 | 1 | 9 |
+| SOSP | — | — | 13 | 13 | — | 26 |
+| OSDI | — | — | 11 | 30 | — | 41 |
+| NSDI | — | — | 3 | 13 | — | 16 |
+| ASPLOS | — | 1 | 16 | 18 | — | 35 |
+| SIGMOD | — | — | 3 | 5 | 2 | 10 |
 | VLDB | — | — | — | 2 | 1 | 3 |
-| MLSys | 1 | 1 | 21 | 32 | — | 55 |
-| ISCA | — | — | 13 | 12 | — | 25 |
-| MICRO | — | 1 | 8 | 3 | — | 12 |
+| MLSys | 1 | 1 | 21 | 34 | — | 57 |
+| ISCA | — | — | 13 | 13 | — | 26 |
+| MICRO | — | 1 | 9 | 7 | — | 17 |
 | HPCA | — | — | 5 | 9 | — | 14 |
-| SC | — | — | 10 | 2 | — | 12 |
-| PPoPP | — | — | 5 | 7 | — | 12 |
+| SC | — | — | 12 | 2 | — | 14 |
+| PPoPP | — | — | 5 | 9 | — | 14 |
 | PLDI | — | — | — | 1 | — | 1 |
 
 | Sub-topic | 2023 | 2024 | 2025 | 2026 | 2027 | Total |
 |---|---|---|---|---|---|---|
-| [LLM Inference Systems: Serving, Scheduling & Disaggregation](#serving-scheduling--disaggregation) | 1 | 0 | 12 | 28 | 0 | 41 |
+| [LLM Inference Systems: Serving, Scheduling & Disaggregation](#serving-scheduling--disaggregation) | 1 | 0 | 12 | 29 | 0 | 42 |
 | [LLM Inference Systems: KV Cache, Attention & Long-Context Inference](#kv-cache-attention--long-context-inference) | 0 | 0 | 11 | 13 | 0 | 24 |
-| [LLM Inference Systems: MoE, Speculative Decoding & Resource-Constrained Inference](#moe-speculative-decoding--resource-constrained-inference) | 0 | 0 | 9 | 12 | 0 | 21 |
-| [Training & Post-Training Systems: LLM, MoE & Multimodal Training Systems](#llm-moe--multimodal-training-systems) | 0 | 1 | 18 | 15 | 0 | 34 |
+| [LLM Inference Systems: MoE, Speculative Decoding & Resource-Constrained Inference](#moe-speculative-decoding--resource-constrained-inference) | 0 | 0 | 10 | 14 | 0 | 24 |
+| [Training & Post-Training Systems: LLM, MoE & Multimodal Training Systems](#llm-moe--multimodal-training-systems) | 0 | 1 | 20 | 15 | 0 | 36 |
 | [Training & Post-Training Systems: RL Post-Training Systems](#rl-post-training-systems) | 0 | 0 | 1 | 13 | 1 | 15 |
 | [Training & Post-Training Systems: Fault Tolerance, Checkpointing & Training Diagnosis](#fault-tolerance-checkpointing--training-diagnosis) | 0 | 0 | 11 | 8 | 0 | 19 |
-| [Compilers, Kernels & Quantization: ML Compilers & GPU Kernels](#ml-compilers--gpu-kernels) | 0 | 0 | 7 | 14 | 0 | 21 |
-| [Compilers, Kernels & Quantization: Quantization, Sparsity & Model Compression](#quantization-sparsity--model-compression) | 0 | 1 | 12 | 4 | 0 | 17 |
-| [Hardware & Workloads: ML Accelerators, PIM & Wafer-Scale Architectures](#ml-accelerators-pim--wafer-scale-architectures) | 0 | 1 | 15 | 11 | 0 | 27 |
-| [Hardware & Workloads: Performance Modeling, Simulation, Profiling & Energy for AI](#performance-modeling-simulation-profiling--energy-for-ai) | 0 | 0 | 5 | 8 | 0 | 13 |
-| [Hardware & Workloads: Recommendation, Diffusion, Multimodal & Agentic Workloads](#recommendation-diffusion-multimodal--agentic-workloads) | 0 | 0 | 5 | 12 | 1 | 18 |
+| [Compilers, Kernels & Quantization: ML Compilers & GPU Kernels](#ml-compilers--gpu-kernels) | 0 | 0 | 7 | 16 | 0 | 23 |
+| [Compilers, Kernels & Quantization: Quantization, Sparsity & Model Compression](#quantization-sparsity--model-compression) | 0 | 1 | 12 | 8 | 0 | 21 |
+| [Hardware & Workloads: ML Accelerators, PIM & Wafer-Scale Architectures](#ml-accelerators-pim--wafer-scale-architectures) | 0 | 1 | 15 | 15 | 0 | 31 |
+| [Hardware & Workloads: Performance Modeling, Simulation, Profiling & Energy for AI](#performance-modeling-simulation-profiling--energy-for-ai) | 0 | 0 | 7 | 10 | 0 | 17 |
+| [Hardware & Workloads: Recommendation, Diffusion, Multimodal & Agentic Workloads](#recommendation-diffusion-multimodal--agentic-workloads) | 0 | 0 | 5 | 15 | 2 | 22 |
 
 ### LLM Inference Systems
 
@@ -181,6 +181,7 @@ _LLM request scheduling, batching, prefill/decode disaggregation, multi-model/se
 1. **Janus: Multi-LLM Serving at Production Scale** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843867) · 2 citations
 1. **Beyond Utilization: Energy-Conscious GPU Sharing for Inference Serving** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843913) · 1 citations
 1. **BatchGen: An Architecture for Scalable and Efficient Batch Inference** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/xu-tairan) · 1 citations
+1. **Sandhi: Fine-Grained Merging for Memory Efficient Multi-Model Serving** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843911) · 0 citations
 
 #### KV Cache, Attention & Long-Context Inference
 
@@ -236,6 +237,9 @@ _MoE inference, expert offloading, speculative decoding, CPU-GPU hybrid and on-d
 1. **Efficient, VRAM-Constrained xLM Inference on Clients** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/7cd265ae802235b8d5778a4a96ff22dd-Abstract-Conference.html) · 3 citations
 1. **STEP: Adaptive Spatio-Temporal Expert Prefetching for Low-Latency and Memory-Efficient MoE Inference** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00101) · 2 citations
 1. **StreamEP: Straggler-Tolerant MoE Decoding without Communication Barriers** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843869) · 1 citations <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
+1. **Kairox: Adaptive GPU-CPU Hybrid LLM Inference via Online Neuron Balancing** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/jiang-yapeng) · 0 citations
+1. **HiLLM: Heterogeneous CPU–GPU Inference for Interactive MoE LLM Serving on Local Systems** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22HiLLM%3A%20Heterogeneous%20CPU%E2%80%93GPU%20Inference%20for%20Interactive%20MoE%20LLM%20Serving%20on%20Local%20Systems%22) · – citations
+1. **Fast On-device LLM Inference with NPUs** [ASPLOS 2025] [[paper]](https://doi.org/10.1145/3669940.3707239) · – citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -279,6 +283,8 @@ _Distributed training of LLMs, MoE and multimodal models: parallelism, communica
 1. **MTraining: Distributed Dynamic Sparse Attention for Efficient Ultra-Long Context Training** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/7fafdf453029d7b8674b6f3dd18112bf-Abstract-Conference.html) · 2 citations
 1. **MoE-Hub: Taming Software Complexity for Seamless MoE Overlap with Hardware-Accelerated Communication on Multi-GPU Systems** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00172) · 2 citations <sub>Also in: [1. Synchronization and Communication](1-Sync-Comm-ReadingList.md)</sub>
 1. **Di-PS: System-Algorithm Co-Design for Asynchronous and Heterogeneous Cross-cluster LLM Training at Scale** [NSDI 2026] [[paper]](https://www.usenix.org/conference/nsdi26/presentation/li-shengwei) · 1 citations <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
+1. **BurstEngine: An efficient distributed framework for training transformers On extremely Long sequences of over 1M tokens** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759802) · 2 citations
+1. **RingX: Scalable Parallel Attention for Long-Context Learning on HPC** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759859) · 2 citations <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
 
 #### RL Post-Training Systems
 
@@ -353,6 +359,8 @@ _ML compilers, operator fusion, attention/GEMM kernel frameworks, compute-commun
 1. **Tempo: Compiled Dynamic Deep Learning with Symbolic Dependence Graphs** [SOSP 2025] [[paper]](https://doi.org/10.1145/3731569.3764840) · 5 citations <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 1. **FlashAttention-T: Towards Fully Tensorized Attention by Exploiting Tensor-Vector Parallelism** [PPoPP 2026] [[paper]](https://doi.org/10.1145/3774934.3786425) · 2 citations
 1. **Attention, Watch Your Progress: Balancing Warp-Specialized GPU Pipelines** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Attention%2C%20Watch%20Your%20Progress%3A%20Balancing%20Warp-Specialized%20GPU%20Pipelines%22) · 1 citations
+1. **Wavel: A Fast and Efficient Compilation System for Wafer-Scale Accelerators** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843884) · 0 citations <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
+1. **VTC: DNN Compilation with Virtual Tensors for Data Movement Elimination** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/hu-muyan) · 0 citations <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
 
 #### Quantization, Sparsity & Model Compression
 
@@ -375,6 +383,10 @@ _Low-bit quantization, microscaling formats, sparsity, lossless compression of w
 1. **LiquidGEMM: Hardware-Efficient W4A8 GEMM Kernel for High-Performance LLM Serving** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759852) · 16 citations
 1. **JanusQuant: Accurate and Efficient 2-bit KV Cache Quantization for Long-Context Inference** [PPoPP 2026] [[paper]](https://doi.org/10.1145/3774934.3786428) · 7 citations
 1. **MXBLAS: Accelerating 8-bit Deep Learning with a Unified Micro-Scaled GEMM Library** [SC 2025] [[paper]](https://doi.org/10.1145/3712285.3759809) · 7 citations
+1. **ADAngel: Accelerating Arbitrary-Precision Quantized LLMs with Adaptive Computing Mapping** [OSDI 2026] [[paper]](https://www.usenix.org/conference/osdi26/presentation/liu-yao) · 0 citations
+1. **FP8-Flow-MoE: A Casting-Free FP8 Recipe without Double Quantization Error** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/9cb295d4dce6db99f01e0dd512e46ba0-Abstract-Conference.html) · 0 citations
+1. **ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00100) · – citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
+1. **High-Throughput Non-uniformly Quantized 3-bit LLM Inference** [PPoPP 2026] [[paper]](https://doi.org/10.1145/3774934.3786423) · 0 citations
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>
 
@@ -411,6 +423,10 @@ _ML accelerators, processing-in-memory/near-memory, 3D-DRAM, wafer-scale and chi
 1. **HybridSpec: Exploiting Hybrid-Bonding Memory to Accelerate LLM Serving Through Heterogeneous Architecture and Speculative Decoding** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00054) · 4 citations
 1. **ReThermal: Co-Design of Thermal-Aware Static and Dynamic Scheduling for LLM Training on Liquid-Cooled Wafer-Scale Chips** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408476) · 3 citations
 1. **M100: An Orchestrated Dataflow Architecture Powering General AI Computing** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00082) · 1 citations
+1. **MeshRT: Compile-Time Governed Wafer-Scale Runtime for Low-Latency High-Throughput Inference** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843856) · 0 citations
+1. **Beyond Linear Scaling for LLM Training on Wafer-Scale GPUs** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22Beyond%20Linear%20Scaling%20for%20LLM%20Training%20on%20Wafer-Scale%20GPUs%22) · – citations
+1. **One Chiplet to Build Them All: Cost-Efficient Hardware Specialization for Stage-Separated LLM Inference** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22One%20Chiplet%20to%20Build%20Them%20All%3A%20Cost-Efficient%20Hardware%20Specialization%20for%20Stage-Separated%20LLM%20Inference%22) · – citations
+1. **TNT: A Unified LUT-Centric Architecture for Ultra-Low-Bit LLM Inference via Native KV Computation** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22TNT%3A%20A%20Unified%20LUT-Centric%20Architecture%20for%20Ultra-Low-Bit%20LLM%20Inference%20via%20Native%20KV%20Computation%22) · – citations
 
 #### Performance Modeling, Simulation, Profiling & Energy for AI
 
@@ -429,6 +445,10 @@ _GPU/LLM performance models, simulators, profilers, workload characterization, p
 1. **AIPerf: Meta's Performance Modeling and HW/SW Co-design Framework for Datacenter-Scale LLM Training** [MICRO 2026] [[search]](https://scholar.google.com/scholar?q=%22AIPerf%3A%20Meta%27s%20Performance%20Modeling%20and%20HW/SW%20Co-design%20Framework%20for%20Datacenter-Scale%20LLM%20Training%22) · 2 citations <sub>Also in: [3. Hardware-Aware Performance Optimization](3-HW-Aware-Perf-Opt-ReadingList.md)</sub>
 1. **PowerGrad: Hierarchical Power Management for Power-Limited ML Inference Clusters** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00166) · 1 citations
 1. **Characterizing Cloud-Native LLM Inference at Bytedance and Exposing Optimization Challenges and Opportunities for Future AI Accelerators** [HPCA 2026] [[paper]](https://doi.org/10.1109/HPCA68181.2026.11408526) · 1 citations
+1. **A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with CrystalLLM** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843852) · 0 citations
+1. **LMTracer: Fine-Grained and Real-Time Performance Profiling for Production LLM Systems** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843871) · 0 citations
+1. **Accelerating Design Space Exploration for LLM Training Systems with Multi-experiment Parallel Simulation** [NSDI 2025] [[paper]](https://www.usenix.org/conference/nsdi25/presentation/gui) · – citations
+1. **Characterizing the Efficiency of Distributed Training: A Power, Performance, and Thermal Perspective** [MICRO 2025] [[paper]](https://doi.org/10.1145/3725843.3756111) · – citations
 
 #### Recommendation, Diffusion, Multimodal & Agentic Workloads
 
@@ -452,5 +472,9 @@ _Recommendation/embedding systems, diffusion and multimodal serving, RAG, agent 
 1. **CARINA: An Efficient CXL-Oriented Embedding Serving System for Recommendation Models** [SIGMOD 2025] [[paper]](https://doi.org/10.1145/3725274) · 5 citations
 1. **ScaleFusion: Scalable Inference of Spatial-Temporal Diffusion Transformers for High-Resolution Long Video Generation** [MLSys 2025] [[paper]](https://openreview.net/forum?id=anZWBeWnWh) · 5 citations
 1. **Symbiotic MLLM Serving: Dynamically Balancing Parallelism Across GPUs and Resources Within GPUs** [ISCA 2026] [[paper]](https://doi.org/10.1109/ISCA66397.2026.00173) · 1 citations
+1. **Holon: Materializing Reusable Agent Computations for Efficient LLM Agent Serving** [SIGMOD 2027] [[search]](https://scholar.google.com/scholar?q=%22Holon%3A%20Materializing%20Reusable%20Agent%20Computations%20for%20Efficient%20LLM%20Agent%20Serving%22) · – citations
+1. **DiFlow: A System for Micro-Serving Text-to-image Diffusion Workflows** [SOSP 2026] [[paper]](https://doi.org/10.1145/3830418.3843880) · 0 citations
+1. **FreeScale: Distributed Training for Sequence Recommendation Models with Minimal Scaling Cost** [MLSys 2026] [[paper]](https://proceedings.mlsys.org/paper_files/paper/2026/hash/f189e7580acad0fc7fd45405817ddee3-Abstract-Conference.html) · 0 citations <sub>Also in: [2. Parallel Algorithms and Runtime Systems](2-Parallel-Algo-Runtime-ReadingList.md)</sub>
+1. **ChituDiffusion: A Data-Characteristic-Aware Serving System for Diffusion Models** [PPoPP 2026] [[paper]](https://doi.org/10.1145/3774934.3786424) · 0 citations
 
 <div align="right"><a href="#readme-index">↑ Back to index</a></div>

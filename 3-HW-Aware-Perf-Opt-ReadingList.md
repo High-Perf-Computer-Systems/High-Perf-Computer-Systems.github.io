@@ -469,7 +469,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 **ISCA 2026**
 
 - **CODO: An Automated Compiler for Comprehensive Dataflow Optimization** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00018) 🏆 *Best Paper Nominee* <sub>Also in: [10. Domain-Specific Languages, Compilers and Architectures](10-DSL-Compilers-Arch-ReadingList.md)</sub>
-- **ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00100)
+- **ENEC: A Lossless AI Model Compression Method Enabling Fast Inference on Ascend NPUs** [[paper]](https://doi.org/10.1109/ISCA66397.2026.00100) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 
 **MICRO 2026**
 
@@ -503,7 +503,7 @@ _Compilers, runtimes, scheduling, mapping, offloading and characterization for T
 
 **ASPLOS 2025**
 
-- **Fast On-device LLM Inference with NPUs** [[paper]](https://doi.org/10.1145/3669940.3707239)
+- **Fast On-device LLM Inference with NPUs** [[paper]](https://doi.org/10.1145/3669940.3707239) <sub>Also in: [7. Machine Learning Systems](7-ML-Systems-ReadingList.md)</sub>
 - **Harmonia: A Unified Framework for Heterogeneous FPGA Acceleration in the Cloud** [[paper]](https://doi.org/10.1145/3676641.3716259)
 - **OS2G: A High-Performance DPU Offloading Architecture for GPU-based Deep Learning with Object Storage** [[paper]](https://doi.org/10.1145/3676641.3716265)
 - **Squeezing Operator Performance Potential for the Ascend Architecture** [[paper]](https://doi.org/10.1145/3676641.3716243)
