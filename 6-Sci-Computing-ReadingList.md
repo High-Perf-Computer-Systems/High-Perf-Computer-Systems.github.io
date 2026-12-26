@@ -19,7 +19,14 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [Unleashing Shared Memory Potential for NEP Machine-Learning Potential in Molecular Dynamics on GPUs](https://www.computer.org/csdl/proceedings-article/sc/2026/478900a107/2lkuziNzNMA) | SC 2026 | 1 | Best Paper Finalist |
 | 10 | [ConvStencil: Transform Stencil Computation to Matrix Multiplication on Tensor Cores](https://doi.org/10.1145/3627535.3638476) | PPoPP 2024 | 49 | Best Paper |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008] · 989 citations; [SpMV on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009] · 1,012 citations; [SpMV on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007] · 887 citations; [Anatomy of High-Performance GEMM](https://doi.org/10.1145/1356052.1356053) [TOMS 2008] · 1,224 citations; [FFTW3](https://doi.org/10.1109/JPROC.2004.840301) [Proc. IEEE 2005] · 7,507 citations.
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
+
+- [A Parallel Hashed Oct-Tree N-Body Algorithm](https://doi.org/10.1145/169627.169640) [SC 1993] · 768 citations
+- [FFTW3](https://doi.org/10.1109/JPROC.2004.840301) [Proc. IEEE 2005] · 7,507 citations §
+- [SpMV on Emerging Multicore Platforms](https://doi.org/10.1145/1362622.1362674) [SC 2007] · 887 citations §
+- [Benchmarking GPUs to Tune Dense Linear Algebra](https://doi.org/10.1109/SC.2008.5214359) [SC 2008] · 989 citations §
+- [Anatomy of High-Performance GEMM](https://doi.org/10.1145/1356052.1356053) [TOMS 2008] · 1,224 citations §
+- [SpMV on Throughput-Oriented Processors](https://doi.org/10.1145/1654059.1654078) [SC 2009] · 1,012 citations §
 
 <a name="readme-index"></a>
 

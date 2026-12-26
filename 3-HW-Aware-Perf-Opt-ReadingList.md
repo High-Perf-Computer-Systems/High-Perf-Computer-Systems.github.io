@@ -19,7 +19,15 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [How to Copy Memory? Coordinated Asynchronous Copy as a First-Class OS Service](https://doi.org/10.1145/3731569.3764800) | SOSP 2025 | 12 | Best Paper |
 | 10 | [CounterPoint: Using Hardware Event Counters to Refute and Refine Microarchitectural Assumptions](https://doi.org/10.1145/3779212.3790145) | ASPLOS 2026 | 2 | Best Paper |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Dark Silicon](https://doi.org/10.1145/2000064.2000108) [ISCA 2011] · 2,261 citations; [Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA](https://doi.org/10.1145/1345206.1345220) [PPoPP 2008] · 1,326 citations; [Debunking the 100X GPU vs. CPU Myth](https://doi.org/10.1145/1815961.1816021) [ISCA 2010] · 866 citations; [Roofline](https://doi.org/10.1145/1498765.1498785) [CACM 2009] · 4,565 citations; [Halide](https://doi.org/10.1145/2491956.2462176) [PLDI 2013] · 2,168 citations.
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
+
+- [The Input/Output Complexity of Sorting and Related Problems](https://doi.org/10.1145/48529.48535) [CACM 1988] · 1,943 citations
+- [Cache-Oblivious Algorithms](https://doi.org/10.1109/SFFCS.1999.814600) [FOCS 1999] · 1,510 citations
+- [Optimization Principles and Application Performance Evaluation of a Multithreaded GPU Using CUDA](https://doi.org/10.1145/1345206.1345220) [PPoPP 2008] · 1,326 citations §
+- [Roofline](https://doi.org/10.1145/1498765.1498785) [CACM 2009] · 4,565 citations §
+- [Debunking the 100X GPU vs. CPU Myth](https://doi.org/10.1145/1815961.1816021) [ISCA 2010] · 866 citations §
+- [Dark Silicon](https://doi.org/10.1145/2000064.2000108) [ISCA 2011] · 2,261 citations §
+- [Halide](https://doi.org/10.1145/2491956.2462176) [PLDI 2013] · 2,168 citations §
 
 <a name="readme-index"></a>
 

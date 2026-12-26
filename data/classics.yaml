@@ -13,7 +13,43 @@ from_influential:
   9: [The Case for Learned Index Structures, Competition-Level Code Generation with AlphaCode, 'OpenHands: An Open Platform for AI Software Developers as Generalist Agents', Learning to Optimize Tensor Programs (AutoTVM), 'SWE-bench: Can Language Models Resolve Real-World GitHub Issues?']
   10: ['Why Systolic Architectures?', 'Eyeriss: A Spatial Architecture for Energy-Efficient Dataflow for Convolutional Neural Networks', The Tensor Algebra Compiler (TACO), A New Golden Age for Computer Architecture, 'MLIR: Scaling Compiler Infrastructure for Domain Specific Computation']
 extra:
+  6:
+  - title: A Parallel Hashed Oct-Tree N-Body Algorithm
+    venue: SC 1993
+    link: https://doi.org/10.1145/169627.169640
+    gs: 768
+  3:
+  - title: The Input/Output Complexity of Sorting and Related Problems
+    venue: CACM 1988
+    link: https://doi.org/10.1145/48529.48535
+    gs: 1943
+  - title: Cache-Oblivious Algorithms
+    venue: FOCS 1999
+    link: https://doi.org/10.1109/SFFCS.1999.814600
+    gs: 1510
+  2:
+  - title: Data Parallel Algorithms
+    venue: CACM 1986
+    link: https://doi.org/10.1145/7902.7903
+    gs: 1641
+  1:
+  - title: High Performance Dynamic Lock-Free Hash Tables and List-Based Sets
+    venue: SPAA 2002
+    link: https://doi.org/10.1145/564870.564881
+    gs: 680
+  - title: Scalable Lock-Free Dynamic Memory Allocation
+    venue: PLDI 2004
+    link: https://doi.org/10.1145/996841.996848
+    gs: 346
   4:
+  - title: 'Pregel: A System for Large-Scale Graph Processing'
+    venue: SIGMOD 2010
+    link: https://doi.org/10.1145/1807167.1807184
+    gs: 5479
+  - title: A Multilevel Algorithm for Partitioning Graphs
+    venue: SC 1995
+    link: https://doi.org/10.1145/224170.224228
+    gs: 1861
   - title: 'Gunrock: A High-Performance Graph Processing Library on the GPU'
     venue: PPoPP 2016
     link: https://doi.org/10.1145/2851141.2851145
@@ -140,6 +176,10 @@ extra:
     link: https://doi.org/10.1145/3470496.3527393
     gs: 402
   10:
+  - title: A Data Locality Optimizing Algorithm
+    venue: PLDI 1991
+    link: https://doi.org/10.1145/113445.113449
+    gs: 1959
   - title: A Practical Automatic Polyhedral Parallelizer and Locality Optimizer (PLuTo)
     venue: PLDI 2008
     link: https://doi.org/10.1145/1375581.1375595
