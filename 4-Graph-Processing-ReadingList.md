@@ -21,6 +21,8 @@ The ten papers selected for student presentations in this section. Citation coun
 
 **Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
 
+- [A Multilevel Algorithm for Partitioning Graphs](https://doi.org/10.1145/224170.224228) [SC 1995] · 1,861 citations
+- [Pregel](https://doi.org/10.1145/1807167.1807184) [SIGMOD 2010] · 5,479 citations
 - [PowerGraph](https://www.usenix.org/conference/osdi12/technical-sessions/presentation/gonzalez) [OSDI 2012] · 2,056 citations §
 - [Scalable GPU Graph Traversal](https://doi.org/10.1145/2145816.2145832) [PPoPP 2012] · 609 citations §
 - [Direction-Optimizing Breadth-First Search](https://doi.org/10.1109/SC.2012.50) [SC 2012] · 918 citations §

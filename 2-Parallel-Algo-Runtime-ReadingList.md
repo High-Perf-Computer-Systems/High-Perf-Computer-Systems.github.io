@@ -19,7 +19,14 @@ The ten papers selected for student presentations in this section. Citation coun
 | 9 | [X-MoE: Enabling Scalable Training for Emerging Mixture-of-Experts Architectures on HPC Platforms](https://doi.org/10.1145/3712285.3759886) | SC 2025 | 18 | Best Student Paper |
 | 10 | [UFO Trees: Practical and Provably-Efficient Parallel Batch-Dynamic Trees](https://doi.org/10.1145/3774934.3786431) | PPoPP 2026 | 2 | Best Paper Nominee |
 
-**Classic background** (also listed as influential papers in the [course README](README.md); citation counts from Google Scholar unless marked): [Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999] · 1,977 citations; [Cilk-5](https://doi.org/10.1145/277652.277725) [PLDI 1998] · 1,526 citations; [MapReduce](https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters) [OSDI 2004] · 14,354 citations; [Spark](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia) [NSDI 2012] · 6,917 citations; [BSP](https://doi.org/10.1145/79173.79181) [CACM 1990] · 5,723 citations.
+**Classic background.** Foundational papers to know before reading this section, oldest first. Citation counts are from Google Scholar unless marked. Papers marked § are also listed as influential papers in the [course README](README.md).
+
+- [Data Parallel Algorithms](https://doi.org/10.1145/7902.7903) [CACM 1986] · 1,641 citations
+- [BSP](https://doi.org/10.1145/79173.79181) [CACM 1990] · 5,723 citations §
+- [Cilk-5](https://doi.org/10.1145/277652.277725) [PLDI 1998] · 1,526 citations §
+- [Work Stealing](https://doi.org/10.1145/324133.324234) [JACM 1999] · 1,977 citations §
+- [MapReduce](https://www.usenix.org/conference/osdi-04/mapreduce-simplified-data-processing-large-clusters) [OSDI 2004] · 14,354 citations §
+- [Spark](https://www.usenix.org/conference/nsdi12/technical-sessions/presentation/zaharia) [NSDI 2012] · 6,917 citations §
 
 <a name="readme-index"></a>
 
